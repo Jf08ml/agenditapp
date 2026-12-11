@@ -131,7 +131,7 @@ const EQUIPO = [
 
 const stats = [
   { valor: "2024", label: "Año de fundación" },
-  { valor: "+27K", label: "Citas gestionadas" },
+  { valor: "+60K", label: "Citas gestionadas" },
   { valor: "4", label: "Países en Latinoamérica" },
   { valor: "16+", label: "Sectores atendidos" },
 ];
@@ -289,7 +289,7 @@ export default function NosotrosPage() {
                 salón puede usar desde el primer día sin necesitar un técnico.
               </p>
               <p>
-                Hoy, más de 27.000 citas han sido gestionadas a través de
+                Hoy, más de 60.000 citas han sido gestionadas a través de
                 AgenditApp en Colombia, México, Costa Rica y Chile — cada una es
                 un cliente que llegó a tiempo, una ausencia que no ocurrió, un
                 negocio que ganó.

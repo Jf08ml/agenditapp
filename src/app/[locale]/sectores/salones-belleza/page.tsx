@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: { absolute: "Sistema de Citas para Salones de Belleza + Anticipos" },
   description:
-    "Reservas online 24/7 para tu salón: cobra anticipos por Nequi o transferencia al agendar, recordatorios por WhatsApp y -70% inasistencias. Desde $12/mes.",
+    "Reservas online 24/7 para tu salón: cobra anticipos por Nequi o transferencia al agendar, recordatorios por WhatsApp y menos inasistencias. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/salones-belleza" },
   openGraph: {
     title: "Sistema de Citas para Salones de Belleza + Anticipos",
     description:
-      "Reservas online 24/7 para tu salón: cobra anticipos por Nequi o transferencia al agendar, recordatorios por WhatsApp y -70% inasistencias. Desde $12/mes.",
+      "Reservas online 24/7 para tu salón: cobra anticipos por Nequi o transferencia al agendar, recordatorios por WhatsApp y menos inasistencias. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/salones-belleza",
     images: [{ url: "/og?title=Salones%20de%20Belleza&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Salones de Belleza — AgenditApp" }],
   },
@@ -40,7 +40,7 @@ const SERVICE_SCHEMA = {
 
 const features = [
   { title: "Agenda personalizada por servicio", description: "Configura duraciones específicas para manicure, pedicure, tintes, cortes y tratamientos.", icon: "📅" },
-  { title: "Recordatorios automáticos", description: "Reduce ausencias hasta 70% con recordatorios por WhatsApp 24 horas antes.", icon: "📲" },
+  { title: "Recordatorios automáticos", description: "Menos ausencias con recordatorios por WhatsApp 24 horas antes.", icon: "📲" },
   { title: "Gestión de estilistas", description: "Asigna citas por estilista, controla horarios y disponibilidad en tiempo real.", icon: "👩‍🦰" },
   { title: "Catálogo de servicios", description: "Muestra tus servicios con precios y duración. Tus clientes reservan lo que necesitan.", icon: "💅" },
   { title: "Anticipos por Nequi o transferencia", description: "Tus clientas reservan y dejan un anticipo por Nequi o transferencia desde el mismo link — sin llamadas ni confirmaciones manuales.", icon: "💰" },
@@ -61,7 +61,7 @@ const INTRO = (
       Gestionar un salón de belleza con varios estilistas, duraciones de servicio distintas y citas back-to-back es un desafío logístico que el WhatsApp personal no puede resolver. Cuando una clienta cancela a última hora y ese espacio queda vacío, son ingresos directos perdidos. Cuando dos clientas quedan agendadas al mismo tiempo con la misma estilista, se convierte en caos.
     </p>
     <p>
-      AgenditApp fue diseñado exactamente para esto: cada estilista tiene su propio horario, las clientas reservan el servicio y la profesional que prefieren, y los recordatorios automáticos por WhatsApp —enviados desde <strong>tu propio número</strong>— reducen las ausencias hasta un 70%. Recuperas una hora diaria que antes dedicabas a coordinar citas por mensajes.
+      AgenditApp fue diseñado exactamente para esto: cada estilista tiene su propio horario, las clientas reservan el servicio y la profesional que prefieren, y los recordatorios automáticos por WhatsApp —enviados desde <strong>tu propio número</strong>— reducen las ausencias: 8 de cada 10 negocios que usan AgenditApp lo notan. Y dejas de pasar el día coordinando citas por mensajes.
     </p>
     <p>
       El sistema también te da visibilidad financiera: qué servicios generan más ingresos, cuáles estilistas tienen mayor ocupación y qué horarios son más rentables. Toma decisiones con datos, no con intuición.

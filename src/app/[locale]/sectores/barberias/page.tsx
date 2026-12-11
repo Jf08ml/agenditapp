@@ -64,7 +64,7 @@ const INTRO = (
       AgenditApp le da a cada barbero su propio calendario y disponibilidad. Los clientes reservan a su barbero favorito desde tu landing en segundos, sin llamar. El sistema bloquea automáticamente el tiempo exacto por servicio, evita solapamientos y envía recordatorios por WhatsApp desde <strong>tu propio número</strong> —no de un remitente genérico— lo que genera tasas de confirmación mucho más altas.
     </p>
     <p>
-      El resultado es una agenda que se llena sola: menos tiempo pegado al teléfono coordinando turnos, menos ausencias y más ingresos. Barberías que usan AgenditApp reportan reducciones de hasta un 70% en inasistencias y recuperan entre 1 y 2 horas diarias que antes dedicaban a gestión manual.
+      El resultado es una agenda que se llena sola: menos tiempo pegado al teléfono coordinando turnos, menos ausencias y más ingresos. En nuestra encuesta a clientes, 8 de cada 10 negocios dicen tener menos inasistencias, y casi la mitad destaca el tiempo que ahorra en gestión manual.
     </p>
   </>
 );
