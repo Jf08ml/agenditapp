@@ -56,6 +56,13 @@ const fadeUp: Variants = {
   animate: { opacity: 1, y: 0 },
 };
 
+// El H1 es el elemento LCP: se renderiza visible desde el HTML del servidor
+// (sin opacity: 0) para que el navegador lo pinte sin esperar al JS.
+const riseOnly: Variants = {
+  initial: { y: 16 },
+  animate: { y: 0 },
+};
+
 export default function Hero() {
   const t = useTranslations("Hero");
   const [open, setOpen] = useState(false);
@@ -143,7 +150,7 @@ export default function Hero() {
 
               {/* H1 — 3 líneas */}
               <motion.h1
-                variants={fadeUp}
+                variants={riseOnly}
                 transition={{ duration: 0.7 }}
                 className="leading-[1.02] tracking-[-0.035em] font-extrabold text-balance m-0"
                 style={{ fontSize: "clamp(36px, 5.5vw, 68px)" }}

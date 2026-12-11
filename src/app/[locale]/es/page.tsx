@@ -5,6 +5,8 @@ import PageHeader from "@/app/(landing)/components/ui/PageHeader";
 import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { DemoCtaButton } from "@/app/(landing)/components/ui/DemoCtaModal";
 import PromoPopup from "@/app/(landing)/components/ui/PromoPopup";
+import { ES } from "country-flag-icons/react/3x2";
+import HandUnderline from "@/app/(landing)/components/ui/HandUnderline";
 import { routing } from "@/i18n/routing";
 
 export const metadata: Metadata = {
@@ -117,10 +119,11 @@ export default function EspanaPage() {
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium text-brand mb-5"
               style={{ background: "color-mix(in srgb, var(--brand) 10%, transparent)" }}
             >
-              🇪🇸 Disponible en España
+              <ES aria-hidden className="w-5 h-auto rounded-[3px]" />{" "}Disponible en España
             </div>
             <h1 className="text-4xl sm:text-5xl font-semibold text-heading tracking-tight leading-tight mb-5">
-              Sistema de agendamiento online para negocios en España
+              Sistema de agendamiento online para negocios{" "}
+              <HandUnderline style={{ fontFamily: "var(--font-instrument-serif), Georgia, serif", fontStyle: "italic", fontWeight: 400 }}>en España</HandUnderline>
             </h1>
             <p className="text-lg text-body leading-relaxed max-w-2xl mx-auto mb-8">
               Miles de barberías, peluquerías y centros de estética en España gestionan sus
