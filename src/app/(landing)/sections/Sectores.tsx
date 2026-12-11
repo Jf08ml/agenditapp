@@ -8,7 +8,7 @@ import {
   Sparkle, Scissors, Flower, Eye, Stethoscope, Tooth,
   Brain, Barbell, GraduationCap, Star, type IconWeight,
 } from "@phosphor-icons/react";
-import { CO, MX, CL, AR, ES, CR, EC, PE } from "country-flag-icons/react/3x2";
+import { CO, MX, CL, AR, ES, CR, EC, PE, US } from "country-flag-icons/react/3x2";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 30 },
@@ -63,6 +63,7 @@ const PAISES_META = [
   { Flag: CR, href: "/cr" },
   { Flag: EC, href: "/ec" },
   { Flag: PE, href: "/pe" },
+  { Flag: US, href: "/estados-unidos" },
 ];
 
 export default function Sectores() {

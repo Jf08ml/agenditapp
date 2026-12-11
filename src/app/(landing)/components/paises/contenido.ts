@@ -11,7 +11,7 @@
 //   pero su disponibilidad depende del país: no afirmarla.
 // - Funciones: solo las que están en messages/es-419/Funcionalidades.json.
 
-export type CodigoPais = "mx" | "cl" | "ar" | "es" | "cr" | "ec" | "pe";
+export type CodigoPais = "mx" | "cl" | "ar" | "es" | "cr" | "ec" | "pe" | "us";
 
 export type ClientePais = {
   /** Debe coincidir con CLIENTES (logo) y, si respondió, con RESPUESTAS. */
@@ -207,6 +207,28 @@ export const CONTENIDO_PAISES: Record<CodigoPais, ContenidoPais> = {
       pagosFaq("Perú", "Yape, Plin o transferencia"),
       { q: "¿En qué moneda se pagan los planes?", a: MONEDA_USD },
       { q: "¿Mis clientes tienen que descargar una app para reservar?", a: "No. Reservan desde tu página web (tu-negocio.agenditapp.com o tu propio dominio en Marca Propia), desde el celular y sin descargar ninguna app." },
+    ],
+  },
+  us: {
+    pais: "Estados Unidos",
+    palabraCita: "cita",
+    local: {
+      titulo: "En español, en dólares y por WhatsApp",
+      parrafos: [
+        "En Miami, Houston, Los Ángeles o Nueva York, muchos salones, barberías y estéticas latinas trabajan con clientes que prefieren escribir por WhatsApp y en español. La mayoría de los sistemas de reservas de Estados Unidos están pensados en inglés y por SMS.",
+        "AgenditApp está hecho en español: tu panel, tu página de reservas y los mensajes de WhatsApp, que además puedes editar con el tono de tu negocio. Los planes se pagan en dólares, sin permanencia y sin comisión por cita.",
+      ],
+    },
+    transferencias: "Zelle o transferencia",
+    clientes: [],
+    faq: [
+      {
+        q: "¿AgenditApp está en español?",
+        a: "Sí. El panel para administrar tu negocio, tu página de reservas y los mensajes de WhatsApp están en español. Los textos de los mensajes son editables, así que puedes adaptarlos a tus clientes.",
+      },
+      whatsappFaq("Estados Unidos", "cita"),
+      pagosFaq("Estados Unidos", "Zelle o transferencia"),
+      { q: "¿En qué moneda se pagan los planes?", a: MONEDA_USD },
     ],
   },
 };
