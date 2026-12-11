@@ -71,6 +71,7 @@ export default function GimnasiosPage() {
         h1="Gimnasios y Fitness"
         description="Tus alumnos reservan su sesión con el entrenador que quieren, les llega el recordatorio por WhatsApp y tú ves la semana de todo el equipo."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-gimnasios.webp", alt: "Entrenador personal corrigiendo la técnica de una alumna con mancuernas" }}
         features={features}
         featuresHeading="Todo para optimizar tu gimnasio"
         faqs={FAQS}

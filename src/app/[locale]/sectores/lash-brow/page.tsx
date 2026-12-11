@@ -71,6 +71,7 @@ export default function LashBrowPage() {
         h1="Lash & Brow Studios"
         description="Optimiza tu agenda de extensiones de pestañas, microblading y servicios de cejas. Recordatorios automáticos, reservas online y gestión completa desde tu celular."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-lash.webp", alt: "Lash artist aplicando extensiones de pestañas a una clienta" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu estudio"
         faqs={FAQS}

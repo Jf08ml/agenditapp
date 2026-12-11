@@ -71,6 +71,7 @@ export default function PsicologiaPage() {
         h1="Psicología y Terapia"
         description="Sistema confidencial diseñado para profesionales de salud mental. Gestiona sesiones, recordatorios y seguimiento de pacientes con total privacidad."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-consultorios.webp", alt: "Consultorio de terapia con dos sillones, una libreta y una planta" }}
         features={features}
         featuresHeading="Todo para profesionalizar tu práctica"
         faqs={FAQS}

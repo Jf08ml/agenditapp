@@ -71,6 +71,7 @@ export default function SpasPage() {
         h1="Spas y Centros de Bienestar"
         description="Digitaliza tu spa con reservas online automáticas, gestión de terapeutas y salas, recordatorios por WhatsApp y control total de servicios wellness."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-spas.webp", alt: "Cabina de masajes lista para el siguiente cliente, con toallas y plantas" }}
         features={features}
         featuresHeading="Todo para gestionar tu spa profesionalmente"
         faqs={FAQS}

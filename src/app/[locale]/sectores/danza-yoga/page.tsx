@@ -71,6 +71,7 @@ export default function DanzaYogaPage() {
         h1="Escuelas de Danza y Yoga"
         description="Tus alumnos reservan su clase desde el celular, les llega el recordatorio por WhatsApp y tú ves la semana de cada instructor en un solo lugar."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-yoga.webp", alt: "Clase de yoga en un estudio con ventanales, vista desde el fondo del salón" }}
         features={features}
         featuresHeading="Todo para tu escuela de danza y yoga"
         faqs={FAQS}

@@ -80,6 +80,7 @@ export default function BarberiasPage() {
         h1="Barberías"
         description="Optimiza tu barbería con reservas online automáticas, control de turnos express y recordatorios por WhatsApp. Aumenta tu facturación sin perder tiempo."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-barberias.webp", alt: "Barbero haciendo un corte degradado mientras dos clientes esperan su turno" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu barbería"
         faqs={FAQS}

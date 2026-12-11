@@ -80,6 +80,7 @@ export default function SalonesBellezaPage() {
         h1="Sistema de Agendamiento para Salones de Belleza"
         description="Optimiza la gestión de tu salón con reservas online automáticas, recordatorios por WhatsApp y control completo de servicios y estilistas. Sin permanencia."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-salones.webp", alt: "Manicurista aplicando esmalte en gel en un salón de barrio, con la agenda abierta en el celular" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu salón"
         faqs={FAQS}

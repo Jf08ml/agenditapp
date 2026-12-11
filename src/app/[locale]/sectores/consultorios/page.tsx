@@ -71,6 +71,7 @@ export default function ConsultoriosPage() {
         h1="Consultorios y Clínicas"
         description="Moderniza tu consultorio con reservas online automáticas, control de pacientes, recordatorios por WhatsApp y agenda por profesional. Sin permanencia."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-consultorios.webp", alt: "Consultorio con dos sillones y una mesa auxiliar, con luz de tarde" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu consultorio"
         faqs={FAQS}

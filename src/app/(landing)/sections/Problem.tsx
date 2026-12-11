@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 
 // Solo se guarda aquí lo estructural (el tono, que determina íconos y
 // colores). El copy (título de columna + texto de cada item) vive en los
@@ -60,6 +61,22 @@ export default function Problem() {
           <p className="mt-4 text-[17px] text-[#64748B] leading-relaxed">
             {t("subheading")}
           </p>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="relative max-w-5xl mx-auto mb-12 aspect-[3/2] sm:aspect-[21/9] overflow-hidden rounded-[20px] shadow-card"
+        >
+          <Image
+            src="/fotos/problema-libreta.webp"
+            alt={t("imageAlt")}
+            fill
+            sizes="(min-width: 1024px) 1024px, 100vw"
+            className="object-cover object-[50%_70%]"
+          />
         </motion.div>
 
         {/* Cards */}
