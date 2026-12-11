@@ -105,9 +105,11 @@ export default async function RootLayout({
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content="AgenditApp" />
-        {/* Google tag (gtag.js) */}
+        {/* Google tag (gtag.js). La librería carga en lazyOnload (tras el evento
+            load) para no competir con el render; el stub de dataLayer de abajo
+            sí va en afterInteractive, así que los gtag() previos quedan en cola. */}
         <Script
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           src="https://www.googletagmanager.com/gtag/js?id=G-ERKL5G7HS8"
         />
         <Script

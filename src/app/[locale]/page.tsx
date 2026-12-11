@@ -106,22 +106,22 @@ export default async function Page({
       />
       <Hero />
       <ProofBar />
-      <QueObtendras />
-      <Problem />
-      <Reserva />
-      <Servicios />
-      <PagosVentas />
-      <WhatsAppShowcase />
-      <Software />
-      <Sectores />
-      <CasosDeExito />
-      <Ubicacion />
-      <ROICalculator />
-      <Precio />
-      <FAQ />
-      <Fundadores />
-      <DemoLead />
-      <Footer />
+      <div className="cv-auto"><QueObtendras /></div>
+      <div className="cv-auto"><Problem /></div>
+      <div className="cv-auto"><Reserva /></div>
+      <div className="cv-auto"><Servicios /></div>
+      <div className="cv-auto"><PagosVentas /></div>
+      <div className="cv-auto"><WhatsAppShowcase /></div>
+      <div className="cv-auto"><Software /></div>
+      <div className="cv-auto"><Sectores /></div>
+      <div className="cv-auto"><CasosDeExito /></div>
+      <div className="cv-auto"><Ubicacion /></div>
+      <div className="cv-auto"><ROICalculator /></div>
+      <div className="cv-auto"><Precio /></div>
+      <div className="cv-auto"><FAQ /></div>
+      <div className="cv-auto"><Fundadores /></div>
+      <div className="cv-auto"><DemoLead /></div>
+      <div className="cv-auto"><Footer /></div>
       <PromoPopup source="home" />
     </>
   );

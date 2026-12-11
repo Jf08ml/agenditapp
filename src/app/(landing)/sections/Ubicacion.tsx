@@ -57,7 +57,6 @@ export default function Ubicacion() {
                 <PhoneMockup
                   src="/screenshots/ubicacion-mockup.png"
                   alt={screenshotAlt}
-                  priority
                 />
               </motion.button>
 
