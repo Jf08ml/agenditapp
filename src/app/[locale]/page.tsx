@@ -17,6 +17,7 @@ import Ubicacion from "../(landing)/sections/Ubicacion";
 import ROICalculator from "../(landing)/sections/ROICalculator";
 import Precio from "../(landing)/sections/Precio";
 import FAQ from "../(landing)/sections/FAQ";
+import Fundadores from "../(landing)/sections/Fundadores";
 import DemoLead from "../(landing)/sections/DemoLead";
 import Footer from "../(landing)/sections/Footer";
 import PromoPopup from "../(landing)/components/ui/PromoPopup";
@@ -118,6 +119,7 @@ export default async function Page({
       <ROICalculator />
       <Precio />
       <FAQ />
+      <Fundadores />
       <DemoLead />
       <Footer />
       <PromoPopup source="home" />

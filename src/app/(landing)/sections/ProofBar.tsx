@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 
-const STAT_VALUES = ["+27K", "60%", "24/7", "4.9★"];
+const STAT_VALUES = ["+27K", "60%", "24/7", "4"];
 
 const LOGOS = [
   "Estudio Rosa",
