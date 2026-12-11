@@ -6,6 +6,7 @@ export const HREFLANG_ALTERNATES = {
   "es-ES": "https://agenditapp.com/es",
   "es-CR": "https://agenditapp.com/cr",
   "es-EC": "https://agenditapp.com/ec",
+  "es-PE": "https://agenditapp.com/pe",
   "x-default": "https://agenditapp.com",
 } as const;
 

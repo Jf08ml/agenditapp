@@ -259,6 +259,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${base}/pe`,
+      lastModified: "2026-12-11",
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     // Versión en inglés — solo las páginas que ya tienen contenido traducido
     // (ver `pathnames` en src/i18n/routing.ts). El resto de rutas todavía
     // no tiene versión en inglés y no debe listarse aquí.
