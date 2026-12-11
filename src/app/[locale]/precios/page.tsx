@@ -5,6 +5,7 @@ import SchemaOrg from "../../(landing)/components/seo/SchemaOrg";
 import PageHeader from "../../(landing)/components/ui/PageHeader";
 import PageFooter from "../../(landing)/components/ui/PageFooter";
 import Precio from "../../(landing)/sections/Precio";
+import PreciosPrueba from "../../(landing)/components/ui/PreciosPrueba";
 import { withEnglish } from "@/lib/hreflang";
 import { getPathname } from "@/i18n/navigation";
 import { ogLocale, ogAlternateLocale, type Locale } from "@/i18n/routing";
@@ -48,6 +49,16 @@ export default async function PreciosPage({
   ]);
   const canonical = `https://agenditapp.com${getPathname({ locale, href: "/precios" })}`;
   const faq = t.raw("faq") as Array<{ q: string; a: string }>;
+
+  const FAQ_SCHEMA = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
 
   const BREADCRUMB_SCHEMA = {
     "@context": "https://schema.org",
@@ -101,11 +112,13 @@ export default async function PreciosPage({
 
   return (
     <>
-      <SchemaOrg data={[BREADCRUMB_SCHEMA, OFFER_SCHEMA]} />
+      <SchemaOrg data={[BREADCRUMB_SCHEMA, OFFER_SCHEMA, FAQ_SCHEMA]} />
       <PageHeader />
 
       <main className="min-h-screen pt-28">
         <Precio asH1 />
+
+        <PreciosPrueba locale={locale} />
 
         {/* Comparativas — enlace contextual fondo de embudo */}
         <section className="pb-4 px-4 sm:px-6">
