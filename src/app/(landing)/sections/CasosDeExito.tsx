@@ -7,6 +7,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { logoDe } from "../components/clientes";
 import EncuestaClientes from "./EncuestaClientes";
+import HandUnderline from "../components/ui/HandUnderline";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 30 },
@@ -204,7 +205,7 @@ export default function CasosDeExito() {
                 fontWeight: 400,
               }}
             >
-              {t("heading.highlight")}
+              <HandUnderline>{t("heading.highlight")}</HandUnderline>
             </span>
           </h2>
           <p className="mt-4 text-[17px] text-muted leading-relaxed">
