@@ -4,14 +4,14 @@
     "prefix": "No nos creas a nosotros.",
     "highlight": "Escúchalos a ellas."
   },
-  "description": "Desde Colombia hasta Chile y Costa Rica, más de 27.000 citas han sido gestionadas con AgenditApp. Negocios reales, resultados reales.",
+  "description": "Desde Colombia hasta Chile y Costa Rica, más de 60.000 citas han sido gestionadas con AgenditApp. Negocios reales, resultados reales.",
   "verifiedLabel": "Cliente verificado",
   "prevAriaLabel": "Anterior",
   "nextAriaLabel": "Siguiente",
   "goToAriaLabel": "Ir a {name}",
   "trust": {
     "prefix": "Más de",
-    "highlight": "27.000 citas gestionadas",
+    "highlight": "60.000 citas gestionadas",
     "suffix": "en Latinoamérica con AgenditApp"
   },
   "items": [

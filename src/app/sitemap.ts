@@ -49,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${base}`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -73,19 +73,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/sectores/salones-belleza`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/sectores/barberias`,
-      lastModified: "2026-05-01",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/sectores/spas`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -115,7 +115,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/sectores/nutricion`,
-      lastModified: "2026-05-01",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -145,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/sectores/lash-brow`,
-      lastModified: "2026-05-01",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -169,7 +169,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/nosotros`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -225,37 +225,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Landings por país
     {
       url: `${base}/mx`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/cl`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/ar`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/es`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/cr`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${base}/ec`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -264,7 +264,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // no tiene versión en inglés y no debe listarse aquí.
     {
       url: `${base}${getPathname({ locale: "en", href: "/" })}`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "weekly",
       priority: 0.9,
     },

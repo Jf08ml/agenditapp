@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: { absolute: "Software para Spas y Centros de Bienestar | WhatsApp 24/7" },
   description:
-    "Sistema de reservas para spas y centros de bienestar: gestiona terapeutas, salas y WhatsApp desde tu número. Reduce ausencias 70%. Desde $12/mes.",
+    "Sistema de reservas para spas y centros de bienestar: gestiona terapeutas, salas y WhatsApp desde tu número. Menos ausencias. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/spas" },
   openGraph: {
     title: "Software para Spas y Centros de Bienestar | WhatsApp 24/7",
     description:
-      "Sistema de reservas para spas y centros de bienestar: gestiona terapeutas, salas y WhatsApp desde tu número. Reduce ausencias 70%. Desde $12/mes.",
+      "Sistema de reservas para spas y centros de bienestar: gestiona terapeutas, salas y WhatsApp desde tu número. Menos ausencias. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/spas",
     images: [{ url: "/og?title=Spas%20y%20Bienestar&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Spas y Centros de Bienestar — AgenditApp" }],
   },

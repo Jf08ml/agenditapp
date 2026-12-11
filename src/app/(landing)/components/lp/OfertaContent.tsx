@@ -29,7 +29,7 @@ const BENEFITS: Benefit[] = [
   {
     icon: "💬",
     title: "Recordatorios por WhatsApp",
-    desc: "Enviados desde tu propio número Business. Reducen las inasistencias hasta un 60%.",
+    desc: "Enviados desde tu propio número Business. 8 de cada 10 negocios dicen tener menos inasistencias.",
   },
   {
     icon: "✅",
@@ -120,7 +120,7 @@ export default function OfertaContent({
             por WhatsApp.
           </>
         }
-        subtitle="AgenditApp recibe reservas 24/7, confirma con tus clientes por WhatsApp y reduce las inasistencias hasta un 60%. Pruébalo gratis hoy."
+        subtitle="AgenditApp recibe reservas 24/7, confirma con tus clientes por WhatsApp y reduce las inasistencias. Pruébalo gratis hoy."
       />
 
       <LpProofStats />

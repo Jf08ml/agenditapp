@@ -56,8 +56,8 @@ const SECTORS = [
 ];
 
 const METRICS = [
-  { value: "+27K", label: "citas gestionadas" },
-  { value: "70%", label: "menos inasistencias" },
+  { value: "+60K", label: "citas gestionadas" },
+  { value: "8/10", label: "negocios con menos inasistencias" },
   { value: "24/7", label: "reservas automáticas" },
   { value: "$0", label: "comisiones por cita" },
 ];
@@ -275,7 +275,7 @@ export default function ArgentinaPage() {
               Tu próxima cita podría reservarse mientras lees esto
             </h2>
             <p className="text-body mb-8">
-              Únete a los negocios que ya gestionan más de 27.000 citas con AgenditApp
+              Únete a los negocios que ya gestionan más de 60.000 citas con AgenditApp
               sin depender de WhatsApp manual.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

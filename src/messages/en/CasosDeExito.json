@@ -4,14 +4,14 @@
     "prefix": "Don't take our word for it.",
     "highlight": "Hear it from them."
   },
-  "description": "More than 27,000 appointments have been managed with AgenditApp. Real businesses, real results.",
+  "description": "More than 60,000 appointments have been managed with AgenditApp. Real businesses, real results.",
   "verifiedLabel": "Verified customer",
   "prevAriaLabel": "Previous",
   "nextAriaLabel": "Next",
   "goToAriaLabel": "Go to {name}",
   "trust": {
     "prefix": "More than",
-    "highlight": "27,000 appointments managed",
+    "highlight": "60,000 appointments managed",
     "suffix": "with AgenditApp"
   },
   "items": [
