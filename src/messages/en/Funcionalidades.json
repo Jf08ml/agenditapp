@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Scheduling Software Features | AgenditApp",
-    "description": "24/7 online booking, automated WhatsApp reminders, client loyalty, staff management, commissions, and a booking website — all in one platform. No contracts.",
+    "description": "24/7 online booking, automated WhatsApp reminders, client loyalty, staff management, commissions and a booking website in one place. No contracts.",
     "ogTitle": "Features | AgenditApp Scheduling System",
     "ogDescription": "Explore every tool AgenditApp offers to automate bookings, WhatsApp messaging, client loyalty, and complete business management."
   },
@@ -21,7 +21,7 @@
       "categoria": "Scheduling & Bookings",
       "features": [
         { "nombre": "24/7 online booking", "descripcion": "Your clients book from your website anytime, with no phone calls or waiting." },
-        { "nombre": "Unlimited appointments", "descripcion": "Take as many bookings as you need — no monthly limits and no per-appointment fees." },
+        { "nombre": "Unlimited appointments", "descripcion": "Take as many bookings as you need. No monthly limits, no per-appointment fees." },
         { "nombre": "Simple visual calendar", "descripcion": "An intuitive calendar with day/week views and clear organization by staff member and service." },
         { "nombre": "Configurable services", "descripcion": "Set the duration, price, and availability of each service. Adjust your catalog whenever you want." },
         { "nombre": "Staff and business hours", "descripcion": "Configure working hours and availability for online booking to match how your business actually runs." },
@@ -61,7 +61,7 @@
     {
       "categoria": "Packages & Service Plans",
       "features": [
-        { "nombre": "Prepaid session packages", "descripcion": "Sell packages of multiple sessions for the same service — for example, 4 massage sessions — and the system automatically deducts each session your client uses. Exclusive to the Own Brand plan." },
+        { "nombre": "Prepaid session packages", "descripcion": "Sell packages of multiple sessions for the same service (for example, 4 massage sessions) and the system automatically deducts each session your client uses. Exclusive to the Own Brand plan." },
         { "nombre": "Remaining session tracking", "descripcion": "Check at any time how many sessions each client has left in their package, with no need for a separate spreadsheet." }
       ]
     },

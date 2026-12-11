@@ -147,28 +147,28 @@ const valores: {
     color: "#EA580C",
     titulo: "Simplicidad ante todo",
     descripcion:
-      "Un dueño de salón no debería necesitar un manual para digitalizar su negocio. Cada función de AgenditApp está diseñada para ser usada desde el primer día, sin capacitación técnica.",
+      "Si para usarlo hay que leer un manual, lo hicimos mal. Queremos que el dueño de un salón lo entienda el primer día, sin que nadie le explique.",
   },
   {
     Icon: GlobeSimple,
     color: "#059669",
     titulo: "Construido para Latinoamérica",
     descripcion:
-      "No somos una adaptación de software extranjero. AgenditApp nació en Colombia pensando en WhatsApp como canal principal, en pesos y dólares, con soporte en español real.",
+      "AgenditApp nació en Neiva, no es una traducción de un programa gringo. Por eso todo gira alrededor de WhatsApp, y el soporte te lo damos nosotros, en español.",
   },
   {
     Icon: Cpu,
     color: "#D97706",
     titulo: "Automatización que libera tiempo",
     descripcion:
-      "Cada minuto que un dueño de negocio pasa gestionando citas manualmente es un minuto que no pasa atendiendo clientes o descansando. Automatizamos lo repetitivo para que ellos hagan lo que importa.",
+      "Confirmar citas una por una no le deja plata a nadie. Eso lo hace el sistema, y tú usas ese tiempo para atender o para descansar.",
   },
   {
     Icon: HandHeart,
     color: "#0D9488",
     titulo: "Éxito compartido",
     descripcion:
-      "Cobramos mensualmente solo si nuestros clientes siguen usándonos. Sin permanencias ni cláusulas. Si AgenditApp no entrega valor, el cliente se va — y eso nos obliga a mejorar constantemente.",
+      "No hay permanencia. Si AgenditApp no te sirve, te vas cuando quieras, y eso nos obliga a mejorarlo cada mes.",
   },
 ];
 
@@ -214,10 +214,9 @@ export default function NosotrosPage() {
               <span className="text-brand">dejen de perder citas</span>
             </h1>
             <p className="text-lg text-body leading-relaxed max-w-2xl mx-auto">
-              Somos un equipo colombiano que vio de cerca el problema: miles de
-              salones, barberías, consultorios y negocios de servicios perdiendo
-              clientes y tiempo por gestionar su agenda en papel o por WhatsApp
-              manual. Decidimos resolverlo.
+              Somos un equipo pequeño de Neiva. Vimos a negocios de aquí perder
+              clientes y horas llevando la agenda en una libreta y en el chat de
+              WhatsApp, y quisimos hacerles la vida más fácil.
             </p>
           </div>
         </section>
@@ -248,39 +247,32 @@ export default function NosotrosPage() {
             </h2>
             <div className="prose-custom space-y-4 text-body leading-relaxed">
               <p>
-                AgenditApp nació en Colombia en 2024 a partir de una observación
-                simple: los negocios de servicios — salones de belleza,
-                barberías, consultorios, spas — son el motor económico de miles
-                de comunidades en Latinoamérica, pero operan con herramientas de
-                hace 20 años.
+                AgenditApp nació en Colombia en 2024. Los salones, las barberías,
+                los consultorios y los spas mueven la economía de cualquier barrio,
+                y muchos todavía llevan la agenda como hace 20 años: en una
+                libreta.
               </p>
               <p>
                 Esa observación no vino de un estudio de mercado. Juan Mosquera,
                 fundador de AgenditApp, la vivió de primera mano en Neiva,
                 capital del Huila, donde nació, creció y estudió ingeniería de
                 software. Viendo cómo un negocio cercano gestionaba su agenda en
-                papel y por WhatsApp —perdiendo citas, olvidando confirmaciones,
-                desorganizando su semana— entendió que el problema no era de
-                actitud sino de herramientas. Decidió construir la que hubiera
+                papel y por WhatsApp, y cómo se le perdían citas y confirmaciones
+                cada semana, entendió que el problema no era de ganas sino de
+                herramientas. Decidió construir la que hubiera
                 querido que tuvieran.
               </p>
               <p>
-                Una libreta, un grupo de WhatsApp y la memoria del dueño no
-                escalan. Cada ausencia de cliente, cada cita mal coordinada,
-                cada hora perdida en recordatorios manuales es dinero que se va
-                y tiempo que no vuelve.
+                Con cinco citas al día, la libreta y la memoria alcanzan. Con
+                veinte, ya no: alguien no llega, dos clientes quedan a la misma
+                hora, y la noche se va contestando mensajes.
               </p>
               <p>
                 Antes de escribir la primera línea de código, Juan evaluó lo que
-                existía: Fresha, Booksy, AgendaPro, Square — las plataformas
-                líderes del mercado. El diagnóstico fue claro. Ninguna tenía
-                WhatsApp integrado de verdad, el canal donde los colombianos
-                coordinan todo. Las que se acercaban costaban entre $30 y $60
-                USD al mes, inaccesibles para la mayoría de negocios pequeños. Y
-                las que eran más baratas eran tan complejas que requerían
-                configuración técnica que el dueño de una barbería no tiene
-                tiempo ni interés de hacer. El mercado tenía software. No tenía
-                el software correcto.
+                existía: Fresha, Booksy, AgendaPro, Square. En ninguna el WhatsApp era el
+                centro, y aquí es por donde se coordina todo. Varias cobraban en dólares por cada
+                profesional, y otras pedían una configuración que el dueño de una
+                barbería no tiene tiempo de hacer.
               </p>
               <p>
                 Construimos AgenditApp desde cero para este contexto:
@@ -289,11 +281,8 @@ export default function NosotrosPage() {
                 salón puede usar desde el primer día sin necesitar un técnico.
               </p>
               <p>
-                Hoy, más de 60.000 citas han sido gestionadas a través de
-                AgenditApp en 9 países, de México a Argentina, además de España y
-                Estados Unidos — cada una es
-                un cliente que llegó a tiempo, una ausencia que no ocurrió, un
-                negocio que ganó.
+                Hoy van más de 60.000 citas agendadas con AgenditApp, en 9 países:
+                de México a Argentina, y también en España y Estados Unidos.
               </p>
             </div>
           </div>
@@ -392,8 +381,8 @@ export default function NosotrosPage() {
               El equipo detrás de AgenditApp
             </h2>
             <p className="text-body text-center mb-10 max-w-xl mx-auto">
-              Dos personas construyendo el software que hubieran querido tener
-              cuando gestionaban su propio negocio.
+              Somos dos, haciendo el programa que le hubiera servido a ese
+              negocio de Neiva.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {EQUIPO.map((persona) => (

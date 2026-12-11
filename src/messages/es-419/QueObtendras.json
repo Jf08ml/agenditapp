@@ -1,22 +1,22 @@
 {
-  "badge": "Tus 3 grandes ganancias",
+  "badge": "Lo que cambia en tu día",
   "heading": "¿Qué obtendrás?",
-  "subheading": "Las herramientas más valoradas por nuestros usuarios para automatizar su día a día y escalar sus ventas.",
+  "subheading": "Esto es lo que más nos cuentan los negocios después de unas semanas usando AgenditApp.",
   "features": [
     {
-      "title": "Control que multiplica ingresos",
-      "hook": "Convierte el desorden en claridad.",
-      "description": "Deja atrás las libretas y controla exactamente qué servicios, empleados y clientes te dejan más dinero. Dispara tus ventas con campañas de WhatsApp y programas de fidelidad."
+      "title": "Sabes qué te deja plata",
+      "hook": "Se acabó la libreta.",
+      "description": "Ves qué servicios, qué profesionales y qué clientes te dejan más ingresos. Y cuando la semana viene floja, mandas una campaña por WhatsApp o premias a los clientes que más vuelven."
     },
     {
-      "title": "Agenda en piloto automático",
-      "hook": "Que tu negocio trabaje para ti.",
-      "description": "Olvídate de contestar chats interminables. Tus clientes reservan 24/7 mientras el sistema confirma automáticamente y envía recordatorios por WhatsApp para acabar con las inasistencias."
+      "title": "Una agenda que se llena sola",
+      "hook": "Menos chats, más citas.",
+      "description": "Tus clientes reservan desde un enlace, a la hora que quieran. El sistema les confirma y les recuerda la cita por WhatsApp, así que te escriben menos y faltan menos."
     },
     {
-      "title": "Prestigio que inspira confianza",
-      "hook": "Destaca por encima del resto.",
-      "description": "Destaca de la competencia con una presencia online impecable bajo tu propia marca y dominio. Administra todo desde tu celular con la tranquilidad de que tu información está 100% segura en la nube."
+      "title": "Una imagen más profesional",
+      "hook": "Tu página, con tu marca.",
+      "description": "Tus clientes reservan en una página con tu logo, tus colores y, si quieres, tu propio dominio. Tú lo manejas todo desde el celular y la información queda guardada en la nube."
     }
   ]
 }

@@ -43,13 +43,13 @@ const FAQS = [
   { q: "¿Los recordatorios pueden incluir indicaciones previas a la cita dental?", a: "Sí. Personalizas el mensaje de recordatorio: 'Recuerda no consumir alimentos 2 horas antes', 'Trae tu radiografía', etc. Se envía automáticamente desde el número de tu consultorio." },
   { q: "¿Puedo gestionar múltiples odontólogos con especialidades distintas?", a: "Sí. Cada odontólogo tiene su perfil, agenda y servicios asignados. Puedes tener general, ortodoncista, endodoncista, etc., todos gestionados desde el mismo panel." },
   { q: "¿Los pacientes pueden agendar sin llamar al consultorio?", a: "Exactamente. Tus pacientes reservan desde tu página web 24/7, eligen el tipo de servicio, el profesional y el horario disponible, sin necesidad de llamar o esperar en lista." },
-  { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes comienzan desde $12 USD al mes. Sin permanencia, sin contrato — cancelas cuando quieras. Reservas ilimitadas incluidas en todos los planes." },
+  { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes comienzan desde $12 USD al mes. No hay permanencia: cancelas cuando quieras. Reservas ilimitadas incluidas en todos los planes." },
 ];
 
 const INTRO = (
   <>
     <p>
-      La odontología tiene una complejidad de agenda particular: los tratamientos se extienden en múltiples sesiones (endodoncia, ortodoncia, prótesis), los pacientes tienen distintos odontólogos y una cita perdida no solo genera un hueco en la agenda —rompe un protocolo clínico. El problema frecuente es el paciente que después de la primera cita no regresa para las sesiones de continuación.
+      En odontología un tratamiento rara vez se hace en una sola cita: una endodoncia, una ortodoncia o una prótesis toman varias sesiones, a veces con distintos odontólogos. Cuando el paciente falta, no solo queda un hueco en la agenda, también se atrasa el tratamiento. Y el caso más común es el paciente que viene a la primera cita y no vuelve.
     </p>
     <p>
       AgenditApp permite gestionar tratamientos multi-sesión creando servicios específicos para cada etapa. Los recordatorios automáticos aseguran que el paciente llegue a su próxima cita sin que tengas que llamarlo. Y cuando el mensaje llega desde <strong>tu propio número de WhatsApp</strong>, la tasa de confirmación es significativamente mayor que la de un remitente genérico.

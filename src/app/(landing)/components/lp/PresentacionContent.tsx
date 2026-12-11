@@ -142,7 +142,7 @@ export default function PresentacionContent() {
             </h2>
             <p className="mt-4 text-base text-body leading-relaxed">
               Activa tu cuenta con 7 días de acceso completo. Después, el plan
-              gratuito para siempre — o elige uno de pago cuando quieras.
+              gratuito para siempre, o elige uno de pago cuando quieras.
             </p>
           </motion.div>
 

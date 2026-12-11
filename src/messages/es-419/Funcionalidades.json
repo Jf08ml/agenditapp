@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Funcionalidades del Software de Agendamiento | AgenditApp",
-    "description": "Reservas 24/7, WhatsApp automático, fidelización, gestión de empleados, comisiones y página web — todo en una sola plataforma. Sin permanencia.",
+    "description": "Reservas 24/7, WhatsApp automático, fidelización, gestión de empleados, comisiones y página web en un solo lugar. Sin permanencia.",
     "ogTitle": "Funcionalidades | Sistema de Agendamiento AgenditApp",
     "ogDescription": "Conoce todas las herramientas que ofrece AgenditApp para automatizar reservas, WhatsApp, fidelidad y gestión completa del negocio."
   },
@@ -61,7 +61,7 @@
     {
       "categoria": "Paquetes y Planes de Servicios",
       "features": [
-        { "nombre": "Paquetes de sesiones prepagadas", "descripcion": "Vende paquetes de varias sesiones de un mismo servicio —por ejemplo, 4 sesiones de masaje— y el sistema descuenta automáticamente cada sesión que tu cliente utiliza. Exclusivo del plan Marca Propia." },
+        { "nombre": "Paquetes de sesiones prepagadas", "descripcion": "Vende paquetes de varias sesiones de un mismo servicio (por ejemplo, 4 sesiones de masaje) y el sistema descuenta automáticamente cada sesión que tu cliente utiliza. Exclusivo del plan Marca Propia." },
         { "nombre": "Seguimiento de sesiones restantes", "descripcion": "Consulta en cualquier momento cuántas sesiones le quedan a cada cliente de su paquete, sin llevar el conteo aparte." }
       ]
     },

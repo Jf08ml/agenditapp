@@ -43,7 +43,7 @@ const features = [
   { title: "Recordatorios automáticos", description: "Menos ausencias con recordatorios por WhatsApp 24 horas antes.", icon: "📲" },
   { title: "Gestión de estilistas", description: "Asigna citas por estilista, controla horarios y disponibilidad en tiempo real.", icon: "👩‍🦰" },
   { title: "Catálogo de servicios", description: "Muestra tus servicios con precios y duración. Tus clientes reservan lo que necesitan.", icon: "💅" },
-  { title: "Anticipos por Nequi o transferencia", description: "Tus clientas reservan y dejan un anticipo por Nequi o transferencia desde el mismo link — sin llamadas ni confirmaciones manuales.", icon: "💰" },
+  { title: "Anticipos por Nequi o transferencia", description: "Tus clientas reservan y dejan un anticipo por Nequi o transferencia desde el mismo link, sin llamadas ni confirmaciones a mano.", icon: "💰" },
   { title: "Página web incluida", description: "Landing personalizada para que tus clientes reserven online 24/7.", icon: "🌐" },
 ];
 
@@ -51,7 +51,7 @@ const FAQS = [
   { q: "¿Puedo gestionar múltiples estilistas con horarios distintos?", a: "Sí. AgenditApp permite crear perfiles por estilista, asignar servicios específicos a cada uno y gestionar su disponibilidad de forma independiente. Los clientes pueden elegir con quién quieren ser atendidos al reservar." },
   { q: "¿Los recordatorios de WhatsApp salen desde mi número del salón?", a: "Exactamente. A diferencia de otras plataformas que envían desde números genéricos, AgenditApp configura los recordatorios para que salgan desde el número de WhatsApp de tu negocio, lo que aumenta la tasa de apertura y respuesta." },
   { q: "¿Puedo mostrar mis servicios con precios y duración?", a: "Sí. Puedes crear un catálogo completo de servicios con nombre, descripción, duración y precio. Tus clientes ven exactamente qué van a recibir y por cuánto tiempo al momento de reservar." },
-  { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes comienzan desde $12 USD al mes. No hay permanencias ni cláusulas de fidelidad — pagas mes a mes y puedes cancelar cuando quieras." },
+  { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes comienzan desde $12 USD al mes. No hay permanencia: pagas mes a mes y cancelas cuando quieras." },
   { q: "¿Mis clientes necesitan descargar alguna aplicación?", a: "No. Tus clientes reservan directamente desde tu página web personalizada usando el navegador de su celular, sin necesidad de descargar nada." },
 ];
 
@@ -61,7 +61,7 @@ const INTRO = (
       Gestionar un salón de belleza con varios estilistas, duraciones de servicio distintas y citas back-to-back es un desafío logístico que el WhatsApp personal no puede resolver. Cuando una clienta cancela a última hora y ese espacio queda vacío, son ingresos directos perdidos. Cuando dos clientas quedan agendadas al mismo tiempo con la misma estilista, se convierte en caos.
     </p>
     <p>
-      AgenditApp fue diseñado exactamente para esto: cada estilista tiene su propio horario, las clientas reservan el servicio y la profesional que prefieren, y los recordatorios automáticos por WhatsApp —enviados desde <strong>tu propio número</strong>— reducen las ausencias: 8 de cada 10 negocios que usan AgenditApp lo notan. Y dejas de pasar el día coordinando citas por mensajes.
+      Para eso hicimos AgenditApp: cada estilista tiene su propio horario, la clienta escoge el servicio y la profesional que prefiere, y los recordatorios le llegan por WhatsApp desde <strong>tu propio número</strong>. En nuestra encuesta, 8 de cada 10 negocios dicen que les fallan menos clientes. Y dejas de pasar el día coordinando citas por mensajes.
     </p>
     <p>
       El sistema también te da visibilidad financiera: qué servicios generan más ingresos, cuáles estilistas tienen mayor ocupación y qué horarios son más rentables. Toma decisiones con datos, no con intuición.

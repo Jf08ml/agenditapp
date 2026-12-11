@@ -1,31 +1,31 @@
 {
   "badge": "Plataforma completa",
-  "heading": "El software de gestión y reservas <highlight>más completo</highlight> a tu medida",
-  "subheading": "Estas son las funciones favoritas de nuestros clientes para ahorrar tiempo, reducir inasistencias y multiplicar sus ingresos gracias a su agenda digital.",
+  "heading": "Agenda, clientes y caja <highlight>en un solo lugar</highlight>",
+  "subheading": "Estas son las funciones que más usan nuestros clientes en el día a día.",
   "features": [
     {
-      "title": "Fidelidad y Retención",
-      "description": "Fideliza clientes con recompensas y mejora su experiencia con reservas fáciles y recordatorios automáticos."
+      "title": "Clientes que vuelven",
+      "description": "Premia a tus clientes frecuentes y hazles fácil volver a reservar, con recordatorios que les llegan solos."
     },
     {
-      "title": "Presencia Digital",
-      "description": "Landing profesional con dominio propio, diseño responsive y SEO optimizado para atraer más clientes."
+      "title": "Tu página de reservas",
+      "description": "Una página con tus servicios y precios, que se ve bien en el celular y está pensada para aparecer en Google. Puede ir en tu propio dominio."
     },
     {
-      "title": "Campañas y Crecimiento",
-      "description": "Envía campañas masivas por WhatsApp, segmentando a tus clientes para lograr mayor efectividad en ventas."
+      "title": "Campañas por WhatsApp",
+      "description": "Escríbele a un grupo de clientes a la vez: los que no vienen hace dos meses, los de uñas, los de barba."
     },
     {
-      "title": "Branding, Seguridad y Soporte",
-      "description": "Plataforma segura en la nube, personalizable, con acceso total, soporte dedicado y actualizaciones automáticas."
+      "title": "Tu marca y nuestro soporte",
+      "description": "Personalizas colores y logo, tu información queda en la nube y, si algo no te cuadra, nos escribes y te ayudamos."
     },
     {
-      "title": "Fácil de Usar",
-      "description": "Recibe reservas online ilimitadas sin interrupciones, gestionando fácilmente tu agenda, servicios y horarios."
+      "title": "Fácil de usar",
+      "description": "Reservas online sin límite. Cambias un horario o un precio en un minuto, sin llamar a nadie."
     },
     {
-      "title": "Gestión de Negocio",
-      "description": "Gestiona empleados, clientes, comisiones y caja, usando analíticas para controlar todo el negocio."
+      "title": "El negocio en números",
+      "description": "Empleados, comisiones, caja y reportes en el mismo lugar donde llevas la agenda."
     }
   ]
 }

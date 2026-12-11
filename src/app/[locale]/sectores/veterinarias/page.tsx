@@ -52,7 +52,7 @@ const INTRO = (
       Las veterinarias gestionan una complejidad particular: la misma familia puede tener 2 o 3 mascotas con calendarios independientes de vacunas, desparasitaciones y controles. Cuando esto se maneja en papel o por WhatsApp, es fácil que una mascota se salte su vacuna anual o un control post-quirúrgico. Eso es un riesgo de salud y una pérdida de ingresos recurrentes.
     </p>
     <p>
-      AgenditApp permite crear servicios específicos por tipo de atención —consulta médica, baño y corte, vacunación, seguimiento de cirugía— cada uno con su duración y precio. Los recordatorios automáticos por <strong>WhatsApp</strong> aseguran que los dueños lleguen a los controles anuales sin que tengas que hacer seguimiento manual. Esto convierte la medicina preventiva en un flujo de agenda predecible.
+      En AgenditApp cada tipo de atención (consulta, baño y corte, vacunación, control de cirugía) es un servicio con su duración y su precio. El recordatorio le llega al dueño por <strong>WhatsApp</strong> antes de la cita, así que no tienes que estar llamando a nadie para que no se le olvide.
     </p>
     <p>
       Para clínicas con varios veterinarios y área de grooming, cada servicio y profesional tiene su propia disponibilidad desde el mismo panel. Tus clientes reservan online 24/7, sin llamar, y reciben confirmación instantánea con los datos de la cita.

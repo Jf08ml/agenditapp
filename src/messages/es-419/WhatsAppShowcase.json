@@ -1,16 +1,16 @@
 {
-  "badge": "WhatsApp es nuestro corazón",
+  "badge": "Todo pasa por WhatsApp",
   "heading": {
-    "prefix": "El único sistema que habla por ti,",
-    "highlight": "en tu número."
+    "prefix": "Tu agenda le escribe a tus clientes",
+    "highlight": "desde tu número."
   },
-  "description": "Mientras otros te cobran cada mensaje, nosotros automatizamos confirmación, recordatorios y campañas — todo desde tu WhatsApp Business.",
+  "description": "Otros sistemas te cobran cada mensaje. Aquí la confirmación, los recordatorios y las campañas salen de tu propio WhatsApp Business, y tu cliente ve tu nombre, no el nuestro.",
   "bullets": [
     "Confirmación automática al reservar",
     "1 o 2 recordatorios programables",
     "Cliente confirma o cancela con 1 toque",
-    "Campañas masivas segmentadas",
-    "Mensajes 100% editables a tu tono"
+    "Campañas a grupos de clientes",
+    "Mensajes escritos a tu manera"
   ],
   "phone": {
     "businessName": "Estudio Rosa",

@@ -1,16 +1,16 @@
 {
-  "badge": "WhatsApp automation, done right",
+  "badge": "Everything happens on WhatsApp",
   "heading": {
-    "prefix": "The only booking system that messages clients for you,",
+    "prefix": "Your calendar messages your clients",
     "highlight": "from your own number."
   },
-  "description": "While other platforms charge you per text message, AgenditApp automates confirmations, reminders, and campaigns — sent straight from your own WhatsApp Business number. It's one of the highest open-rate channels out there, and most scheduling tools don't offer it at all.",
+  "description": "Other platforms charge you per message. Here, confirmations, reminders and campaigns go out from your own WhatsApp Business number, and your client sees your name, not ours.",
   "bullets": [
     "Automatic confirmation on every booking",
     "1 or 2 scheduled reminders",
     "Clients confirm or cancel with one tap",
-    "Segmented bulk campaigns",
-    "Fully editable messages, in your own voice"
+    "Campaigns to groups of clients",
+    "Messages written your way"
   ],
   "phone": {
     "businessName": "Estudio Rosa",

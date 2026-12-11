@@ -34,14 +34,14 @@ const features = [
   { title: "Recordatorios automáticos", description: "Notificaciones por WhatsApp para tus alumnos antes de cada clase.", icon: "📲" },
   { title: "Control por alumno", description: "Historial de clases, niveles y seguimiento de progreso individual.", icon: "📚" },
   { title: "Clases presenciales y virtuales", description: "Gestiona clases en tu estudio y sesiones online en el mismo sistema.", icon: "💻" },
-  { title: "Talleres y grupos", description: "Agenda talleres grupales, clases de ensamble y eventos musicales especiales.", icon: "🎵" },
+  { title: "Paquetes de clases", description: "Vende paquetes prepagados (por ejemplo, 4 clases al mes) y el sistema descuenta cada clase que se toma.", icon: "🎵" },
   { title: "Página web incluida", description: "Landing profesional para que tus alumnos reserven clases online 24/7.", icon: "🌐" },
 ];
 
 const FAQS = [
   { q: "¿Puedo gestionar múltiples profesores con instrumentos distintos?", a: "Sí. Cada profesor tiene su propio perfil, horario y lista de instrumentos que enseña. Los alumnos filtran por instrumento y profesor al momento de reservar." },
   { q: "¿Se pueden agendar clases recurrentes semanales automáticamente?", a: "Sí. Puedes configurar clases regulares con horario fijo para cada alumno, y el sistema las gestiona semana a semana sin que tengas que reagendar manualmente." },
-  { q: "¿Funciona para clases individuales y talleres grupales al mismo tiempo?", a: "Perfectamente. Tienes ambas modalidades: clases individuales con cupo único y talleres o grupos con cupos definidos, todo en la misma plataforma." },
+  { q: "¿Sirve para talleres grupales?", a: "Puedes agendarlos, pero hoy no hay límite automático de cupos ni lista de espera: cuándo cerrar un grupo lleno lo decides tú. Donde más se aprovecha es en clases particulares y clases de prueba." },
   { q: "¿Los alumnos pueden reservar su primera clase de prueba online?", a: "Sí. Puedes crear un servicio de 'Clase de prueba' con precio especial o gratuito, y los interesados lo reservan directamente desde tu página web." },
   { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes van desde $12 USD al mes, sin permanencia. Cancelas cuando quieras. Incluye reservas ilimitadas y panel administrativo completo." },
 ];
@@ -49,13 +49,13 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      Un profesor de música o academia tiene un desafío de agenda que parece simple pero no lo es: cada alumno tiene nivel, instrumento y posiblemente profesor diferente. Gestionar esto por WhatsApp —coordinar cambios de horario, recuperar clases por lluvias o festivos, atender alumnos nuevos que quieren una clase de prueba— genera una distracción constante que resta tiempo de enseñanza.
+      La agenda de un profesor de música parece sencilla hasta que se llena: cada alumno con su nivel, su instrumento y a veces su profesor. Entre cambios de horario, clases que hay que recuperar por un festivo y gente nueva que pregunta por una clase de prueba, el WhatsApp no para y el tiempo sale de las horas de enseñar.
     </p>
     <p>
       AgenditApp permite crear servicios por instrumento y nivel (piano iniciación, guitarra intermedio, canto), asignar profesores con sus propios horarios, y dejar que alumnos y padres reserven directamente desde tu landing. Los recordatorios automáticos reducen significativamente los &ldquo;se me olvidó la clase&rdquo; y las clases de recuperación se agendan como cualquier otro servicio, sin generar una cadena de mensajes en WhatsApp.
     </p>
     <p>
-      Para academias con varios profesores, el panel central muestra la ocupación de toda la escuela. Sabes qué instrumento tiene más demanda, qué horarios están llenos y dónde hay disponibilidad para nuevos alumnos —sin tener que preguntar a cada profesor por separado.
+      Para academias con varios profesores, el panel central muestra la ocupación de toda la escuela. Sabes qué instrumento se pide más, qué horarios están llenos y dónde caben alumnos nuevos, sin preguntarle a cada profesor.
     </p>
   </>
 );
@@ -80,7 +80,7 @@ export default function MusicaPage() {
         ]}
         relatedSectors={[
           { title: "Tutores y Academias", slug: "tutorias", icon: "📚", description: "Sistema de reservas para clases particulares y academias" },
-          { title: "Escuelas de Danza y Yoga", slug: "danza-yoga", icon: "💃", description: "Gestión de clases grupales y talleres" },
+          { title: "Escuelas de Danza y Yoga", slug: "danza-yoga", icon: "💃", description: "Reservas de clases y horarios por instructor" },
           { title: "Fotógrafos y Estudios", slug: "fotografia", icon: "📸", description: "Reserva de sesiones y gestión de agenda creativa" },
         ]}
         ctaHeading="¿Listo para profesionalizar tu enseñanza?"

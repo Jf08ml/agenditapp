@@ -1,31 +1,31 @@
 {
   "badge": "All-in-one platform",
-  "heading": "The <highlight>most complete</highlight> scheduling and business-management software, built around you",
-  "subheading": "These are the features our customers rely on most to save time, cut no-shows, and grow revenue with a smarter digital calendar.",
+  "heading": "Calendar, clients and cash <highlight>in one place</highlight>",
+  "subheading": "These are the features our customers use most, day to day.",
   "features": [
     {
-      "title": "Loyalty & Retention",
-      "description": "Keep clients coming back with rewards, effortless booking, and automatic reminders that improve every visit."
+      "title": "Clients who come back",
+      "description": "Reward your regulars and make it easy for them to book again, with reminders that go out on their own."
     },
     {
-      "title": "Digital Presence",
-      "description": "A professional booking page with your own domain, responsive design, and built-in SEO to help new clients find you."
+      "title": "Your booking page",
+      "description": "A page with your services and prices that looks good on a phone and is built to show up on Google. It can live on your own domain."
     },
     {
-      "title": "Campaigns & Growth",
-      "description": "Run targeted WhatsApp campaigns segmented by client type to get stronger results from every promotion."
+      "title": "WhatsApp campaigns",
+      "description": "Message a group of clients at once: the ones you haven't seen in two months, your nail clients, your beard clients."
     },
     {
-      "title": "Branding, Security & Support",
-      "description": "A secure, customizable cloud platform with full access, dedicated support, and automatic updates — no extra work on your end."
+      "title": "Your brand, our support",
+      "description": "Set your colors and logo, keep your data in the cloud, and if something doesn't make sense, message us and we'll help."
     },
     {
-      "title": "Easy to Use",
-      "description": "Take unlimited online bookings around the clock while easily managing your calendar, services, and hours."
+      "title": "Easy to use",
+      "description": "Unlimited online bookings. Change a time slot or a price in a minute, without calling anyone."
     },
     {
-      "title": "Business Management",
-      "description": "Manage staff, clients, commissions, and cash flow, with analytics that keep your whole business under control."
+      "title": "Your business in numbers",
+      "description": "Staff, commissions, cash and reports in the same place as your calendar."
     }
   ]
 }
