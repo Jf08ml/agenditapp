@@ -46,6 +46,8 @@ excerpt: "Resumen de 1–2 frases que aparece en la card del listado /blog."
 ---
 ```
 
+Opcional: `updatedAt: "2026-12-11"` cuando cambias un artículo de forma relevante. Se usa como `dateModified` del schema, `modified_time` de Open Graph y `lastmod` del sitemap (así IndexNow lo reenvía tras el deploy). Si el artículo tiene una sección `## Preguntas frecuentes` (o `## Frequently asked questions`) con cada pregunta en una línea `**en negrita**` y la respuesta debajo, se genera automáticamente el schema `FAQPage`.
+
 **Categorías disponibles** (afectan el color del badge):
 
 | Valor | Color |

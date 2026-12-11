@@ -24,6 +24,8 @@ export interface PostMeta {
   seoTitle?: string;
   description: string;
   publishedAt: string;
+  /** Opcional: fecha de la última actualización relevante (YYYY-MM-DD). */
+  updatedAt?: string;
   keywords: string[];
   readingTime: string;
   category: string;
@@ -138,6 +140,60 @@ export function getAllCategories(locale: Locale = routing.defaultLocale): string
   return [...counts.entries()]
     .sort((a, b) => b[1] - a[1])
     .map(([category]) => category);
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+const FAQ_HEADING = /^##\s+(preguntas frecuentes|frequently asked questions|faq)\s*$/i;
+
+/** Quita el formato Markdown para dejar texto plano (para JSON-LD). */
+function plainText(md: string) {
+  return md
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/(^|[^*])\*([^*]+)\*/g, "$1$2")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * Extrae las preguntas de la sección "## Preguntas frecuentes" /
+ * "## Frequently asked questions" de un artículo para emitir el schema
+ * FAQPage. Cada pregunta es una línea en negrita (`**¿...?**`) o un `###`,
+ * seguida de su respuesta. La sección termina en el siguiente `##`.
+ */
+export function getPostFaqs(content: string): FaqItem[] {
+  const lines = content.split(/\r?\n/);
+  const start = lines.findIndex((l) => FAQ_HEADING.test(l.trim()));
+  if (start === -1) return [];
+
+  const faqs: FaqItem[] = [];
+  let current: { question: string; answer: string[] } | null = null;
+  const flush = () => {
+    if (current && current.answer.length) {
+      faqs.push({ question: plainText(current.question), answer: plainText(current.answer.join(" ")) });
+    }
+    current = null;
+  };
+
+  for (const raw of lines.slice(start + 1)) {
+    const line = raw.trim();
+    if (/^##\s/.test(line) || /^(-{3,}|\*{3,})$/.test(line)) break;
+    const bold = line.match(/^\*\*(.+?)\*\*$/);
+    const h3 = line.match(/^###\s+(.+)$/);
+    if (bold || h3) {
+      flush();
+      current = { question: (bold ?? h3)![1], answer: [] };
+    } else if (current && line && !line.startsWith("<") && !/^\*[^*].*\*$/.test(line)) {
+      current.answer.push(line);
+    }
+  }
+  flush();
+  return faqs;
 }
 
 /** Most recent publishedAt date across all posts (YYYY-MM-DD), or null if none. */
