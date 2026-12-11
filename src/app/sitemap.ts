@@ -200,25 +200,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Comparativas vs competidores — alta prioridad, páginas transaccionales de fondo de embudo
     {
       url: `${base}/vs/fresha`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${base}/vs/agendapro`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${base}/vs/booksy`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${base}/vs/weibook`,
-      lastModified: "2026-06-10",
+      lastModified: "2026-12-11",
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${base}/vs/reservo`,
+      lastModified: "2026-12-11",
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${base}/vs/treatwell`,
+      lastModified: "2026-12-11",
       changeFrequency: "monthly",
       priority: 0.9,
     },

@@ -46,6 +46,8 @@ const COMPARATIVAS_LINKS = [
   { href: "/vs/agendapro", key: "agendapro" },
   { href: "/vs/booksy", key: "booksy" },
   { href: "/vs/weibook", key: "weibook" },
+  { href: "/vs/reservo", key: "reservo" },
+  { href: "/vs/treatwell", key: "treatwell" },
 ] as const;
 
 const SECTOR_LINKS = [

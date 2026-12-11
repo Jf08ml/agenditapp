@@ -132,6 +132,10 @@ export default async function PreciosPage({
               <Link href="/vs/booksy" className="text-brand hover:underline transition-colors">Booksy</Link>
               {" · "}
               <Link href="/vs/weibook" className="text-brand hover:underline transition-colors">Weibook</Link>
+              {" · "}
+              <Link href="/vs/reservo" className="text-brand hover:underline transition-colors">Reservo</Link>
+              {" · "}
+              <Link href="/vs/treatwell" className="text-brand hover:underline transition-colors">Treatwell</Link>
             </p>
           </div>
         </section>
