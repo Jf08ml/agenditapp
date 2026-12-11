@@ -82,10 +82,6 @@ export default function SalonesBellezaPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo lo que necesitas para tu salón"
-        testimonial={{
-          quote: "Desde que uso AgenditApp, mis clientas reservan solas y las ausencias bajaron un montón. ¡Lo recomiendo!",
-          author: "Laura M. — Salón de Belleza en Bogotá",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "fidelizar-clientes-salon-belleza", title: "Cómo fidelizar clientes en tu salón de belleza: programas de lealtad que sí funcionan", readingTime: "9 min" },

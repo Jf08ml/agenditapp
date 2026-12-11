@@ -73,10 +73,6 @@ export default function NutricionPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo para optimizar tu consulta nutricional"
-        testimonial={{
-          quote: "Mis pacientes ya no pierden controles. Los recordatorios automáticos mejoraron muchísimo la adherencia al tratamiento y la evolución de resultados.",
-          author: "Nutricionista — Colombia",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "software-agendamiento-consultorios-terapeutas-colombia", title: "Software de agendamiento para consultorios y centros terapéuticos: guía completa 2026", readingTime: "9 min" },

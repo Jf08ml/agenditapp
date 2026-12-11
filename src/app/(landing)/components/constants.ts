@@ -9,7 +9,7 @@ export const WHATSAPP_HREF = `https://wa.me/${WA_NUMBER}?text=${encodeURICompone
 /**
  * Link directo a WhatsApp. El "origen" ya NO se incrusta en el texto del mensaje;
  * ahora se mide con un evento de Google Analytics al hacer click (ver el handler
- * `trackWhatsAppClick` en DemoCtaModal y `trackPopupEvent` en PromoPopup).
+ * `trackWhatsAppClick` en DemoCtaModal).
  * Se mantiene la firma sin argumentos por compatibilidad con los componentes
  * que la importan.
  */

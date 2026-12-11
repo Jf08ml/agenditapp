@@ -73,10 +73,6 @@ export default function TutoriasPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo para gestionar tu academia"
-        testimonial={{
-          quote: "Los padres aprecian recibir recordatorios automáticos. Ya no tengo que estar llamando para confirmar las clases, y los alumnos llegan más puntuales.",
-          author: "Tutor particular — Colombia",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "primeros-clientes-salon-belleza-barberia", title: "Cómo conseguir los primeros 100 clientes para tu negocio de servicios", readingTime: "10 min" },

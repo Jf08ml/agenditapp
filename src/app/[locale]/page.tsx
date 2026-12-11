@@ -20,7 +20,6 @@ import FAQ from "../(landing)/sections/FAQ";
 import Fundadores from "../(landing)/sections/Fundadores";
 import DemoLead from "../(landing)/sections/DemoLead";
 import Footer from "../(landing)/sections/Footer";
-import PromoPopup from "../(landing)/components/ui/PromoPopup";
 import SchemaOrg from "../(landing)/components/seo/SchemaOrg";
 import {
   getJsonldSoftware,
@@ -122,7 +121,6 @@ export default async function Page({
       <div className="cv-auto"><Fundadores /></div>
       <div className="cv-auto"><DemoLead /></div>
       <div className="cv-auto"><Footer /></div>
-      <PromoPopup source="home" />
     </>
   );
 }

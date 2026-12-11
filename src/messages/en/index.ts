@@ -17,7 +17,6 @@ import Precio from "./Precio.json";
 import PreciosPage from "./PreciosPage.json";
 import Privacidad from "./Privacidad.json";
 import Problem from "./Problem.json";
-import PromoPopup from "./PromoPopup.json";
 import ProofBar from "./ProofBar.json";
 import QueObtendras from "./QueObtendras.json";
 import Reserva from "./Reserva.json";
@@ -50,7 +49,6 @@ const messages = {
   PreciosPage,
   Privacidad,
   Problem,
-  PromoPopup,
   ProofBar,
   QueObtendras,
   Reserva,

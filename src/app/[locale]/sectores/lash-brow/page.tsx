@@ -73,10 +73,6 @@ export default function LashBrowPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo lo que necesitas para tu estudio"
-        testimonial={{
-          quote: "AgenditApp cambió mi negocio. Antes perdía clientes por desorden en la agenda, ahora todo fluye. Los recordatorios automáticos hicieron que mis ausencias bajaran a casi cero.",
-          author: "Laura — Lash Artist",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "fidelizar-clientes-salon-belleza", title: "Cómo fidelizar clientes: programas de lealtad que sí funcionan", readingTime: "9 min" },
