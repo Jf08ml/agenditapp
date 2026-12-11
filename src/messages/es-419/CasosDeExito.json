@@ -4,7 +4,7 @@
     "prefix": "No nos creas a nosotros.",
     "highlight": "Escúchalos a ellas."
   },
-  "description": "Desde Colombia hasta Chile y Costa Rica, más de 60.000 citas han sido gestionadas con AgenditApp. Negocios reales, resultados reales.",
+  "description": "De México a Argentina, y también en España y Estados Unidos, más de 60.000 citas han sido gestionadas con AgenditApp. Negocios reales, resultados reales.",
   "verifiedLabel": "Cliente verificado",
   "prevAriaLabel": "Anterior",
   "nextAriaLabel": "Siguiente",
@@ -12,44 +12,118 @@
   "trust": {
     "prefix": "Más de",
     "highlight": "60.000 citas gestionadas",
-    "suffix": "en Latinoamérica con AgenditApp"
+    "suffix": "en 9 países con AgenditApp"
   },
   "items": [
     {
       "role": "Salón de belleza · Neiva, Colombia",
       "author": "Luisa Fernanda",
       "quote": "Desde que usamos AgenditApp, las ausencias bajaron un 60%. Mis clientes agendan solas a cualquier hora y yo puedo concentrarme en el trabajo que me apasiona. ¡Es un cambio total!",
-      "statLabel": "menos ausencias"
+      "stat": "+22.000",
+      "statLabel": "citas gestionadas"
     },
     {
-      "role": "Beauty Salon · Neiva, Colombia",
+      "role": "Estudio de belleza · Neiva, Colombia",
       "author": "Nataly Martinez",
       "quote": "La plataforma es súper fácil de usar y los recordatorios automáticos por WhatsApp son un hit con mis clientas. Ahora tenemos agenda llena toda la semana sin tanto esfuerzo.",
-      "statLabel": "más reservas online"
-    },
-    {
-      "role": "Barbería profesional · Pereira, Colombia",
-      "author": "Cristian Bastidas",
-      "quote": "Controlo la agenda de todo el equipo desde el celular. Los clientes reservan solos, reciben confirmación y llegan puntuales. AgenditApp nos dio una imagen mucho más profesional.",
-      "statLabel": "citas confirmadas"
-    },
-    {
-      "role": "Centro terapéutico · Escobedo, México",
-      "author": "Dirección CAPI",
-      "quote": "Manejar las sesiones de varios terapeutas era caótico. Con AgenditApp todo se organiza solo. Los padres agendan fácilmente y nosotros tenemos control total de los horarios.",
-      "statLabel": "menos admin"
-    },
-    {
-      "role": "Barbería & Grooming · Ciudad Quesada, Costa Rica",
-      "author": "Dirección Alpha Man",
-      "quote": "Nuestros clientes valoran poder reservar desde Instagram sin llamar. La agenda siempre está actualizada y el panel nos da visibilidad de todo el negocio en tiempo real.",
-      "statLabel": "clientes nuevos"
+      "stat": "41%",
+      "statLabel": "de las reservas llegan solas por el link"
     },
     {
       "role": "Centro de bienestar · Quilpué, Chile",
       "author": "Dirección Mosaico",
       "quote": "Organizar clases grupales e individuales nunca fue tan simple. AgenditApp se adapta perfecto a yoga, pilates y danza. Muy recomendado para centros de bienestar.",
-      "statLabel": "de satisfacción"
+      "stat": "100%",
+      "statLabel": "de las reservas son online"
+    },
+    {
+      "role": "Centro de estética · Henderson, Argentina",
+      "author": "Equipo Oriana",
+      "quote": "Noto que a mis clientes les queda muy práctico reservar con el asistente de IA.",
+      "stat": "+1.500",
+      "statLabel": "citas gestionadas"
+    },
+    {
+      "role": "Clínica de neurodesarrollo · Mérida, México",
+      "author": "Equipo Sináptica",
+      "quote": "¡Me encanta el apartado de analíticas!",
+      "stat": "+2.000",
+      "statLabel": "citas gestionadas"
     }
-  ]
+  ],
+  "survey": {
+    "heading": "Y esto nos respondieron en la encuesta",
+    "description": "Respuestas reales de negocios que usan AgenditApp, tal como las dieron.",
+    "rows": {
+      "before": "Antes usaba",
+      "noShows": "Inasistencias",
+      "improved": "Lo que mejoró"
+    },
+    "showMore": "Ver las {count} respuestas",
+    "showLess": "Ver menos",
+    "values": {
+      "papel": "Agenda en papel",
+      "excel": "Excel",
+      "whatsapp": "WhatsApp",
+      "otra_app": "Otra app",
+      "nada": "Nada",
+      "mucho_menos": "Muchas menos",
+      "algo_menos": "Algo menos",
+      "igual": "Más o menos igual",
+      "mas_citas": "Más citas",
+      "menos_ausencias": "Menos inasistencias",
+      "ahorro_tiempo": "Ahorro de tiempo",
+      "mejor_organizacion": "Mejor organización",
+      "clientes_reservan_solos": "Sus clientes reservan solos",
+      "imagen_profesional": "Imagen más profesional"
+    },
+    "items": [
+      {
+        "place": "San Ramón, Costa Rica",
+        "comment": "Me encanta ❤️"
+      },
+      {
+        "place": "San José, Costa Rica",
+        "comment": "Agradecer las mejoras del interfaz."
+      },
+      {
+        "place": "Bucaramanga, Colombia",
+        "comment": "Super bien la aplicación"
+      },
+      {
+        "place": "Itagüí, Colombia"
+      },
+      {
+        "place": "Costa Rica",
+        "comment": "Muy bien todo"
+      },
+      {
+        "place": "Arequipa, Perú"
+      },
+      {
+        "place": "Argentina"
+      },
+      {
+        "place": "Cuautitlán Izcalli, México"
+      },
+      {
+        "place": "Tijuana, México"
+      },
+      {
+        "place": "Gijón, España"
+      },
+      {
+        "place": "Los Patios, Colombia"
+      },
+      {
+        "place": "Colombia"
+      },
+      {
+        "place": "España"
+      },
+      {
+        "place": "Puerto Montt, Chile"
+      }
+    ]
+  }
 }

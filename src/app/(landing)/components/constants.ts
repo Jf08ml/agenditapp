@@ -40,7 +40,7 @@ export async function getJsonldOrganization(locale: Locale) {
     telephone: "+57-350-667-4686",
     contactType: "customer service",
     availableLanguage: ["Spanish", "English"],
-    areaServed: ["CO", "MX", "CR", "CL"],
+    areaServed: ["CO", "MX", "CR", "CL", "AR", "EC", "PE", "ES", "US"],
   },
   sameAs: [
     "https://www.facebook.com/profile.php?id=61587186579271",
@@ -77,7 +77,7 @@ export async function getJsonldSoftware(locale: Locale) {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "5.0",
-    reviewCount: "6",
+    reviewCount: "3",
     bestRating: "5",
   },
   softwareHelp: {
@@ -194,11 +194,11 @@ export const JSONLD_TESTIMONIALS = {
       position: 3,
       item: {
         "@type": "Review",
-        reviewBody: "Controlo la agenda de todo el equipo desde el celular. Los clientes reservan solos, reciben confirmación y llegan puntuales. AgenditApp nos dio una imagen mucho más profesional.",
-        author: { "@type": "Person", name: "Cristian Bastidas", worksFor: { "@type": "LocalBusiness", name: "Bastidas Barber Studio", address: { "@type": "PostalAddress", addressLocality: "Pereira", addressCountry: "CO" } } },
+        reviewBody: "Organizar clases grupales e individuales nunca fue tan simple. AgenditApp se adapta perfecto a nuestros servicios de yoga, pilates y danza. Muy recomendado para centros de bienestar.",
+        author: { "@type": "Organization", name: "Espacio Mosaico", address: { "@type": "PostalAddress", addressLocality: "Quilpué", addressCountry: "CL" } },
         itemReviewed: { "@type": "SoftwareApplication", name: "AgenditApp", url: "https://agenditapp.com" },
         reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        datePublished: "2025-08-01",
+        datePublished: "2025-11-01",
       },
     },
     {
@@ -206,11 +206,10 @@ export const JSONLD_TESTIMONIALS = {
       position: 4,
       item: {
         "@type": "Review",
-        reviewBody: "Manejar las sesiones de varios terapeutas era caótico. Con AgenditApp todo se organiza solo. Los padres agendan fácilmente y nosotros tenemos control total de los horarios.",
-        author: { "@type": "Organization", name: "CAPI Apoyo Infantil", address: { "@type": "PostalAddress", addressLocality: "General Escobedo", addressCountry: "MX" } },
+        reviewBody: "Noto que a mis clientes les queda muy práctico reservar con el asistente de IA.",
+        author: { "@type": "Organization", name: "Oriana Centro de Estética", address: { "@type": "PostalAddress", addressLocality: "Henderson", addressRegion: "Buenos Aires", addressCountry: "AR" } },
         itemReviewed: { "@type": "SoftwareApplication", name: "AgenditApp", url: "https://agenditapp.com" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        datePublished: "2025-09-01",
+        datePublished: "2026-12-11",
       },
     },
     {
@@ -218,23 +217,10 @@ export const JSONLD_TESTIMONIALS = {
       position: 5,
       item: {
         "@type": "Review",
-        reviewBody: "Nuestros clientes valoran poder reservar desde Instagram sin llamar. La agenda siempre está actualizada y el panel nos da visibilidad de todo el negocio en tiempo real.",
-        author: { "@type": "Organization", name: "Alpha Man Atelier", address: { "@type": "PostalAddress", addressLocality: "Ciudad Quesada", addressCountry: "CR" } },
+        reviewBody: "¡Me encanta el apartado de analíticas!",
+        author: { "@type": "Organization", name: "Sináptica", address: { "@type": "PostalAddress", addressLocality: "Mérida", addressRegion: "Yucatán", addressCountry: "MX" } },
         itemReviewed: { "@type": "SoftwareApplication", name: "AgenditApp", url: "https://agenditapp.com" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        datePublished: "2025-10-01",
-      },
-    },
-    {
-      "@type": "ListItem",
-      position: 6,
-      item: {
-        "@type": "Review",
-        reviewBody: "Organizar clases grupales e individuales nunca fue tan simple. AgenditApp se adapta perfecto a nuestros servicios de yoga, pilates y danza. Muy recomendado para centros de bienestar.",
-        author: { "@type": "Organization", name: "Espacio Mosaico", address: { "@type": "PostalAddress", addressLocality: "Quilpué", addressCountry: "CL" } },
-        itemReviewed: { "@type": "SoftwareApplication", name: "AgenditApp", url: "https://agenditapp.com" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        datePublished: "2025-11-01",
+        datePublished: "2026-12-11",
       },
     },
   ],

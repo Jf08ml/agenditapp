@@ -24,7 +24,7 @@ const STATS = [
   { n: "+60K", l: "citas gestionadas" },
   { n: "8/10", l: "negocios con menos inasistencias" },
   { n: "24/7", l: "reservas online" },
-  { n: "4", l: "países en Latinoamérica" },
+  { n: "9", l: "países con clientes" },
 ];
 
 export function LpProofStats() {
@@ -253,9 +253,9 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "Controlo la agenda de todo el equipo desde el celular. Los clientes llegan puntuales y todo se ve más profesional.",
-    name: "Cristian Bastidas",
-    biz: "Bastidas Barber Studio · Pereira",
+      "Noto que a mis clientes les queda muy práctico reservar con el asistente de IA.",
+    name: "Equipo Oriana",
+    biz: "Oriana Centro de Estética · Argentina",
   },
 ];
 

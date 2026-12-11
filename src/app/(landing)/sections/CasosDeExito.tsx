@@ -3,7 +3,10 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, type Variants, easeOut } from "framer-motion";
 import { MapPin } from "@phosphor-icons/react";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { logoDe } from "../components/clientes";
+import EncuestaClientes from "./EncuestaClientes";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 30 },
@@ -12,21 +15,21 @@ const fadeInUp: Variants = {
 
 const AUTOPLAY_MS = 5000;
 
-// Datos estructurales de cada caso (nombre de negocio, iniciales, sitio web,
-// estadística); el texto (rol, autor, testimonio, etiqueta de la stat) viene
-// de las traducciones y se combina con este array por índice.
+// Datos estructurales de cada caso (negocio y enlace); el texto (rol, autor,
+// testimonio y la cifra con su etiqueta) viene de las traducciones y se combina
+// con este array por índice. Las cifras son reales: salen de los datos de cada
+// negocio en la app (diciembre 2026). El logo sale de components/clientes.ts.
 const CASOS_DATA = [
-  { nombre: "Estudio Rosa", iniciales: "LF", web: "estudiorosa.com.co", stat: "60%" },
-  { nombre: "Galaxia Glamour", iniciales: "NM", web: "galaxiaglamour.com", stat: "3×" },
-  { nombre: "Bastidas Barber Studio", iniciales: "CB", web: "bastidasbarberstudio.com", stat: "100%" },
-  { nombre: "CAPI Apoyo Infantil", iniciales: "CA", web: "agenda.capiapoyoinfantil.com", stat: "40%" },
-  { nombre: "Alpha Man Atelier", iniciales: "AM", web: "alphamanatelier.com", stat: "2×" },
-  { nombre: "Espacio Mosaico", iniciales: "EM", web: "espaciomosaico.agenditapp.com", stat: "90%" },
+  { nombre: "Estudio Rosa Jardín", href: "https://estudiorosa.com.co", web: "estudiorosa.com.co" },
+  { nombre: "Galaxia Glamour", href: "https://galaxiaglamour.com", web: "galaxiaglamour.com" },
+  { nombre: "Espacio Mosaico", href: "https://espaciomosaico.agenditapp.com", web: "espaciomosaico.agenditapp.com" },
+  { nombre: "Oriana Centro de Estética", href: "https://www.instagram.com/oriana_esteticaprofesional/", web: "@oriana_esteticaprofesional" },
+  { nombre: "Sináptica", href: "https://www.instagram.com/sinaptica_consultorio/", web: "@sinaptica_consultorio" },
 ];
 
 type CasoItem = {
   nombre: string;
-  iniciales: string;
+  href: string;
   web: string;
   stat: string;
   role: string;
@@ -76,12 +79,19 @@ function TestimonialCard({ caso, verifiedLabel }: { caso: CasoItem; verifiedLabe
 
       {/* Author */}
       <div className="border-t border-[#0F172A]/8 pt-5 flex items-center gap-3">
-        <div
-          className="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-[13px] font-bold text-white"
-          style={{ background: "linear-gradient(135deg, #1D4ED8, oklch(0.62 0.2 260))" }}
-        >
-          {caso.iniciales}
-        </div>
+        {logoDe(caso.nombre) ? (
+          <Image
+            src={logoDe(caso.nombre)!}
+            alt={caso.nombre}
+            width={48}
+            height={48}
+            className="flex-shrink-0 w-12 h-12 rounded-full object-contain p-0.5 ring-1 ring-[#0F172A]/8 bg-white"
+          />
+        ) : (
+          <div className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-[15px] font-semibold text-white bg-brand">
+            {caso.nombre.charAt(0)}
+          </div>
+        )}
         <div>
           <p className="text-[14px] font-semibold text-heading leading-none mb-0.5">{caso.author}</p>
           <p className="text-[12px] text-muted leading-tight">{caso.nombre}</p>
@@ -93,15 +103,15 @@ function TestimonialCard({ caso, verifiedLabel }: { caso: CasoItem; verifiedLabe
       </div>
 
       {/* Footer: verificado + web */}
-      <div className="mt-5 pt-4 border-t border-[#0F172A]/6 flex items-center justify-between gap-2">
-        <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#10B981]">
+      <div className="mt-5 pt-4 border-t border-[#0F172A]/6 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5">
+        <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#10B981] whitespace-nowrap">
           <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           {verifiedLabel}
         </span>
         <a
-          href={`https://${caso.web}`}
+          href={caso.href}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1 text-[11px] text-muted hover:text-brand transition-colors font-medium"
@@ -122,6 +132,7 @@ export default function CasosDeExito() {
     role: string;
     author: string;
     quote: string;
+    stat: string;
     statLabel: string;
   }[];
   const casos: CasoItem[] = CASOS_DATA.map((c, i) => ({ ...c, ...items[i] }));
@@ -180,7 +191,7 @@ export default function CasosDeExito() {
           <span
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full
               text-[11px] font-semibold tracking-widest uppercase mb-5"
-            style={{ background: "var(--warm-soft)", color: "var(--warm-deep)" }}
+            style={{ background: "color-mix(in srgb, var(--brand) 8%, white)", color: "var(--brand)" }}
           >
             {t("badge")}
           </span>
@@ -273,6 +284,8 @@ export default function CasosDeExito() {
             </svg>
           </button>
         </div>
+
+        <EncuestaClientes />
 
         {/* Bottom trust line */}
         <div className="mt-10 text-center">
