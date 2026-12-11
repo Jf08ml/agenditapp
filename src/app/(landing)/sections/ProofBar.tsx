@@ -1,20 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { CLIENTES } from "../components/clientes";
 
-const STAT_VALUES = ["+60K", "8/10", "50%", "4"];
+const STAT_VALUES = ["+60K", "8/10", "50%", "9"];
 
-const LOGOS = [
-  "Estudio Rosa",
-  "Barbería El Don",
-  "Spa Lumen",
-  "Lashes by Vale",
-  "Studio Pilates",
-  "Dr. Marín",
-  "Alpha Man Atelier",
-  "CAPI Apoyo Infantil",
-];
+// ~3,5 s por negocio: la velocidad no cambia aunque la lista crezca.
+const TICKER_SECONDS = CLIENTES.length * 3.5;
 
 export default function ProofBar() {
   const t = useTranslations("ProofBar");
@@ -68,24 +62,29 @@ export default function ProofBar() {
             }}
           >
             <div
-              className="flex gap-10 sm:gap-14 whitespace-nowrap"
-              style={{ animation: "ticker 28s linear infinite" }}
+              className="flex w-max items-center gap-10 sm:gap-14 whitespace-nowrap"
+              style={{ animation: `ticker ${TICKER_SECONDS}s linear infinite` }}
             >
-              {[...LOGOS, ...LOGOS].map((name, i) => (
+              {[...CLIENTES, ...CLIENTES].map((c, i) => (
                 <span
                   key={i}
-                  className="text-[15px] sm:text-[17px] font-semibold text-[#94A3B8] select-none"
-                  style={
-                    i % 2 === 1
-                      ? {
-                          fontFamily:
-                            "var(--font-instrument-serif), 'Georgia', serif",
-                          fontStyle: "italic",
-                        }
-                      : undefined
-                  }
+                  aria-hidden={i >= CLIENTES.length}
+                  className="inline-flex items-center gap-2.5 text-[14px] sm:text-[15px] font-semibold text-[#64748B] select-none"
                 >
-                  {name}
+                  {c.logo ? (
+                    <Image
+                      src={c.logo}
+                      alt=""
+                      width={36}
+                      height={36}
+                      className="w-9 h-9 rounded-full object-contain p-0.5 ring-1 ring-[#0F172A]/8 bg-white"
+                    />
+                  ) : (
+                    <span className="w-9 h-9 rounded-full bg-[#EFF6FF] text-brand text-[13px] font-semibold flex items-center justify-center">
+                      {c.nombre.charAt(0)}
+                    </span>
+                  )}
+                  {c.nombre}
                 </span>
               ))}
             </div>

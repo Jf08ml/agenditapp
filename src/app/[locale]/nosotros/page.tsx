@@ -63,7 +63,7 @@ const ORGANIZATION_SCHEMA = {
       addressLocality: "Colombia",
     },
   },
-  areaServed: ["CO", "MX", "CL", "CR"],
+  areaServed: ["CO", "MX", "CR", "CL", "AR", "EC", "PE", "ES", "US"],
   knowsAbout: [
     "Software de agendamiento online",
     "Gestión de citas para salones de belleza",
@@ -75,7 +75,7 @@ const ORGANIZATION_SCHEMA = {
     telephone: "+57-350-667-4686",
     contactType: "customer service",
     availableLanguage: ["Spanish"],
-    areaServed: ["CO", "MX", "CL", "CR"],
+    areaServed: ["CO", "MX", "CR", "CL", "AR", "EC", "PE", "ES", "US"],
   },
   sameAs: [
     "https://www.facebook.com/profile.php?id=61587186579271",
@@ -132,7 +132,7 @@ const EQUIPO = [
 const stats = [
   { valor: "2024", label: "Año de fundación" },
   { valor: "+60K", label: "Citas gestionadas" },
-  { valor: "4", label: "Países en Latinoamérica" },
+  { valor: "9", label: "Países con clientes" },
   { valor: "16+", label: "Sectores atendidos" },
 ];
 
@@ -290,7 +290,8 @@ export default function NosotrosPage() {
               </p>
               <p>
                 Hoy, más de 60.000 citas han sido gestionadas a través de
-                AgenditApp en Colombia, México, Costa Rica y Chile — cada una es
+                AgenditApp en 9 países, de México a Argentina, además de España y
+                Estados Unidos — cada una es
                 un cliente que llegó a tiempo, una ausencia que no ocurrió, un
                 negocio que ganó.
               </p>
