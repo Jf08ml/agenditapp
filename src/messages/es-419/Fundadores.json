@@ -1,0 +1,28 @@
+{
+  "badge": "Quiénes estamos detrás",
+  "heading": {
+    "prefix": "No somos una multinacional.",
+    "highlight": "Somos Juan y Brayan."
+  },
+  "paragraphs": [
+    "AgenditApp nació en 2024 en Neiva, Huila. Juan vio de cerca cómo un negocio perdía citas entre la libreta y el WhatsApp, y entendió que el problema no era de ganas, sino de herramientas.",
+    "Las que existían cobraban en dólares, eran difíciles de configurar o no funcionaban con WhatsApp, que es donde los negocios de aquí atienden a sus clientes. Así que construimos la que nos hubiera gustado que tuvieran.",
+    "Hoy acompañamos negocios en Colombia, México, Costa Rica y Chile. Si tienes dudas o quieres saber si AgenditApp le sirve a tu negocio, escríbenos: nos gusta conocer cómo trabaja cada uno."
+  ],
+  "signature": "Juan y Brayan",
+  "signatureRole": "El equipo de AgenditApp",
+  "cta": "Escríbenos por WhatsApp",
+  "storyLink": "Conoce nuestra historia →",
+  "people": {
+    "juan": {
+      "name": "Juan Mosquera",
+      "role": "Fundador y CEO",
+      "alt": "Juan Mosquera, fundador y CEO de AgenditApp"
+    },
+    "brayan": {
+      "name": "Brayan Mayorga",
+      "role": "Marketing y ventas",
+      "alt": "Brayan Mayorga, responsable de marketing y ventas de AgenditApp"
+    }
+  }
+}

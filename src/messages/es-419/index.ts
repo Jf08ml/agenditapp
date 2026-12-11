@@ -6,6 +6,7 @@ import DemoLead from "./DemoLead.json";
 import FAQ from "./FAQ.json";
 import Footer from "./Footer.json";
 import Funcionalidades from "./Funcionalidades.json";
+import Fundadores from "./Fundadores.json";
 import Hero from "./Hero.json";
 import Home from "./Home.json";
 import Jsonld from "./Jsonld.json";
@@ -38,6 +39,7 @@ const messages = {
   FAQ,
   Footer,
   Funcionalidades,
+  Fundadores,
   Hero,
   Home,
   Jsonld,
