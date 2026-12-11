@@ -6,6 +6,7 @@ import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { DemoCtaButton } from "@/app/(landing)/components/ui/DemoCtaModal";
 import PromoPopup from "@/app/(landing)/components/ui/PromoPopup";
 import { CL } from "country-flag-icons/react/3x2";
+import { PaisClientes, PaisLocal, PaisFaq } from "@/app/(landing)/components/ui/PaisSecciones";
 import HandUnderline from "@/app/(landing)/components/ui/HandUnderline";
 import { routing } from "@/i18n/routing";
 
@@ -178,6 +179,8 @@ export default function ChilePage() {
           </div>
         </section>
 
+        <PaisClientes codigo="cl" />
+
         {/* Sectores */}
         <section className="py-16 px-6">
           <div className="max-w-4xl mx-auto">
@@ -201,6 +204,8 @@ export default function ChilePage() {
             </ul>
           </div>
         </section>
+
+        <PaisLocal codigo="cl" />
 
         {/* WhatsApp diferenciador */}
         <section className="py-16 px-6 border-y border-brand/10" style={{ background: "color-mix(in srgb, var(--brand) 4%, transparent)" }}>
@@ -285,6 +290,8 @@ export default function ChilePage() {
             </p>
           </div>
         </section>
+
+        <PaisFaq codigo="cl" />
 
         {/* CTA final */}
         <section className="py-16 px-6 text-center">
