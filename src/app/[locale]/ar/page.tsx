@@ -6,6 +6,7 @@ import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { DemoCtaButton } from "@/app/(landing)/components/ui/DemoCtaModal";
 import PromoPopup from "@/app/(landing)/components/ui/PromoPopup";
 import { AR } from "country-flag-icons/react/3x2";
+import { PaisClientes, PaisLocal, PaisFaq } from "@/app/(landing)/components/ui/PaisSecciones";
 import HandUnderline from "@/app/(landing)/components/ui/HandUnderline";
 import { routing } from "@/i18n/routing";
 
@@ -163,6 +164,8 @@ export default function ArgentinaPage() {
           </div>
         </section>
 
+        <PaisClientes codigo="ar" />
+
         {/* Sectores */}
         <section className="py-16 px-6">
           <div className="max-w-4xl mx-auto">
@@ -186,6 +189,8 @@ export default function ArgentinaPage() {
             </ul>
           </div>
         </section>
+
+        <PaisLocal codigo="ar" />
 
         {/* WhatsApp diferenciador */}
         <section className="py-16 px-6 border-y border-brand/10" style={{ background: "color-mix(in srgb, var(--brand) 4%, transparent)" }}>
@@ -270,6 +275,8 @@ export default function ArgentinaPage() {
             </p>
           </div>
         </section>
+
+        <PaisFaq codigo="ar" />
 
         {/* CTA final */}
         <section className="py-16 px-6 text-center">
