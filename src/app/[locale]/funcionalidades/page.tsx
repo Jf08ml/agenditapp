@@ -14,6 +14,7 @@ import PageFooter from "../../(landing)/components/ui/PageFooter";
 import { withEnglish } from "@/lib/hreflang";
 import { getPathname } from "@/i18n/navigation";
 import { ogLocale, ogAlternateLocale, type Locale } from "@/i18n/routing";
+import HandUnderline from "../../(landing)/components/ui/HandUnderline";
 
 type PhosphorIcon = React.ComponentType<{ size?: number; weight?: IconWeight; color?: string }>;
 
@@ -113,7 +114,7 @@ export default async function FuncionalidadesPage({
             </span>
             <h1 className="text-4xl sm:text-5xl font-semibold text-heading tracking-tight leading-tight mb-5">
               {t("hero.titleStart")}{" "}
-              <span className="text-brand">{t("hero.titleHighlight")}</span>
+              <HandUnderline style={{ fontFamily: "var(--font-instrument-serif), Georgia, serif", fontStyle: "italic", fontWeight: 400 }}>{t("hero.titleHighlight")}</HandUnderline>
             </h1>
             <p className="text-lg text-body max-w-2xl mx-auto mb-8 leading-relaxed">
               {t("hero.subtitle")}

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { DemoCtaButton } from "../components/ui/DemoCtaModal";
 import { motion, AnimatePresence, easeOut, type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
+import HandUnderline from "../components/ui/HandUnderline";
 
 import { Lightbulb } from "@phosphor-icons/react";
 
@@ -468,7 +469,11 @@ export default function Precio({ asH1 = false }: { asH1?: boolean }) {
           </span>
           <Heading className="text-3xl md:text-4xl font-semibold text-heading tracking-tight leading-tight">
             {t("header.headingPrefix")}{" "}
-            <span className="text-brand">{t("header.headingHighlight")}</span>
+            {asH1 ? (
+              <HandUnderline style={{ fontFamily: "var(--font-instrument-serif), Georgia, serif", fontStyle: "italic", fontWeight: 400 }}>{t("header.headingHighlight")}</HandUnderline>
+            ) : (
+              <span className="text-brand">{t("header.headingHighlight")}</span>
+            )}
           </Heading>
           <p className="mt-4 text-base text-body leading-relaxed">
             {t("header.subheading")}

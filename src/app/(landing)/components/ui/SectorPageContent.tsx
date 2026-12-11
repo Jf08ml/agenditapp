@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { DemoCtaButton } from "./DemoCtaModal";
+import HandUnderline from "./HandUnderline";
 import {
   Sparkle, Scissors, Flower, Eye, Stethoscope, Tooth, Brain, Barbell,
   Leaf, PawPrint, Syringe, Camera, MusicNotes, MusicNote, Books, Scales, YinYang,
@@ -198,7 +199,7 @@ export default function SectorPageContent({
           </div>
           <h1 className="text-4xl sm:text-5xl font-semibold text-heading tracking-tight leading-tight mb-5">
             Software de Agendamiento para{" "}
-            <span className="text-brand">{h1}</span>
+            <HandUnderline style={{ fontFamily: "var(--font-instrument-serif), Georgia, serif", fontStyle: "italic", fontWeight: 400 }}>{h1}</HandUnderline>
           </h1>
           <p className="text-lg text-body max-w-2xl mx-auto mb-8 leading-relaxed">
             {description}
