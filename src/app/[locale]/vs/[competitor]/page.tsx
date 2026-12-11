@@ -7,6 +7,24 @@ import { routing } from "@/i18n/routing";
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 
+type Competitor = {
+  slug: string;
+  name: string;
+  tagline: string;
+  metaTitle: string;
+  metaDescription: string;
+  canonical: string;
+  intro: string;
+  pain: string;
+  /** Título del recuadro de "pain". Por defecto: lo que escuchamos de quien migra. */
+  painTitle?: string;
+  whySwitch: string[];
+  comparison: { feature: string; agendit: string; competitor: string }[];
+  faqs: { q: string; a: string }[];
+  /** Fuentes públicas de los datos del competidor y cuándo se consultaron. */
+  sources?: { checked: string; items: { label: string; url: string }[] };
+};
+
 const competitors = {
   fresha: {
     slug: "fresha",
@@ -27,7 +45,7 @@ const competitors = {
     comparison: [
       { feature: "Precio base", agendit: "Desde $12 USD/mes", competitor: "Gratis con comisiones" },
       { feature: "Comisión por reserva online", agendit: "0% — sin comisiones", competitor: "Hasta 20% por reserva" },
-      { feature: "WhatsApp desde tu número", agendit: "✅ Plan Esencial+", competitor: "❌ No disponible" },
+      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "❌ No disponible" },
       { feature: "Recordatorios automáticos", agendit: "✅ Configurables", competitor: "✅ Disponible" },
       { feature: "Dominio propio", agendit: "✅ Plan Marca Propia", competitor: "❌ Perfil en Fresha" },
       { feature: "Campañas WhatsApp masivas", agendit: "✅ Plan Marca Propia", competitor: "❌ No disponible" },
@@ -61,13 +79,13 @@ const competitors = {
     pain: "AgendaPro está bien posicionado para negocios con más de 5 empleados y múltiples sedes. Para una barbería independiente, un salón familiar o un consultorio de un solo profesional, el costo de los planes intermedios de AgendaPro suele exceder los $40–80 USD/mes por funcionalidades que quizás no necesitas.",
     whySwitch: [
       "AgenditApp empieza desde $12/mes y tiene un plan gratuito permanente — ideal para probar sin compromiso.",
-      "La integración de WhatsApp Business es nativa desde el plan Esencial: sin configuraciones complejas ni integraciones de terceros.",
+      "La integración de WhatsApp Business es nativa desde el plan Básico: sin configuraciones complejas ni integraciones de terceros.",
       "La configuración inicial está lista en menos de 30 minutos con soporte directo por WhatsApp.",
       "Interfaz pensada para negocios unipersonales y equipos pequeños — sin menús innecesarios.",
     ],
     comparison: [
       { feature: "Precio inicial", agendit: "$0 (plan gratuito) / $12 USD", competitor: "Desde ~$30–40 USD/mes" },
-      { feature: "WhatsApp nativo desde tu número", agendit: "✅ Plan Esencial ($20)", competitor: "⚠️ Vía integración adicional" },
+      { feature: "WhatsApp nativo desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "⚠️ Vía integración adicional" },
       { feature: "Recordatorios automáticos", agendit: "✅ 1–2 configurables", competitor: "✅ Disponible" },
       { feature: "Plan gratuito permanente", agendit: "✅ 1 profesional, 5 servicios", competitor: "❌ Solo trial" },
       { feature: "Dominio propio", agendit: "✅ Plan Marca Propia ($30)", competitor: "✅ Disponible" },
@@ -109,7 +127,7 @@ const competitors = {
     comparison: [
       { feature: "Modelo de negocio", agendit: "SaaS con suscripción fija", competitor: "Marketplace + suscripción" },
       { feature: "Precio base", agendit: "Desde $12 USD/mes", competitor: "Desde ~$30–50 USD/mes" },
-      { feature: "WhatsApp desde tu número", agendit: "✅ Plan Esencial+", competitor: "❌ No disponible" },
+      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "❌ No disponible" },
       { feature: "Dominio y marca propios", agendit: "✅ Plan Marca Propia", competitor: "⚠️ Perfil en Booksy" },
       { feature: "Descubrimiento en marketplace", agendit: "❌ No aplica", competitor: "✅ Visibilidad en Booksy" },
       { feature: "Recordatorios automáticos", agendit: "✅ Configurables", competitor: "✅ Disponible" },
@@ -140,7 +158,7 @@ const competitors = {
       "Compara AgenditApp y Weibook: precios, WhatsApp nativo desde tu número y soporte en español LATAM. Tabla comparativa para salones y barberías. 2026.",
     canonical: "https://agenditapp.com/vs/weibook",
     intro: `Weibook es una plataforma de gestión para negocios de belleza con presencia en España y expansión latinoamericana. Tiene un conjunto de funcionalidades amplio, incluyendo punto de venta y gestión de stock. Si tu negocio vende productos además de servicios, puede ser relevante. Si solo gestionas citas y empleados, puede ser más de lo que necesitas.`,
-    pain: "Weibook incluye funcionalidades avanzadas de punto de venta y gestión de inventario que incrementan su precio considerablemente. Para un salón o barbería que principalmente necesita agenda online, recordatorios por WhatsApp y control de comisiones, pagar por un sistema POS completo representa un costo no justificado.",
+    pain: "Weibook incluye un punto de venta completo que incrementa su precio. Para un salón o barbería que principalmente necesita agenda online, recordatorios por WhatsApp, control de comisiones e inventario básico, pagar por un sistema POS completo suele ser un costo que no se justifica.",
     whySwitch: [
       "AgenditApp tiene un enfoque específico en agendamiento y WhatsApp — sin funcionalidades que no vas a usar.",
       "Precio hasta 3x más accesible para el mismo caso de uso de gestión de citas.",
@@ -149,9 +167,9 @@ const competitors = {
     ],
     comparison: [
       { feature: "Precio base", agendit: "$0 gratuito / $12 USD", competitor: "Desde ~$30+ USD/mes" },
-      { feature: "WhatsApp desde tu número", agendit: "✅ Plan Esencial+", competitor: "⚠️ Integración adicional" },
-      { feature: "Punto de venta (POS)", agendit: "❌ No incluido", competitor: "✅ Incluido" },
-      { feature: "Gestión de inventario", agendit: "❌ No incluido", competitor: "✅ Incluido" },
+      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "⚠️ Integración adicional" },
+      { feature: "Punto de venta (POS)", agendit: "⚠️ Gestión de caja y tienda en línea (sin POS físico)", competitor: "✅ Incluido" },
+      { feature: "Inventario y stock", agendit: "✅ Insumos y stock de productos", competitor: "✅ Incluido" },
       { feature: "Recordatorios automáticos", agendit: "✅ 1–2 configurables", competitor: "✅ Disponible" },
       { feature: "Campañas WhatsApp masivas", agendit: "✅ Plan Marca Propia", competitor: "⚠️ Planes superiores" },
       { feature: "Dominio propio", agendit: "✅ Plan $30", competitor: "✅ Disponible" },
@@ -160,17 +178,115 @@ const competitors = {
     faqs: [
       {
         q: "¿Cuándo tiene más sentido Weibook sobre AgenditApp?",
-        a: "Si tu negocio vende productos físicos (tintes, cosméticos, accesorios) además de servicios, y necesitas control de inventario y un punto de venta integrado, Weibook puede ser más completo. Si tu foco es gestionar citas y comunicarte con clientes por WhatsApp, AgenditApp es más sencillo y económico.",
+        a: "Si tu negocio vende muchos productos físicos en mostrador y necesitas un punto de venta (POS) integrado en la caja del local, Weibook puede ser más completo. Si tu foco es gestionar citas y comunicarte con clientes por WhatsApp, AgenditApp es más sencillo y económico.",
       },
       {
         q: "¿AgenditApp tiene control de caja como Weibook?",
-        a: "AgenditApp incluye gestión de caja básica: registro de pagos por servicio, métodos de pago y reportes de ingresos. No tiene sistema de punto de venta para productos físicos.",
+        a: "Sí. AgenditApp incluye gestión de caja (registro de pagos, métodos de pago y reportes de ingresos), inventario de insumos, control de stock y tienda en línea para vender productos desde tu página. Lo que no tiene es un punto de venta físico (POS) para la caja del local.",
       },
       {
         q: "¿Weibook está disponible en Colombia?",
         a: "Weibook opera principalmente en España con expansión latinoamericana en curso. AgenditApp está construido desde Colombia, con soporte local y precios adaptados al mercado latinoamericano.",
       },
     ],
+  },
+  reservo: {
+    slug: "reservo",
+    name: "Reservo",
+    tagline: "¿cuál conviene para agendar horas en Chile?",
+    metaTitle: "AgenditApp vs Reservo: Precios y Diferencias 2026",
+    metaDescription:
+      "Compara AgenditApp y Reservo en Chile: precios en USD vs CLP, plan gratuito, WhatsApp desde tu número y para qué tipo de negocio conviene cada uno. 2026.",
+    canonical: "https://agenditapp.com/vs/reservo",
+    intro: `Reservo es un software chileno de agenda online muy enfocado en el sector salud: ficha clínica, telemedicina y profesionales que atienden con Fonasa e isapres. AgenditApp nació para negocios de belleza, bienestar y consultorios pequeños que necesitan agenda online, recordatorios por WhatsApp y una página de reservas propia. Esta comparativa te ayuda a ver cuál encaja con tu negocio.`,
+    painTitle: "Cuándo conviene cada uno",
+    pain: "Si tu centro necesita ficha clínica digital o telemedicina certificada, Reservo está pensado para eso y AgenditApp no lo reemplaza. Si tienes un salón, una barbería, un estudio de bienestar o un consultorio que solo necesita agenda, recordatorios y cobro de abonos, sus planes en CLP (desde $30.000 + IVA al mes para un profesional) pueden ser más de lo que necesitas.",
+    whySwitch: [
+      "Plan gratuito para siempre y planes de pago desde $12 USD al mes, sin permanencia.",
+      "Pruebas todo durante 7 días sin tarjeta y sin agendar una demo con ventas.",
+      "Confirmación y recordatorios por WhatsApp desde el número de tu negocio, desde el plan Básico.",
+      "Página de reservas con tu marca, tienda en línea, fidelidad y comisiones por empleado incluidas.",
+    ],
+    comparison: [
+      { feature: "Precio de entrada", agendit: "$0 (plan gratuito) / $12 USD al mes", competitor: "CLP 30.000 + IVA al mes (1 profesional)" },
+      { feature: "Plan gratuito o prueba", agendit: "✅ Gratis para siempre + 7 días completos", competitor: "⚠️ Demo guiada con ventas" },
+      { feature: "Confirmaciones por WhatsApp", agendit: "✅ Desde tu número, desde el plan Básico", competitor: "✅ Incluidas (con tope de mensajes según plan)" },
+      { feature: "Ficha clínica y telemedicina", agendit: "❌ Historial y observaciones por cliente", competitor: "✅ Ficha clínica y telemedicina certificada" },
+      { feature: "Profesionales ilimitados", agendit: "✅ Desde el plan Esencial ($20 USD)", competitor: "⚠️ Por plan (1, 3 o 5 profesionales)" },
+      { feature: "Abonos al reservar", agendit: "✅ Comprobante de transferencia, sin comisión", competitor: "Consultar" },
+      { feature: "Tienda en línea y fidelidad", agendit: "✅ Incluidas", competitor: "Consultar" },
+      { feature: "Sin permanencia", agendit: "✅", competitor: "Consultar" },
+    ],
+    faqs: [
+      {
+        q: "¿AgenditApp sirve para centros médicos en Chile?",
+        a: "Sirve para la agenda, los recordatorios por WhatsApp y el historial de citas de cada paciente. Si necesitas ficha clínica digital, recetas o telemedicina certificada, Reservo u otro software clínico es más adecuado.",
+      },
+      {
+        q: "¿En qué moneda se paga AgenditApp en Chile?",
+        a: "En dólares: Básico $12, Esencial $20 y Marca Propia $30 al mes, sin permanencia y sin comisiones por cita. También hay un plan gratuito para siempre.",
+      },
+      {
+        q: "¿Puedo probar AgenditApp sin hablar con ventas?",
+        a: "Sí. Te registras, configuras tu agenda y tienes 7 días con todo incluido, sin tarjeta. Si quieres ayuda, te acompañamos por WhatsApp.",
+      },
+    ],
+    sources: {
+      checked: "diciembre de 2026",
+      items: [
+        { label: "Reservo: planes y precios (sitio oficial)", url: "https://agendamiento.reservo.cl/cl/" },
+        { label: "Medesk: reseña de Reservo", url: "https://www.medesk.net/es/blog/reservo-review/" },
+      ],
+    },
+  },
+  treatwell: {
+    slug: "treatwell",
+    name: "Treatwell",
+    tagline: "¿marketplace con comisión o tu propia página de reservas en España?",
+    metaTitle: "AgenditApp vs Treatwell: Comisiones y Diferencias 2026",
+    metaDescription:
+      "Compara AgenditApp y Treatwell en España: comisión por cliente nuevo vs cuota fija, permanencia, WhatsApp desde tu número y tu propia página de reservas. 2026.",
+    canonical: "https://agenditapp.com/vs/treatwell",
+    intro: `Treatwell es el marketplace de reservas de belleza más conocido en España: te da visibilidad ante clientes nuevos a cambio de una comisión. AgenditApp funciona al revés: no es un marketplace, sino tu propia página de reservas con tu marca y una cuota fija, sin comisión por cita. Esta comparativa te ayuda a decidir qué modelo te conviene.`,
+    painTitle: "La diferencia de fondo",
+    pain: "Treatwell cobra una comisión por cada cliente nuevo que llega desde su marketplace (según su página de precios para España, un 25% del servicio, más un 2% en pagos online) y pide un contrato mínimo de 12 meses. Si tu agenda ya se llena con clientes propios, de Instagram o recomendaciones, pagar por visibilidad puede no compensar.",
+    whySwitch: [
+      "Cuota fija desde $12 USD al mes, sin comisión por reserva, sin importar de dónde llegue el cliente.",
+      "Sin permanencia: cancelas cuando quieras.",
+      "Tu propia página de reservas con tu marca, o con tu dominio en Marca Propia, en vez de un perfil junto a tu competencia.",
+      "Confirmación y recordatorios por WhatsApp desde el número de tu negocio.",
+    ],
+    comparison: [
+      { feature: "Modelo", agendit: "Tu página de reservas + cuota fija", competitor: "Marketplace + software" },
+      { feature: "Comisión por cliente nuevo", agendit: "0%", competitor: "25% del servicio (marketplace)" },
+      { feature: "Comisión por clientes repetidos o directos", agendit: "0%", competitor: "0%" },
+      { feature: "Permanencia", agendit: "✅ Sin permanencia", competitor: "⚠️ Contrato mínimo de 12 meses" },
+      { feature: "Cuota mensual", agendit: "$0 / $12 / $20 / $30 USD, publicada", competitor: "No publicada" },
+      { feature: "Visibilidad ante clientes nuevos", agendit: "❌ No es un marketplace", competitor: "✅ Su principal ventaja" },
+      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico", competitor: "Consultar" },
+      { feature: "Dominio propio", agendit: "✅ Plan Marca Propia", competitor: "❌ Perfil en Treatwell" },
+    ],
+    faqs: [
+      {
+        q: "¿Cuándo tiene sentido quedarse en Treatwell?",
+        a: "Si estás empezando y necesitas que te descubran clientes nuevos, la visibilidad del marketplace puede compensar la comisión. Muchos centros combinan: usan el marketplace para captar y una página propia para que los clientes que vuelven reserven sin comisión.",
+      },
+      {
+        q: "¿AgenditApp cobra comisión por reserva en España?",
+        a: "No. Pagas una cuota mensual fija en dólares y recibes todas las reservas que necesites, sin comisión por cita.",
+      },
+      {
+        q: "¿Mis clientes pueden reservar desde Instagram?",
+        a: "Sí. Pones el enlace de tu página de reservas en tu perfil y tus clientes reservan en segundos, sin descargar ninguna app.",
+      },
+    ],
+    sources: {
+      checked: "diciembre de 2026",
+      items: [
+        { label: "Treatwell Partners: modelo de cuota y comisión", url: "https://www.treatwell.es/partners/recursos/blog/mejor-software-salon/" },
+        { label: "Salonbot: comisiones de Treatwell para peluquerías", url: "https://www.salonbot.es/blog/treatwell-comisiones-salones" },
+      ],
+    },
   },
 };
 
@@ -197,7 +313,7 @@ export async function generateMetadata({
   params: Promise<{ competitor: string }>;
 }): Promise<Metadata> {
   const { competitor } = await params;
-  const data = competitors[competitor as CompetitorSlug];
+  const data: Competitor | undefined = competitors[competitor as CompetitorSlug];
   if (!data) return {};
 
   return {
@@ -227,7 +343,7 @@ export default async function VsPage({
   params: Promise<{ competitor: string }>;
 }) {
   const { competitor } = await params;
-  const data = competitors[competitor as CompetitorSlug];
+  const data: Competitor | undefined = competitors[competitor as CompetitorSlug];
   if (!data) notFound();
 
   const schema = {
@@ -287,7 +403,7 @@ export default async function VsPage({
           {/* Pain point */}
           <div className="bg-brand/6 border border-brand/15 rounded-[14px] px-6 py-5 mb-10">
             <p className="text-[11px] font-bold text-brand uppercase tracking-wider mb-2">
-              Lo que escuchamos de negocios que migran desde {data.name}
+              {data.painTitle ?? `Lo que escuchamos de negocios que migran desde ${data.name}`}
             </p>
             <p className="text-sm text-body leading-relaxed">{data.pain}</p>
           </div>
@@ -317,6 +433,20 @@ export default async function VsPage({
                 </tbody>
               </table>
             </div>
+            {data.sources && (
+              <p className="mt-3 text-xs text-muted leading-relaxed">
+                Datos de {data.name} consultados en {data.sources.checked}:{" "}
+                {data.sources.items.map((src, i) => (
+                  <span key={src.url}>
+                    {i > 0 && " · "}
+                    <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand">
+                      {src.label}
+                    </a>
+                  </span>
+                ))}
+                . Pueden cambiar: confírmalos en su sitio.
+              </p>
+            )}
           </section>
 
           {/* Por qué cambiar */}

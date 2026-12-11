@@ -7,7 +7,7 @@ import { DemoCtaButton } from "../components/ui/DemoCtaModal";
 import { motion, easeOut, type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { getWhatsappHref } from "../components/constants";
-import { CO, MX, CL, AR, ES, CR, EC, PE } from "country-flag-icons/react/3x2";
+import { CO, MX, CL, AR, ES, CR, EC, PE, US } from "country-flag-icons/react/3x2";
 import { Clock, Lock, ChatCircle, type IconWeight } from "@phosphor-icons/react";
 import HandUnderline from "../components/ui/HandUnderline";
 
@@ -46,6 +46,8 @@ const COMPARATIVAS_LINKS = [
   { href: "/vs/agendapro", key: "agendapro" },
   { href: "/vs/booksy", key: "booksy" },
   { href: "/vs/weibook", key: "weibook" },
+  { href: "/vs/reservo", key: "reservo" },
+  { href: "/vs/treatwell", key: "treatwell" },
 ] as const;
 
 const SECTOR_LINKS = [
@@ -71,6 +73,7 @@ const COUNTRY_LINKS: { Flag: FlagComponent; label: string; href: string }[] = [
   { Flag: CR, label: "Costa Rica", href: "/cr" },
   { Flag: EC, label: "Ecuador",    href: "/ec" },
   { Flag: PE, label: "Perú",       href: "/pe" },
+  { Flag: US, label: "Estados Unidos", href: "/estados-unidos" },
 ];
 
 type TrustIcon = React.ComponentType<{ size?: number; weight?: IconWeight; color?: string }>;
