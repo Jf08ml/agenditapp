@@ -337,6 +337,7 @@ export default function Hero() {
                       alt={t("screenshotAlt")}
                       width={1280}
                       height={720}
+                      sizes="(min-width: 1024px) 540px, 100vw"
                       className="w-full h-auto object-cover object-top
                         group-hover:brightness-[0.97] transition-all duration-300"
                       priority

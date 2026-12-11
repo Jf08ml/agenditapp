@@ -125,7 +125,6 @@ export default function Servicios() {
                 <PhoneMockup
                   src="/screenshots/servicios-precios-mockup.png"
                   alt={screenshotAlt}
-                  priority
                 />
               </motion.button>
 

@@ -123,6 +123,14 @@ body {
 }
 
 /* Card estándar */
+/* Secciones bajo el primer pantallazo: el navegador no calcula estilos ni
+   layout hasta que se acercan al viewport. "auto" recuerda el alto real
+   una vez renderizadas, así que el scroll no salta al volver. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
 .card {
   background-color: var(--bg-card);
   border-radius: var(--radius-lg);
