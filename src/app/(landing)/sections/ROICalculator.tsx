@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, easeOut, type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
+import HandUnderline from "../components/ui/HandUnderline";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 24 },
@@ -90,7 +91,7 @@ export default function ROICalculator() {
                 fontWeight: 400,
               }}
             >
-              {t("heading.highlight")}
+              <HandUnderline variant="double">{t("heading.highlight")}</HandUnderline>
             </span>
           </h2>
           <p className="mt-4 text-base sm:text-[17px] text-[#64748B] leading-relaxed">

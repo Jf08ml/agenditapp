@@ -6,6 +6,7 @@ import { motion, easeOut, type Variants } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { DemoCtaButton } from "../components/ui/DemoCtaModal";
+import HandUnderline from "../components/ui/HandUnderline";
 
 /* ── Animaciones ── */
 const fadeInUp: Variants = {
@@ -121,28 +122,9 @@ export default function Fundadores() {
 
           <h2 className="text-[clamp(28px,4vw,42px)] font-semibold leading-[1.15] tracking-tight text-heading text-balance m-0">
             {t("heading.prefix")}{" "}
-            <span className="relative inline-block whitespace-nowrap">
-              <span style={SERIF}>{t("heading.highlight")}</span>
-              {/* Subrayado a mano */}
-              <svg
-                aria-hidden
-                viewBox="0 0 300 14"
-                preserveAspectRatio="none"
-                className="absolute left-0 -bottom-2 w-full h-3"
-              >
-                <motion.path
-                  d="M3 9 C 60 3, 120 3, 170 6 S 250 11, 297 5"
-                  fill="none"
-                  stroke="var(--brand)"
-                  strokeWidth="3.5"
-                  strokeLinecap="round"
-                  initial={{ pathLength: 0 }}
-                  whileInView={{ pathLength: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.9, delay: 0.5, ease: easeOut }}
-                />
-              </svg>
-            </span>
+            <HandUnderline style={SERIF} strokeWidth={3.5} delay={0.5}>
+              {t("heading.highlight")}
+            </HandUnderline>
           </h2>
 
           <div className="mt-7 space-y-4 text-[16.5px] text-body leading-relaxed max-w-xl">

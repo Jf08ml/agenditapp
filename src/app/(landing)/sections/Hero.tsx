@@ -11,6 +11,7 @@ import { MobileArrow } from "../components/ui/MobileArrow";
 import Navbar from "../components/ui/Navbar";
 import { DemoCtaButton } from "../components/ui/DemoCtaModal";
 import { BTN_BRAND, SignupCtaButton } from "../components/lp/cta";
+import HandUnderline from "../components/ui/HandUnderline";
 
 const ImageLightbox = dynamic(
   () => import("../components/images/ImageLightbox"),
@@ -173,7 +174,7 @@ export default function Hero() {
                     color: "#0F172A",
                   }}
                 >
-                  {t("heading.line2")}
+                  <HandUnderline delay={1.1}>{t("heading.line2")}</HandUnderline>
                 </span>
               </motion.h1>
 

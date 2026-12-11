@@ -8,6 +8,7 @@ import { ChatCircle } from "@phosphor-icons/react";
 import { useTranslations } from "next-intl";
 import { SelectorPais } from "../components/ui/SelectorPais";
 import { PAISES } from "../components/constants/paises";
+import HandUnderline from "../components/ui/HandUnderline";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 24 },
@@ -110,7 +111,7 @@ export default function DemoLead() {
                   fontWeight: 400,
                 }}
               >
-                {t("headingHighlight")}
+                <HandUnderline variant="circle" strokeWidth={2.5}>{t("headingHighlight")}</HandUnderline>
               </span>
             </motion.h2>
 

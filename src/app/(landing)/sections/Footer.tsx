@@ -9,6 +9,7 @@ import { useTranslations } from "next-intl";
 import { getWhatsappHref } from "../components/constants";
 import { CO, MX, CL, AR, ES, CR, EC } from "country-flag-icons/react/3x2";
 import { Clock, Lock, ChatCircle, type IconWeight } from "@phosphor-icons/react";
+import HandUnderline from "../components/ui/HandUnderline";
 
 const fadeInUp: Variants = {
   initial: { opacity: 0, y: 20 },
@@ -190,7 +191,7 @@ export default function Footer() {
                   fontWeight: 400,
                 }}
               >
-                {t("cta.headingHighlight")}
+                <HandUnderline color="rgba(255,255,255,0.8)">{t("cta.headingHighlight")}</HandUnderline>
               </span>
             </h2>
 
