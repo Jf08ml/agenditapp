@@ -34,8 +34,9 @@ const competitors = {
     metaDescription:
       "Compara AgenditApp y Fresha: precios, WhatsApp nativo desde tu número y soporte en español LATAM. Tabla comparativa para salones y barberías. 2026.",
     canonical: "https://agenditapp.com/vs/fresha",
-    intro: `Fresha es una de las plataformas de agendamiento más conocidas a nivel global. Su modelo freemium tiene atractivo inicial, pero muchos negocios en Colombia y LATAM descubren que las comisiones por cada reserva online se acumulan rápidamente. Esta comparativa te ayuda a entender exactamente qué incluye cada plataforma y cuál tiene más sentido para tu negocio.`,
-    pain: "El problema más común que escuchamos de negocios que migran desde Fresha es el cobro de comisiones por cada reserva online. Para un salón con 200 citas al mes, esas comisiones pueden superar los $40–60 USD mensuales — más del doble que el plan más completo de AgenditApp.",
+    intro: `Fresha es una de las plataformas de agendamiento más conocidas a nivel global. Durante años fue gratuita y vivía de comisiones; hoy cobra una suscripción mensual por profesional y, además, una comisión por cada cliente nuevo que llega desde su marketplace. Esta comparativa te ayuda a entender qué incluye cada plataforma y cuál tiene más sentido para tu negocio.`,
+    painTitle: "La diferencia de fondo",
+    pain: "En Fresha pagas por profesional (en EE. UU., USD 14,95 al mes por cada miembro del equipo en el plan Team), un 20% por cada cliente nuevo del marketplace y los mensajes de texto y WhatsApp se descuentan de un saldo. En AgenditApp pagas una cuota fija con profesionales ilimitados desde el plan Esencial, sin comisiones y con WhatsApp desde tu propio número.",
     whySwitch: [
       "AgenditApp no cobra comisiones por reserva — pagas una suscripción fija sin importar cuántas citas recibas.",
       "Los recordatorios y confirmaciones salen desde tu propio número de WhatsApp Business, no desde un número genérico.",
@@ -43,29 +44,37 @@ const competitors = {
       "Sin permanencia: cancela cuando quieras, sin penalización.",
     ],
     comparison: [
-      { feature: "Precio base", agendit: "Desde $12 USD/mes", competitor: "Gratis con comisiones" },
-      { feature: "Comisión por reserva online", agendit: "0% — sin comisiones", competitor: "Hasta 20% por reserva" },
-      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "❌ No disponible" },
-      { feature: "Recordatorios automáticos", agendit: "✅ Configurables", competitor: "✅ Disponible" },
+      { feature: "Precio base", agendit: "$0 (plan gratuito) / desde $12 USD al mes", competitor: "USD 19,95/mes (1 profesional) o USD 14,95 por profesional (Team)" },
+      { feature: "Comisión por cliente nuevo del marketplace", agendit: "0%, no es un marketplace", competitor: "20% (mínimo USD 6 por cliente)" },
+      { feature: "Comisión por reservas directas", agendit: "0%", competitor: "0%" },
+      { feature: "Recordatorios por WhatsApp", agendit: "✅ Desde tu número, desde el plan Básico", competitor: "⚠️ Desde la cuenta de Fresha, no desde tu número; con costo por mensaje" },
+      { feature: "Recordatorios automáticos", agendit: "✅ 1 o 2 configurables", competitor: "✅ Hasta 3 por cita" },
       { feature: "Dominio propio", agendit: "✅ Plan Marca Propia", competitor: "❌ Perfil en Fresha" },
-      { feature: "Campañas WhatsApp masivas", agendit: "✅ Plan Marca Propia", competitor: "❌ No disponible" },
-      { feature: "Soporte en español LATAM", agendit: "✅ WhatsApp lun–sáb", competitor: "⚠️ Chat en inglés" },
+      { feature: "Campañas masivas", agendit: "✅ Por WhatsApp (Marca Propia)", competitor: "⚠️ Por correo y SMS (SMS con costo por mensaje)" },
       { feature: "Sin permanencia", agendit: "✅", competitor: "✅" },
     ],
     faqs: [
       {
-        q: "¿Fresha es realmente gratis para negocios en Colombia?",
-        a: "Fresha es gratuito para la agenda básica, pero cobra una comisión de hasta el 20% por cada reserva que el cliente realiza a través del marketplace de Fresha. Para negocios con volumen de reservas medio-alto, esto puede ser significativamente más caro que una suscripción fija.",
+        q: "¿Fresha sigue siendo gratis?",
+        a: "Según reseñas de 2026, Fresha pasó a planes de pago: alrededor de USD 19,95 al mes para un profesional o USD 14,95 por profesional en equipos (precios de EE. UU.). Además cobra un 20% por cada cliente nuevo que llega desde su marketplace y descuenta de un saldo los mensajes de texto y WhatsApp. AgenditApp mantiene un plan gratuito para siempre.",
       },
       {
-        q: "¿Puedo migrar de Fresha a AgenditApp sin perder mis datos?",
-        a: "Sí. Nuestro equipo de soporte te ayuda a importar la lista de clientes y configurar tus servicios en menos de 30 minutos. No necesitas borrar tu cuenta de Fresha para probar AgenditApp.",
+        q: "¿Puedo probar AgenditApp sin dejar Fresha?",
+        a: "Sí. Te registras gratis, configuras tus servicios y tienes 7 días con todo incluido, sin tarjeta. Nuestro equipo te acompaña por WhatsApp en la configuración. No necesitas cerrar tu cuenta de Fresha para probar.",
       },
       {
         q: "¿AgenditApp tiene marketplace como Fresha?",
         a: "AgenditApp no tiene un marketplace de descubrimiento. Nos enfocamos en darte tu propia página de reservas con dominio personalizado, para que tus clientes lleguen directamente a ti — no a través de una plataforma que también muestra a tu competencia.",
       },
     ],
+    sources: {
+      checked: "diciembre de 2026",
+      items: [
+        { label: "Fresha: recordatorios de cita (centro de ayuda)", url: "https://www.fresha.com/help-center/knowledge-base/communications/send-appointment-reminders" },
+        { label: "Fresha: costos de precios 2026 (KadePay)", url: "https://www.kadepay.com/compare/fresha/costs" },
+        { label: "Fresha: reseña 2026 (Pabau)", url: "https://pabau.com/blog/fresha-review/" },
+      ],
+    },
   },
   agendapro: {
     slug: "agendapro",
@@ -76,22 +85,22 @@ const competitors = {
       "Compara AgenditApp y AgendaPro: precios, WhatsApp nativo desde tu número y soporte en español LATAM. Tabla comparativa para salones y barberías. 2026.",
     canonical: "https://agenditapp.com/vs/agendapro",
     intro: `AgendaPro es una plataforma de agendamiento latinoamericana con varios años en el mercado. Tiene una propuesta sólida para negocios medianos, pero su estructura de precios y la curva de aprendizaje pueden ser una barrera para negocios pequeños e independientes. Aquí analizamos en detalle cuándo tiene más sentido cada opción.`,
-    pain: "AgendaPro está bien posicionado para negocios con más de 5 empleados y múltiples sedes. Para una barbería independiente, un salón familiar o un consultorio de un solo profesional, el costo de los planes intermedios de AgendaPro suele exceder los $40–80 USD/mes por funcionalidades que quizás no necesitas.",
+    painTitle: "Cuándo conviene cada uno",
+    pain: "AgendaPro está bien posicionado para negocios con varias sedes y equipos grandes. Para una barbería independiente, un salón familiar o un consultorio pequeño, sus planes intermedios (en México, Básico desde $550 MXN y Premium desde $1.200 MXN + IVA al mes) más los paquetes de mensajes de WhatsApp, que se pagan aparte, pueden ser más de lo que necesitas.",
     whySwitch: [
       "AgenditApp empieza desde $12/mes y tiene un plan gratuito permanente — ideal para probar sin compromiso.",
-      "La integración de WhatsApp Business es nativa desde el plan Básico: sin configuraciones complejas ni integraciones de terceros.",
+      "WhatsApp desde tu número incluido en el plan desde el Básico: sin comprar paquetes de mensajes aparte.",
       "La configuración inicial está lista en menos de 30 minutos con soporte directo por WhatsApp.",
       "Interfaz pensada para negocios unipersonales y equipos pequeños — sin menús innecesarios.",
     ],
     comparison: [
-      { feature: "Precio inicial", agendit: "$0 (plan gratuito) / $12 USD", competitor: "Desde ~$30–40 USD/mes" },
-      { feature: "WhatsApp nativo desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "⚠️ Vía integración adicional" },
-      { feature: "Recordatorios automáticos", agendit: "✅ 1–2 configurables", competitor: "✅ Disponible" },
-      { feature: "Plan gratuito permanente", agendit: "✅ 1 profesional, 5 servicios", competitor: "❌ Solo trial" },
-      { feature: "Dominio propio", agendit: "✅ Plan Marca Propia ($30)", competitor: "✅ Disponible" },
-      { feature: "Campañas WhatsApp masivas", agendit: "✅ Plan Marca Propia", competitor: "⚠️ Planes superiores" },
+      { feature: "Precio inicial", agendit: "$0 (plan gratuito) / $12 USD al mes", competitor: "Desde ~USD 19 al mes (en México, $299 MXN + IVA, 1 profesional)" },
+      { feature: "Mensajes de WhatsApp", agendit: "✅ Incluidos desde el plan Básico (sin tope desde el Esencial)", competitor: "⚠️ Paquetes aparte (desde 50 mensajes al mes)" },
+      { feature: "Recordatorios automáticos", agendit: "✅ 1 o 2 configurables", competitor: "✅ Disponible" },
+      { feature: "Plan gratuito permanente", agendit: "✅ 1 profesional, 5 servicios", competitor: "❌ Solo prueba gratis" },
+      { feature: "Dominio propio", agendit: "✅ Plan Marca Propia ($30)", competitor: "Consultar" },
       { feature: "Comisión por reserva", agendit: "0%", competitor: "0%" },
-      { feature: "Soporte en español LATAM", agendit: "✅ WhatsApp directo", competitor: "✅ Disponible" },
+      { feature: "Soporte en español", agendit: "✅ WhatsApp directo", competitor: "✅ Disponible" },
     ],
     faqs: [
       {
@@ -100,13 +109,21 @@ const competitors = {
       },
       {
         q: "¿AgenditApp tiene las mismas funcionalidades que AgendaPro?",
-        a: "Para el 80% de los casos de uso de barberías, salones, spas y consultorios pequeños, sí. AgenditApp cubre: reservas online, agenda por empleado, recordatorios WhatsApp, comisiones, reportes y dominio propio.",
+        a: "Para la mayoría de barberías, salones, spas y consultorios pequeños, sí. AgenditApp cubre reservas online, agenda por empleado, recordatorios por WhatsApp, comisiones, caja, inventario, reportes y dominio propio.",
       },
       {
         q: "¿Puedo migrar de AgendaPro a AgenditApp?",
-        a: "Sí. El equipo de soporte te ayuda con la migración de clientes y configuración de servicios sin costo adicional.",
+        a: "Sí. Te registras gratis, configuras tus servicios y tienes 7 días con todo incluido, sin tarjeta. Nuestro equipo te acompaña por WhatsApp en la configuración, sin costo adicional.",
       },
     ],
+    sources: {
+      checked: "diciembre de 2026",
+      items: [
+        { label: "AgendaPro: planes (sitio oficial, Chile)", url: "https://agendapro.com/cl/planes" },
+        { label: "AgendaPro: precios en México (Kosmo)", url: "https://kosmo.com.mx/blog/apps-recordatorios-citas-whatsapp" },
+        { label: "AgendaPro en Capterra", url: "https://www.capterra.com/p/218709/AgendaPro/" },
+      ],
+    },
   },
   booksy: {
     slug: "booksy",
@@ -117,7 +134,8 @@ const competitors = {
       "Compara AgenditApp y Booksy: precios, WhatsApp nativo desde tu número y soporte en español LATAM. Tabla comparativa para salones y barberías. 2026.",
     canonical: "https://agenditapp.com/vs/booksy",
     intro: `Booksy es un marketplace de reservas con fuerte presencia en Europa y creciente en Latinoamérica. Su propuesta incluye visibilidad dentro del ecosistema Booksy, lo que puede atraer nuevos clientes. Sin embargo, esa dependencia del marketplace también significa que tus clientes son parcialmente "clientes de Booksy", no solo tuyos.`,
-    pain: "El modelo de Booksy funciona bien para atraer clientes nuevos vía marketplace, pero los negocios con base de clientes consolidada a menudo no necesitan esa visibilidad — y pagan por ella de todos modos. Además, Booksy no tiene integración nativa con WhatsApp Business desde el número propio del negocio, que es el canal dominante en LATAM.",
+    painTitle: "La diferencia de fondo",
+    pain: "Booksy cobra por profesional (en EE. UU., USD 29,99 al mes más USD 20 por cada profesional adicional) y su canal de marketplace, Boost, se lleva un 30% de la primera visita de cada cliente nuevo. Sus recordatorios automáticos salen por SMS y correo, no por WhatsApp desde tu número, que es como se comunican los clientes en Latinoamérica.",
     whySwitch: [
       "AgenditApp te da control total de tu página de reservas con tu marca y dominio — no un perfil dentro de un marketplace.",
       "WhatsApp nativo desde tu número: tus clientes reciben mensajes de tu negocio, no de Booksy.",
@@ -126,28 +144,37 @@ const competitors = {
     ],
     comparison: [
       { feature: "Modelo de negocio", agendit: "SaaS con suscripción fija", competitor: "Marketplace + suscripción" },
-      { feature: "Precio base", agendit: "Desde $12 USD/mes", competitor: "Desde ~$30–50 USD/mes" },
-      { feature: "WhatsApp desde tu número", agendit: "✅ Desde el plan Básico ($12)", competitor: "❌ No disponible" },
+      { feature: "Precio base", agendit: "$0 (plan gratuito) / desde $12 USD al mes", competitor: "USD 29,99/mes (EE. UU.)" },
+      { feature: "Profesionales adicionales", agendit: "✅ Ilimitados desde el plan Esencial ($20)", competitor: "USD 20/mes por cada uno" },
+      { feature: "Recordatorios por WhatsApp", agendit: "✅ Desde tu número, desde el plan Básico", competitor: "❌ Por SMS y correo (WhatsApp solo como atajo manual)" },
+      { feature: "Comisión por cliente nuevo del marketplace", agendit: "0%, no es un marketplace", competitor: "30% de la primera visita (Boost, opcional)" },
       { feature: "Dominio y marca propios", agendit: "✅ Plan Marca Propia", competitor: "⚠️ Perfil en Booksy" },
       { feature: "Descubrimiento en marketplace", agendit: "❌ No aplica", competitor: "✅ Visibilidad en Booksy" },
-      { feature: "Recordatorios automáticos", agendit: "✅ Configurables", competitor: "✅ Disponible" },
-      { feature: "Campañas WhatsApp masivas", agendit: "✅ Plan Marca Propia", competitor: "❌ No disponible" },
-      { feature: "Disponibilidad en Colombia", agendit: "✅ Nativo LATAM", competitor: "⚠️ Expansión reciente" },
+      { feature: "Campañas masivas", agendit: "✅ Por WhatsApp (Marca Propia)", competitor: "⚠️ Mensajes masivos, no por WhatsApp" },
+      { feature: "Plan gratuito permanente", agendit: "✅", competitor: "❌ Prueba de 14 días" },
     ],
     faqs: [
       {
-        q: "¿Booksy está disponible en Colombia?",
-        a: "Booksy ha estado expandiéndose en Latinoamérica, pero su presencia y soporte en Colombia es más limitada que en Europa y Estados Unidos. AgenditApp está construido específicamente para el mercado latinoamericano, con soporte en horario local.",
+        q: "¿Cuánto cuesta Booksy para un equipo?",
+        a: "En EE. UU., Booksy cuesta USD 29,99 al mes más USD 20 por cada profesional adicional: un equipo de 3 paga unos USD 69,99 al mes más impuestos, antes de comisiones de Boost y de pago con tarjeta. En AgenditApp, el plan Esencial cuesta USD 20 al mes con profesionales ilimitados.",
       },
       {
-        q: "¿Booksy tiene integración con WhatsApp?",
-        a: "Booksy no tiene integración nativa con WhatsApp Business desde el número del negocio. Sus notificaciones van por correo electrónico o por la app de Booksy. En LATAM, donde WhatsApp es el canal principal, esto es una limitación importante.",
+        q: "¿Booksy tiene recordatorios por WhatsApp?",
+        a: "Los recordatorios automáticos de Booksy salen por SMS y correo electrónico. En 2026 añadió un atajo de WhatsApp en la ficha del cliente, pero para escribir a mano, no para recordatorios automáticos. En AgenditApp, la confirmación y los recordatorios salen automáticamente desde el WhatsApp de tu negocio.",
       },
       {
         q: "Si vengo de Booksy, ¿pierdo el acceso al marketplace?",
         a: "Si cancelas Booksy, sí pierdes el perfil en su marketplace. Sin embargo, si tu negocio ya tiene base de clientes propia (vía Instagram, WhatsApp, referencias), el marketplace agrega menos valor del que aparenta. AgenditApp te ayuda a convertir esa base en reservas directas.",
       },
     ],
+    sources: {
+      checked: "diciembre de 2026",
+      items: [
+        { label: "Booksy: recordatorios de citas (blog oficial)", url: "https://biz.booksy.com/es-us/blog/recordatorios-de-citas" },
+        { label: "Booksy: novedades 2026 (sitio oficial)", url: "https://biz.booksy.com/en-us/whats-new/policies-and-safety" },
+        { label: "Booksy: precios 2026 (GlossGenius)", url: "https://glossgenius.com/blog/booksy-price" },
+      ],
+    },
   },
   weibook: {
     slug: "weibook",
