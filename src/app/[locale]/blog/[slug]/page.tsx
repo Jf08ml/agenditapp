@@ -5,7 +5,7 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { COMPARE_TABLES, type FeatureTableData } from "./compareTables";
 import { getTranslations } from "next-intl/server";
-import { getAllSlugs, getPost, getPostTranslations, getRelatedPosts } from "@/lib/blog";
+import { getAllSlugs, getPost, getPostFaqs, getPostTranslations, getRelatedPosts } from "@/lib/blog";
 import PageHeader from "@/app/(landing)/components/ui/PageHeader";
 import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { DemoCtaButton } from "@/app/(landing)/components/ui/DemoCtaModal";
@@ -260,6 +260,7 @@ export async function generateMetadata({
       url,
       type: "article",
       publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt ?? post.publishedAt,
       locale: ogLocale(locale),
       ...(alternateLocale.length > 0 && { alternateLocale }),
       images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
@@ -298,7 +299,7 @@ export default async function BlogPostPage({
     description: post.description,
     url,
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
     inLanguage,
     image: {
       "@type": "ImageObject",
@@ -346,6 +347,22 @@ export default async function BlogPostPage({
       }
     : null;
 
+  // FAQPage a partir de la sección "Preguntas frecuentes" del MDX: ayuda a
+  // que buscadores y motores de IA citen las respuestas directamente.
+  const faqs = getPostFaqs(post.content);
+  const faqSchema = faqs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        inLanguage,
+        mainEntity: faqs.map((f) => ({
+          "@type": "Question",
+          name: f.question,
+          acceptedAnswer: { "@type": "Answer", text: f.answer },
+        })),
+      }
+    : null;
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -360,7 +377,7 @@ export default async function BlogPostPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema, breadcrumbSchema, ...(howToSchema ? [howToSchema] : [])]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema, breadcrumbSchema, ...(howToSchema ? [howToSchema] : []), ...(faqSchema ? [faqSchema] : [])]) }}
       />
       <PageHeader />
       <main className="min-h-screen pt-28">

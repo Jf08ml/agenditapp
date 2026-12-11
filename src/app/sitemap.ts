@@ -10,20 +10,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogIndexLastModified = getLatestPublishedAt() ?? "2026-06-10";
   const enBlogIndexLastModified = getLatestPublishedAt("en") ?? blogIndexLastModified;
 
-  const blogPosts = getAllPosts().map((post) => ({
-    url: `${base}/blog/${post.slug}`,
-    lastModified: post.publishedAt,
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
-
   // Artículos traducidos (src/content/blog/en/) — solo los que existen.
   const enBlogPath = getPathname({ locale: "en", href: "/blog" });
-  const enBlogPosts = getAllPosts("en").map((post) => ({
+  const enPosts = getAllPosts("en");
+  const enSlugByOriginal = new Map(
+    enPosts.filter((p) => p.translationOf).map((p) => [p.translationOf!, p.slug])
+  );
+
+  // hreflang (es / en / x-default) en el sitemap para los artículos que
+  // existen en ambos idiomas, igual que en el <head> de cada artículo.
+  const postAlternates = (esSlug: string) => {
+    const enSlug = enSlugByOriginal.get(esSlug);
+    if (!enSlug) return undefined;
+    return {
+      languages: {
+        es: `${base}/blog/${esSlug}`,
+        en: `${base}${enBlogPath}/${enSlug}`,
+        "x-default": `${base}/blog/${esSlug}`,
+      },
+    };
+  };
+
+  const blogPosts = getAllPosts().map((post) => ({
+    url: `${base}/blog/${post.slug}`,
+    lastModified: post.updatedAt ?? post.publishedAt,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+    alternates: postAlternates(post.slug),
+  }));
+
+  const enBlogPosts = enPosts.map((post) => ({
     url: `${base}${enBlogPath}/${post.slug}`,
-    lastModified: post.publishedAt,
+    lastModified: post.updatedAt ?? post.publishedAt,
     changeFrequency: "monthly" as const,
     priority: 0.6,
+    alternates: post.translationOf ? postAlternates(post.translationOf) : undefined,
   }));
   return [
     {
