@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: "Software para Gimnasios y Fitness | Reservas + WhatsApp",
   description:
-    "Agendamiento online para entrenadores y gimnasios: sesiones personales, horarios por entrenador, paquetes prepagados y recordatorios por WhatsApp. Desde $12/mes.",
+    "Agendamiento online para gimnasios: clases grupales con cupo, sesiones personales, horarios por entrenador y recordatorios por WhatsApp. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/gimnasios" },
   openGraph: {
     title: "Software para Gimnasios y Fitness | Reservas + WhatsApp",
     description:
-      "Agendamiento online para entrenadores y gimnasios: sesiones personales, horarios por entrenador, paquetes prepagados y recordatorios por WhatsApp. Desde $12/mes.",
+      "Agendamiento online para gimnasios: clases grupales con cupo, sesiones personales, horarios por entrenador y recordatorios por WhatsApp. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/gimnasios",
     images: [{ url: "/og?title=Gimnasios%20y%20Fitness&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Gimnasios y Fitness — AgenditApp" }],
   },
@@ -39,7 +39,7 @@ const features = [
 ];
 
 const FAQS = [
-  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Puedes agendar tus clases, pero hoy no hay límite automático de cupos ni lista de espera: cuándo cerrar una clase llena lo decides tú. Donde más se aprovecha es en entrenamiento personal, valoraciones y sesiones privadas." },
+  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Sí. En el módulo de Clases defines cuántas personas caben en cada clase (funcional, spinning, yoga) y el precio por persona, y tus alumnos reservan su lugar desde tu página. Lo que no hay por ahora es lista de espera." },
   { q: "¿Los alumnos pueden reservar desde el celular sin descargar nada?", a: "Sí. Abren tu enlace en el navegador, eligen entrenador, día y hora, y listo. No tienen que instalar nada." },
   { q: "¿Puedo tener varios entrenadores con horarios distintos?", a: "Sí. Cada entrenador tiene su propio horario y sus servicios, y el alumno escoge con quién quiere entrenar." },
   { q: "¿Puedo vender paquetes de entrenamientos?", a: "Sí. Con el plan Marca Propia vendes paquetes prepagados y el sistema descuenta cada sesión que el alumno usa." },
@@ -52,7 +52,7 @@ const INTRO = (
       Con entrenamiento personal la agenda se enreda rápido: dos alumnos citados con el mismo entrenador a la misma hora, alumnos que reservan y no llegan, y horas enteras contestando &ldquo;¿tienes espacio mañana a las 6?&rdquo;. Y una hora de entrenamiento que queda vacía ya no se recupera.
     </p>
     <p>
-      Con AgenditApp cada entrenador tiene su horario y el alumno reserva su sesión desde tu enlace. Le llega la confirmación y un recordatorio por <strong>WhatsApp</strong>, y si no puede ir cancela desde el mismo mensaje. Lo que todavía no hace es cerrar sola una clase grupal cuando se llena, así que donde más se aprovecha es en sesiones personales y valoraciones.
+      Con AgenditApp cada entrenador tiene su horario y el alumno reserva su sesión desde tu enlace. Le llega la confirmación y un recordatorio por <strong>WhatsApp</strong>, y si no puede ir cancela desde el mismo mensaje. Y para las clases grupales defines el cupo de cada una, así cada alumno reserva su lugar sin que tengas que llevar la lista a mano.
     </p>
     <p>
       Con el tiempo ves qué horarios se llenan y cuáles no, y a quién le conviene ofrecer un paquete de sesiones para que siga viniendo.
@@ -69,7 +69,7 @@ export default function GimnasiosPage() {
         sectorName="Gimnasios y Fitness"
         icon="🏋️‍♀️"
         h1="Gimnasios y Fitness"
-        description="Tus alumnos reservan su sesión con el entrenador que quieren, les llega el recordatorio por WhatsApp y tú ves la semana de todo el equipo."
+        description="Tus alumnos reservan su sesión con el entrenador o su lugar en una clase con cupo, les llega el recordatorio por WhatsApp y tú ves la semana de todo el equipo."
         sectorIntro={INTRO}
         image={{ src: "/fotos/sector-gimnasios.webp", alt: "Entrenador personal corrigiendo la técnica de una alumna con mancuernas" }}
         features={features}

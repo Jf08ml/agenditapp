@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: "Software para Escuelas de Danza y Yoga | Clases + WhatsApp",
   description:
-    "Agendamiento para escuelas de danza, yoga y pilates: reservas online, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
+    "Agendamiento para escuelas de danza, yoga y pilates: clases grupales con cupo, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/danza-yoga" },
   openGraph: {
     title: "Software para Escuelas de Danza y Yoga | Clases + WhatsApp",
     description:
-      "Agendamiento para escuelas de danza, yoga y pilates: reservas online, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
+      "Agendamiento para escuelas de danza, yoga y pilates: clases grupales con cupo, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/danza-yoga",
     images: [{ url: "/og?title=Danza%20y%20Yoga&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Escuelas de Danza y Yoga — AgenditApp" }],
   },
@@ -30,7 +30,7 @@ const BREADCRUMB_SCHEMA = {
 };
 
 const features = [
-  { title: "Reservas online", description: "Tus alumnos ven los horarios libres y reservan desde el celular, sin escribirte.", icon: "💃" },
+  { title: "Clases con cupo", description: "Defines cuántos alumnos caben en cada clase y el precio por persona. Tus alumnos reservan su lugar desde el celular.", icon: "💃" },
   { title: "Recordatorios de clases", description: "Notificaciones por WhatsApp para confirmar asistencia y reducir ausencias.", icon: "🔔" },
   { title: "Gestión de instructores", description: "Asigna clases y horarios a cada instructor. Controla disponibilidad y especialidades.", icon: "👩‍🏫" },
   { title: "Reportes", description: "Ves qué clases y qué horarios se reservan más, y qué instructor tiene más alumnos.", icon: "📊" },
@@ -39,7 +39,7 @@ const features = [
 ];
 
 const FAQS = [
-  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Sí. Espacio Mosaico, en Chile, organiza con AgenditApp sus clases grupales e individuales de yoga, pilates y danza. Lo que hoy no hay es un límite automático de cupos ni lista de espera: cuándo cerrar una clase llena lo decides tú." },
+  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Sí. En el módulo de Clases defines cuántas personas caben en cada clase y el precio por persona, y tus alumnos reservan su lugar desde tu página. Espacio Mosaico, en Chile, organiza así sus clases grupales e individuales de yoga, pilates y danza. Lo que no hay por ahora es lista de espera." },
   { q: "¿Puedo vender paquetes de clases?", a: "Sí. Con el plan Marca Propia vendes paquetes prepagados, por ejemplo 8 clases al mes, y el sistema descuenta cada clase que el alumno toma." },
   { q: "¿Los alumnos pueden cancelar si no pueden ir?", a: "Sí. El recordatorio de WhatsApp les deja confirmar o cancelar con un toque, y ese horario vuelve a quedar libre en tu agenda." },
   { q: "¿Se pueden gestionar múltiples instructores con horarios distintos?", a: "Sí. Cada instructor tiene su propio perfil, horario y clases asignadas. Los alumnos pueden filtrar por instructor al momento de reservar." },
@@ -52,7 +52,7 @@ const INTRO = (
       En una escuela de danza o de yoga la agenda se mueve toda la semana: alumnos que avisan a última hora que no van, otros que quieren recuperar la clase, y gente nueva que pregunta por una clase de prueba. Si todo eso pasa por el cuaderno y el chat de WhatsApp, cuesta saber quién viene y quién no.
     </p>
     <p>
-      Con AgenditApp cada tipo de clase es un servicio con su duración y su precio. El alumno reserva desde tu enlace, le llega la confirmación por WhatsApp y un recordatorio antes de la clase, y si no puede ir cancela desde el mismo mensaje. Lo que todavía no hace es cerrar sola una clase grupal cuando se llena: eso lo controlas tú.
+      Con AgenditApp creas cada clase con su duración, su precio por persona y su cupo. El alumno reserva su lugar desde tu enlace, le llega la confirmación por WhatsApp y un recordatorio antes de la clase, y si no puede ir cancela desde el mismo mensaje. Las clases particulares y de prueba se agendan como una cita normal.
     </p>
     <p>
       Si tienes varios instructores y estilos (ballet, urbano, contemporáneo, hatha yoga, pilates), cada instructor tiene su propio horario. En el panel ves la semana de todos y qué instructor está más ocupado.
@@ -69,7 +69,7 @@ export default function DanzaYogaPage() {
         sectorName="Escuelas de Danza y Yoga"
         icon="💃"
         h1="Escuelas de Danza y Yoga"
-        description="Tus alumnos reservan su clase desde el celular, les llega el recordatorio por WhatsApp y tú ves la semana de cada instructor en un solo lugar."
+        description="Tus alumnos reservan su lugar en cada clase desde el celular, con cupo por clase, les llega el recordatorio por WhatsApp y tú ves la semana de cada instructor en un solo lugar."
         sectorIntro={INTRO}
         image={{ src: "/fotos/sector-yoga.webp", alt: "Clase de yoga en un estudio con ventanales, vista desde el fondo del salón" }}
         features={features}

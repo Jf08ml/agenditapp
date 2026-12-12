@@ -41,7 +41,7 @@ const features = [
 const FAQS = [
   { q: "¿Puedo gestionar múltiples profesores con instrumentos distintos?", a: "Sí. Cada profesor tiene su propio perfil, horario y lista de instrumentos que enseña. Los alumnos filtran por instrumento y profesor al momento de reservar." },
   { q: "¿Se pueden agendar clases recurrentes semanales automáticamente?", a: "Sí. Puedes configurar clases regulares con horario fijo para cada alumno, y el sistema las gestiona semana a semana sin que tengas que reagendar manualmente." },
-  { q: "¿Sirve para talleres grupales?", a: "Puedes agendarlos, pero hoy no hay límite automático de cupos ni lista de espera: cuándo cerrar un grupo lleno lo decides tú. Donde más se aprovecha es en clases particulares y clases de prueba." },
+  { q: "¿Sirve para talleres grupales?", a: "Sí. En el módulo de Clases creas el taller con su cupo y su precio por persona, y los alumnos reservan su lugar desde tu página. Lo que no hay por ahora es lista de espera." },
   { q: "¿Los alumnos pueden reservar su primera clase de prueba online?", a: "Sí. Puedes crear un servicio de 'Clase de prueba' con precio especial o gratuito, y los interesados lo reservan directamente desde tu página web." },
   { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes van desde $12 USD al mes, sin permanencia. Cancelas cuando quieras. Incluye reservas ilimitadas y panel administrativo completo." },
 ];
