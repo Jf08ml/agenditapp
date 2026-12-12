@@ -5,16 +5,10 @@ import { routing, ogLocale, ogAlternateLocale, type Locale } from "@/i18n/routin
 import Hero from "../(landing)/sections/Hero";
 import ProofBar from "../(landing)/sections/ProofBar";
 import Problem from "../(landing)/sections/Problem";
-import QueObtendras from "../(landing)/sections/QueObtendras";
-import Sectores from "../(landing)/sections/Sectores";
-import Reserva from "../(landing)/sections/Reserva";
-import Servicios from "../(landing)/sections/Servicios";
-import PagosVentas from "../(landing)/sections/PagosVentas";
+import TuPagina from "../(landing)/sections/TuPagina";
+import Funciones from "../(landing)/sections/Funciones";
 import WhatsAppShowcase from "../(landing)/sections/WhatsAppShowcase";
-import Software from "../(landing)/sections/Software";
 import CasosDeExito from "../(landing)/sections/CasosDeExito";
-import Ubicacion from "../(landing)/sections/Ubicacion";
-import ROICalculator from "../(landing)/sections/ROICalculator";
 import Precio from "../(landing)/sections/Precio";
 import FAQ from "../(landing)/sections/FAQ";
 import Fundadores from "../(landing)/sections/Fundadores";
@@ -105,22 +99,16 @@ export default async function Page({
       />
       <Hero />
       <ProofBar />
-      <div className="cv-auto"><QueObtendras /></div>
       <div className="cv-auto"><Problem /></div>
-      <div className="cv-auto"><Reserva /></div>
-      <div className="cv-auto"><Servicios /></div>
-      <div className="cv-auto"><PagosVentas /></div>
+      <div className="cv-auto"><TuPagina /></div>
       <div className="cv-auto"><WhatsAppShowcase /></div>
-      <div className="cv-auto"><Software /></div>
-      <div className="cv-auto"><Sectores /></div>
+      <div className="cv-auto"><Funciones /></div>
       <div className="cv-auto"><CasosDeExito /></div>
-      <div className="cv-auto"><Ubicacion /></div>
-      <div className="cv-auto"><ROICalculator /></div>
-      <div className="cv-auto"><Precio /></div>
+      <div className="cv-auto"><Precio compact /></div>
       <div className="cv-auto"><FAQ /></div>
       <div className="cv-auto"><Fundadores /></div>
       <div className="cv-auto"><DemoLead /></div>
-      <div className="cv-auto"><Footer /></div>
+      <div className="cv-auto"><Footer showCta={false} /></div>
     </>
   );
 }

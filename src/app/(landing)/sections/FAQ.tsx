@@ -21,10 +21,12 @@ const itemIn: Variants = {
 
 export default function FAQ() {
   const t = useTranslations("FAQ");
-  const faqs = t.raw("items") as { question: string; answer: string }[];
+  const allFaqs = t.raw("items") as { question: string; answer: string }[];
+  const [showAll, setShowAll] = useState(false);
+  const faqs = showAll ? allFaqs : allFaqs.slice(0, 5);
 
   return (
-    <section id="faq" className="py-24 sm:py-28 bg-white border-t border-b border-[#0F172A]/6">
+    <section id="faq" className="py-20 sm:py-24 bg-white border-t border-b border-[#0F172A]/6">
       <div className="max-w-3xl mx-auto px-6 sm:px-8">
 
         {/* ── Header ── */}
@@ -69,6 +71,17 @@ export default function FAQ() {
             </motion.div>
           ))}
         </motion.div>
+        {allFaqs.length > 5 && (
+          <div className="mt-5 text-center">
+            <button
+              type="button"
+              onClick={() => setShowAll((v) => !v)}
+              className="text-sm font-semibold text-brand hover:underline underline-offset-4 cursor-pointer"
+            >
+              {showAll ? t("showLess") : t("showMore", { count: allFaqs.length })}
+            </button>
+          </div>
+        )}
 
         {/* ── CTA ── */}
         <motion.div

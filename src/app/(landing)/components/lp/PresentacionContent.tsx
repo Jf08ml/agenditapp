@@ -117,7 +117,7 @@ export default function PresentacionContent() {
       />
 
       <LpShowcase
-        src="/screenshots/agenda-virtual-desktop-1.png"
+        src="/screenshots/agenda-semana.webp"
         alt="Vista semanal de citas con columnas por profesional — AgenditApp"
         caption="Tu agenda y la de todo tu equipo, en una sola pantalla."
       />

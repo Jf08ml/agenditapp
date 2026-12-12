@@ -4,6 +4,8 @@
     "prefix": "Before you get started,",
     "highlight": "let's clear up your questions."
   },
+  "showMore": "See all {count} questions",
+  "showLess": "See less",
   "ctaText": "Have a specific question about your business?",
   "ctaButton": "Ask us on WhatsApp",
   "items": [

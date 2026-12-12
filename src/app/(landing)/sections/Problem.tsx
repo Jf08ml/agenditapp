@@ -38,7 +38,7 @@ export default function Problem() {
   const columns = t.raw("columns") as ColumnCopy[];
 
   return (
-    <section className="py-24 sm:py-28">
+    <section className="py-20 sm:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <motion.div
@@ -46,7 +46,7 @@ export default function Problem() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-2xl mx-auto mb-14"
+          className="text-center max-w-2xl mx-auto mb-10"
         >
           <span
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full
@@ -68,7 +68,7 @@ export default function Problem() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative max-w-5xl mx-auto mb-12 aspect-[3/2] sm:aspect-[21/9] overflow-hidden rounded-[20px] shadow-card"
+          className="relative max-w-5xl mx-auto mb-10 aspect-[16/9] sm:aspect-[3/1] overflow-hidden rounded-[20px] shadow-card"
         >
           <Image
             src="/fotos/problema-libreta.webp"

@@ -4,6 +4,8 @@
     "prefix": "Antes de empezar,",
     "highlight": "resolvamos tus dudas."
   },
+  "showMore": "Ver las {count} preguntas",
+  "showLess": "Ver menos",
   "ctaText": "¿Tienes alguna pregunta específica sobre tu negocio?",
   "ctaButton": "Preguntar por WhatsApp",
   "items": [

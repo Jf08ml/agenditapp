@@ -1,0 +1,13 @@
+{
+  "badge": "Además de la agenda",
+  "heading": "Clientes, cobros y caja <highlight>en el mismo lugar</highlight>",
+  "features": [
+    { "title": "Clientes que vuelven", "description": "Premia a tus clientes frecuentes con un plan de fidelidad." },
+    { "title": "Campañas por WhatsApp", "description": "Escríbele a un grupo de clientes a la vez: los que no vienen hace dos meses, los de uñas, los de barba." },
+    { "title": "Cobros al reservar", "description": "Abono o pago completo con Mercado Pago o comprobante de transferencia." },
+    { "title": "Paquetes de sesiones", "description": "Vende 4 sesiones de masaje por adelantado y el sistema descuenta cada una." },
+    { "title": "Tienda e inventario", "description": "Vende productos desde tu página y lleva el control de tus insumos." },
+    { "title": "Equipo y caja", "description": "Horarios por empleado, comisiones, caja y reportes de qué te deja más." }
+  ],
+  "footnote": "Pagos, tienda e inventario desde el plan Básico. Campañas y paquetes, en el plan Marca Propia. <link>Ver todas las funcionalidades →</link>"
+}

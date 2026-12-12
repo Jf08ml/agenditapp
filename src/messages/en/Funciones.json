@@ -1,0 +1,13 @@
+{
+  "badge": "Beyond the calendar",
+  "heading": "Clients, payments and cash <highlight>in one place</highlight>",
+  "features": [
+    { "title": "Clients who come back", "description": "Reward your regulars with a loyalty program." },
+    { "title": "WhatsApp campaigns", "description": "Message a group of clients at once: the ones you haven't seen in two months, your nail clients, your beard clients." },
+    { "title": "Payments when booking", "description": "Deposit or full payment by card or with a bank transfer receipt." },
+    { "title": "Session packages", "description": "Sell 4 massage sessions upfront and the system deducts each one." },
+    { "title": "Store and inventory", "description": "Sell products from your page and keep track of your supplies." },
+    { "title": "Staff and cash", "description": "Schedules per staff member, commissions, cash and reports on what brings in the most." }
+  ],
+  "footnote": "Payments, store and inventory from the Basic plan. Campaigns and packages on the Own Brand plan. <link>See all features →</link>"
+}

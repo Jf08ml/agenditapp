@@ -12,7 +12,7 @@ const cardIn: Variants = {
   animate: { opacity: 1, y: 0, transition: { duration: 0.5, ease: easeOut } },
 };
 
-const VISIBLES = 6;
+const VISIBLES = 3;
 
 const NO_SHOW_STYLE: Record<Respuesta["noShows"], string> = {
   mucho_menos: "bg-[#ECFDF5] text-[#047857]",

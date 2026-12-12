@@ -1,0 +1,39 @@
+{
+  "badge": "Tu página de reservas",
+  "heading": "Un enlace y tus clientes <highlight>reservan solos.</highlight>",
+  "description": "Sin descargar apps ni llenar formularios largos. Compartes tu enlace por WhatsApp, Instagram o Google y el cliente hace el resto.",
+  "tabs": [
+    {
+      "label": "Reservar",
+      "title": "Reservan en 3 pasos",
+      "text": "Y listo: la cita queda en tu agenda y al cliente le llega la confirmación por WhatsApp.",
+      "steps": [
+        { "title": "Elige el servicio", "desc": "Ve precios y duración, y puede escoger uno o varios servicios.", "alt": "Paso 1: el cliente elige el servicio" },
+        { "title": "Escoge con quién y cuándo", "desc": "Solo ve los horarios libres de verdad, por profesional.", "alt": "Paso 2: el cliente elige profesional, día y hora" },
+        { "title": "Deja sus datos", "desc": "Nombre y WhatsApp. Ahí le llegan la confirmación y el recordatorio.", "alt": "Paso 3: el cliente deja su nombre y su WhatsApp" }
+      ]
+    },
+    {
+      "label": "Tu página",
+      "title": "Una página con tu marca",
+      "text": "Tu logo, tus colores, tus servicios y el próximo horario libre, en una página que se ve bien en el celular.",
+      "bullets": ["Botón de reservar siempre visible", "Muestra si estás abierto y cuándo hay espacio", "Puede ir en tu propio dominio"],
+      "alt": "Página de inicio de un negocio en AgenditApp, vista en el celular"
+    },
+    {
+      "label": "Catálogo",
+      "title": "Tus servicios con precio y duración",
+      "text": "Se acabó el “¿cuánto vale?” por WhatsApp. Tus clientes ven todo antes de reservar.",
+      "bullets": ["Organizado por categorías", "Fotos, precio y duración de cada servicio", "Cambias un precio y se actualiza al instante"],
+      "alt": "Catálogo de servicios con precios y duración, visto en el celular"
+    },
+    {
+      "label": "Ubicación",
+      "title": "Llegan sin preguntar",
+      "text": "Tu dirección con mapa y un botón que abre la ruta en Google Maps o Waze.",
+      "bullets": ["Dirección y mapa en tu página", "La ruta se abre con un toque"],
+      "alt": "Ubicación del negocio con mapa, vista en el celular"
+    }
+  ],
+  "stepLabel": "Paso {n}"
+}
