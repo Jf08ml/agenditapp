@@ -28,6 +28,9 @@ export default function LpFooter() {
           <Link href="/terminos" className="hover:text-brand transition-colors">
             Términos
           </Link>
+          <Link href="/reembolsos" className="hover:text-brand transition-colors">
+            Reembolsos
+          </Link>
         </nav>
       </div>
     </footer>

@@ -1,16 +1,171 @@
 {
   "meta": {
-    "title": "Terms & Conditions - Online Booking System",
-    "description": "AgenditApp's terms and conditions of use. Learn about our online scheduling software's policies on plans, payments, and platform use."
+    "title": "Terms & Conditions - AgenditApp",
+    "description": "AgenditApp's terms and conditions: plans, payments processed by Paddle, cancellation, refunds, acceptable use, WhatsApp, and liability."
   },
-  "badge": "Legal",
   "title": "Terms & Conditions",
-  "intro": "Welcome to AgenditApp. By using our platform, you agree to the following terms and conditions. Please read them carefully.",
+  "lastUpdated": "December 11, 2026",
+  "intro": "These terms govern your use of <b>AgenditApp</b>, the online scheduling platform for service businesses. By creating an account, purchasing a plan, or using the platform, you agree to these terms. Please take a moment to read them; we've written them to be understood.",
   "sections": [
-    { "n": "1", "title": "Use of the Service", "body": "Access to the platform is personal and non-transferable. You may not resell, sublicense, or share your login credentials without authorization." },
-    { "n": "2", "title": "Payments and Plans", "body": "All prices are listed in US dollars (USD). Billing is monthly, with no long-term contracts. You may cancel at any time." },
-    { "n": "3", "title": "Liability", "body": "AgenditApp is not responsible for external connectivity failures or issues with third-party integrations (e.g., WhatsApp) that are outside our control." },
-    { "n": "4", "title": "Changes to These Terms", "body": "We reserve the right to update these terms at any time. Active users will be notified of any material changes." }
-  ],
-  "lastUpdated": "Last updated: {date}"
+    {
+      "id": "who-we-are",
+      "title": "Who we are",
+      "content": [
+        "<b>AgenditApp</b> (\"AgenditApp\", \"we\", \"us\") is a software company based in Colombia that operates the scheduling platform available at agenditapp.com and app.agenditapp.com. You can reach us at <email>soporte@agenditapp.com</email>.",
+        "In these terms, \"you\" or \"the Business\" means the person or company that creates the account and subscribes to the service. \"End customers\" are the people who book appointments with your business through the platform."
+      ]
+    },
+    {
+      "id": "acceptance",
+      "title": "Acceptance and eligibility",
+      "content": [
+        "You must be of legal age and able to enter into contracts to use AgenditApp. If you accept these terms on behalf of a company, you confirm that you have authority to bind it.",
+        "If you don't agree with these terms, please don't use the platform."
+      ]
+    },
+    {
+      "id": "service",
+      "title": "The service",
+      "content": [
+        "AgenditApp lets service businesses manage their calendar, take online bookings, send WhatsApp confirmations and reminders, manage clients and payments, and use the other features described on our <pricing>plans & pricing</pricing> page. Available features depend on your plan.",
+        "When you sign up, you get 7 days of full access with no credit card required. After that, you stay on the Free plan with no time limit unless you purchase a paid plan.",
+        "We continuously improve the platform, so we may add, change, or remove features. If we remove a major feature from a paid plan you're already subscribed to, we'll give you reasonable advance notice."
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Your account",
+      "content": [
+        [
+          "You must give us accurate information and keep it up to date.",
+          "Login credentials are personal. Create a separate user for each team member and don't share passwords.",
+          "You're responsible for activity on your account and for removing people who no longer work with you.",
+          "If you suspect unauthorized access, let us know right away at <email>soporte@agenditapp.com</email>."
+        ]
+      ]
+    },
+    {
+      "id": "payments-paddle",
+      "title": "Plans, pricing, and payments (Paddle)",
+      "content": [
+        "Our order process is conducted by our online reseller <b>Paddle.com</b>. Paddle.com is the <b>Merchant of Record</b> for all our orders: it processes payments, issues invoices and receipts, calculates and collects applicable taxes, and handles payment inquiries and returns. When you pay, you also agree to Paddle's buyer terms, which are shown at checkout.",
+        [
+          "Prices are in US dollars (USD) and are listed on our <pricing>plans & pricing</pricing> page. Depending on your country, Paddle may add taxes such as VAT or sales tax, which are shown before you pay.",
+          "Paid plans are billed in advance, monthly or yearly, and renew automatically at the end of each period until you cancel.",
+          "The charge may appear on your bank statement under Paddle's name (for example, \"PADDLE.NET* AGENDITAPP\").",
+          "If we change the price of your plan, we'll notify you by email at least 30 days in advance. The new price applies from your next renewal, and you can cancel before then if you don't agree.",
+          "If a payment fails, Paddle may retry it. If it can't be collected, your account moves to the Free plan or paid features are limited until the payment is settled."
+        ]
+      ]
+    },
+    {
+      "id": "cancellation",
+      "title": "Cancellation and refunds",
+      "content": [
+        "There are no lock-in contracts. You can cancel your paid plan at any time; you keep access until the end of the period you've already paid for, and you won't be charged again.",
+        "You can request a full refund of any payment within <b>14 days</b> of the charge date. The conditions and process are described in our <refunds>Refund Policy</refunds>."
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "content": [
+        "You may not use AgenditApp to:",
+        [
+          "Send unsolicited (spam) or bulk messages to people who haven't given you permission, or breach Meta's WhatsApp Business policies.",
+          "Carry out illegal, fraudulent, or misleading activities, or infringe the rights of others.",
+          "Offer services prohibited by law or by our providers' policies, including Paddle's.",
+          "Resell, sublicense, or give third parties access to the platform without our permission.",
+          "Try to access other businesses' data, breach security, reverse engineer, or overload the infrastructure.",
+          "Upload malicious code or unlawful content."
+        ],
+        "If we detect use that breaches this section, we may suspend the account as described under suspension and termination."
+      ]
+    },
+    {
+      "id": "third-parties",
+      "title": "WhatsApp and third-party services",
+      "content": [
+        "Some features depend on third parties: Meta (WhatsApp), Mercado Pago, PayPal, Anthropic (AI assistants), infrastructure providers, and Paddle for your subscription payments. Using those features is also subject to each provider's terms.",
+        "We don't control those services. We're not responsible for their outages, price or policy changes, or decisions they make about your account with them (for example, Meta restricting or blocking a WhatsApp number)."
+      ]
+    },
+    {
+      "id": "customer-payments",
+      "title": "Payments from your customers",
+      "content": [
+        "If you use the platform to collect deposits or booking payments from your end customers (through Mercado Pago or bank-transfer receipts), that money goes directly to your account. AgenditApp is not a party to those transactions.",
+        "Fees for those payment methods, refunds to your customers, your cancellation policies, and your tax obligations are your responsibility. Paddle only processes the payment for your AgenditApp subscription, not the charges you make to your customers."
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Your data and your customers' data",
+      "content": [
+        "The information you upload to the platform (your services, calendar, and clients) remains yours. You give us permission to host, process, and display it only as needed to provide the service.",
+        "For your end customers' personal data, you are the data controller and AgenditApp acts as a data processor, under Colombian Law 1581 of 2012. It's up to you to obtain your customers' consent to process their data and send them messages.",
+        "Details are in our <privacy>Privacy Policy</privacy> and on our <security>data security page</security> (in Spanish)."
+      ]
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Intellectual property",
+      "content": [
+        "The software, the AgenditApp brand, the design, and the site content belong to us or our licensors. We grant you a limited, non-exclusive, non-transferable license to use the platform while your account is active.",
+        "If you send us suggestions, we may use them to improve the product with no obligation to compensate you."
+      ]
+    },
+    {
+      "id": "availability",
+      "title": "Availability and support",
+      "content": [
+        "We work to keep the platform available at all times, but we don't guarantee it will run without interruptions or errors. There may be maintenance windows, provider outages, or connectivity issues.",
+        "Support is available via WhatsApp Monday through Saturday and by email at <email>soporte@agenditapp.com</email>."
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Limitation of liability",
+      "content": [
+        "To the extent permitted by law:",
+        [
+          "The platform is provided \"as is\" and \"as available\".",
+          "We're not liable for indirect damages, lost profits, or loss of customers, revenue, or data arising from the use of, or inability to use, the service.",
+          "Our total liability to you for any claim is limited to the amount you paid us in the 12 months before the event giving rise to it."
+        ],
+        "Nothing above limits any consumer protection rights you have by law that cannot be waived."
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Suspension and termination",
+      "content": [
+        "You can stop using AgenditApp and cancel your plan whenever you want.",
+        "We may suspend or close an account if it breaches these terms, if there's a risk to the platform or to others, or if required by an authority. Except in serious or urgent cases, we'll notify you first and give you a chance to fix the issue.",
+        "If your account is closed, you can ask us for an export of your data within the following 30 days. After that, we may delete it."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "content": [
+        "We may update these terms. The last-updated date appears at the top. If a change is significant, we'll let you know by email or in the platform before it takes effect. If you keep using the service after that date, you accept the new version."
+      ]
+    },
+    {
+      "id": "governing-law",
+      "title": "Governing law and disputes",
+      "content": [
+        "These terms are governed by the laws of the Republic of Colombia. Before going to any authority, we'll try in good faith to resolve any disagreement; just write to us at <email>soporte@agenditapp.com</email>. If no agreement is reached, the dispute will be submitted to the competent courts of Colombia, without prejudice to any consumer rights granted by the law of your country."
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "content": [
+        "<b>AgenditApp</b> · Colombia",
+        "Email: <email>soporte@agenditapp.com</email>"
+      ]
+    }
+  ]
 }

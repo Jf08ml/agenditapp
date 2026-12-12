@@ -1,18 +1,155 @@
 {
   "meta": {
-    "title": "Privacy Policy - Online Scheduling System",
-    "description": "AgenditApp's privacy policy and personal data handling practices. Learn how we protect your information on our scheduling and appointment management platform."
+    "title": "Privacy Policy - AgenditApp",
+    "description": "How AgenditApp collects, uses, shares, and protects your personal data and your business's customers' data, and how to exercise your rights."
   },
-  "badge": "Legal",
   "title": "Privacy Policy",
-  "intro": "At AgenditApp, we respect and protect your privacy. This policy explains how we collect, use, and protect your personal information.",
+  "lastUpdated": "December 11, 2026",
+  "intro": "This policy explains what personal data <b>AgenditApp</b> processes, why, who we share it with, and how you can exercise your rights. It applies to agenditapp.com, the app.agenditapp.com platform, and our WhatsApp and email communications.",
   "sections": [
-    { "n": "1", "title": "Information We Collect", "body": "When you sign up, we may ask for your name, email, phone number, business information, and usage preferences." },
-    { "n": "2", "title": "How We Use Your Data", "body": "We use this information solely to provide the service, send booking notifications, and share related communications." },
-    { "n": "3", "title": "Data Protection", "body": "We implement technical and organizational measures to protect your information from unauthorized access or misuse." },
-    { "n": "4", "title": "Your Data Rights" },
-    { "n": "5", "title": "Cookies", "body": "We use essential cookies for the site to function properly and to improve your experience." }
-  ],
-  "arcoText": "AgenditApp is a Colombian company, and Colombian law grants you Access, Correction, Cancellation, and Objection rights (known locally as \"derechos ARCO\") over your personal data. Wherever you're located, you can access, correct, or delete your data by writing to us at <email>soporte@agenditapp.com</email>.",
-  "lastUpdated": "Last updated: {date}"
+    {
+      "id": "controller",
+      "title": "Who is responsible",
+      "content": [
+        "<b>AgenditApp</b>, based in Colombia, is the data controller for the data of people who visit our site, contact us, or create an account. Contact for data matters: <email>soporte@agenditapp.com</email>.",
+        "We process data in accordance with Colombian Law 1581 of 2012, Decree 1377 of 2013 (compiled in Decree 1074 of 2015), and other Colombian data protection rules."
+      ]
+    },
+    {
+      "id": "two-roles",
+      "title": "Your data and your customers' data",
+      "content": [
+        "We distinguish two situations:",
+        [
+          "<b>Your data as a user or business</b> (your account, your team, and your billing): AgenditApp is the controller and this policy applies directly.",
+          "<b>The data of end customers who book with your business</b>: you are the controller and AgenditApp acts as a data processor. We process it only to provide the service to you and according to your instructions. It's up to your business to obtain its customers' consent and handle their requests."
+        ],
+        "Details on what customer data is stored, who can see it, and how it's protected are on our <security>data security page</security> (in Spanish)."
+      ]
+    },
+    {
+      "id": "data-we-collect",
+      "title": "Data we collect",
+      "content": [
+        [
+          "<b>Account data:</b> name, email, phone number, password (stored as a hash, never in plain text), and the users you create for your team.",
+          "<b>Business data:</b> business name, address, services, hours, prices, logo, and your calendar settings.",
+          "<b>Subscription payment data:</b> processed by Paddle. AgenditApp never receives or stores your card number; we only receive information such as your plan, payment status, country, and receipt details.",
+          "<b>Sales contact data:</b> what you send us through demo or contact forms, WhatsApp, or email (name, phone, email, type of business, and your message).",
+          "<b>Technical and usage data:</b> IP address, approximate country, browser, device, pages visited, and actions within the platform, to operate, protect, and improve the service."
+        ]
+      ]
+    },
+    {
+      "id": "purposes",
+      "title": "How we use it",
+      "content": [
+        [
+          "To create and manage your account and provide the service you subscribed to.",
+          "To send appointment confirmations and reminders to your customers on behalf of your business.",
+          "To manage your subscription, payments, invoicing, and refunds together with Paddle.",
+          "To provide support and answer your messages.",
+          "To send you important notices about the service, security, or changes to these documents.",
+          "To send you marketing information about AgenditApp, if you agreed to it. You can unsubscribe at any time.",
+          "To measure the use of our site and campaigns, and improve the product.",
+          "To prevent fraud and abuse, and comply with legal obligations."
+        ],
+        "We don't sell personal data or use it for third-party advertising."
+      ]
+    },
+    {
+      "id": "consent",
+      "title": "Consent",
+      "content": [
+        "By creating an account, submitting a form, or contacting us, you authorize us to process your data for the purposes described. We also process data when needed to perform our contract with you or comply with a legal obligation. You can withdraw your consent at any time, except where there's a legal or contractual duty to keep the data."
+      ]
+    },
+    {
+      "id": "sharing",
+      "title": "Who we share data with",
+      "content": [
+        "We share data only with providers we need to operate, and only what's necessary:",
+        [
+          "<b>Paddle</b> (Merchant of Record): processes your subscription payments, taxes, and refunds. For those payments, Paddle processes your data under its own privacy policy.",
+          "<b>Vercel</b> and <b>MongoDB Atlas</b>: hosting for the site, the platform, and the database.",
+          "<b>Google (Firebase and Google Analytics)</b>: storage of contact forms and website traffic measurement.",
+          "<b>Meta</b>: sending WhatsApp messages (WhatsApp Cloud API) and, on some campaign pages, ad measurement with the Pixel and Conversions API.",
+          "<b>Anthropic</b>: AI models used by the booking assistant and the payment receipt validator, only if the business turns those features on.",
+          "<b>ImageKit</b>: image storage, such as logos and payment receipts.",
+          "<b>Mercado Pago and PayPal</b>: when a business charges its customers. Card payments happen inside those platforms and never pass through AgenditApp."
+        ],
+        "We may also disclose data if a competent authority requires it by law, or in the event of a sale or merger of the company, keeping the protections of this policy in place."
+      ]
+    },
+    {
+      "id": "international-transfers",
+      "title": "International transfers",
+      "content": [
+        "Several of our providers have servers outside Colombia, mainly in the United States. By using AgenditApp, you agree that your data may be transferred to and stored there. We choose providers with recognized security measures and require them to process data only to provide their services to us."
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long we keep data",
+      "content": [
+        [
+          "Your account and business data, for as long as your account is active.",
+          "If you close your account or ask us to delete it, we delete or anonymize the data within a reasonable time, except what we must keep for legal, accounting, or tax obligations, or to resolve disputes.",
+          "Payment records, for as long as the law requires.",
+          "Data from sales contacts who didn't become customers, until you ask us to delete it or it's no longer useful for the purpose it was collected for."
+        ]
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "content": [
+        "We use HTTPS/TLS encryption on every connection, hashed passwords, isolation between different businesses' accounts, and role-based access control. No system is 100% secure: if an incident affects your data, we'll notify you and report it to the authorities when the law requires. More details on our <security>data security page</security> (in Spanish)."
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "content": [
+        "As the data subject, you have the right to:",
+        [
+          "Access, update, and correct your data.",
+          "Request proof of the consent you gave us.",
+          "Know how we've used your data.",
+          "Withdraw your consent and request deletion of your data, where there's no legal or contractual duty to keep it.",
+          "Access your data free of charge.",
+          "File complaints with Colombia's Superintendence of Industry and Commerce (SIC), after first going through the process with us."
+        ],
+        "Under Colombian law these are known as \"derechos ARCO\" (access, correction, cancellation, and objection), and you can exercise them wherever you are located. Write to us at <email>soporte@agenditapp.com</email> from your account email or tell us how we can verify your identity. We answer inquiries within 10 business days and complaints within 15 business days, as set out in Law 1581 of 2012.",
+        "If you're a customer of a business that uses AgenditApp, please send your request to that business first, since it's responsible for your data. If you don't get a response, write to us and we'll help route it."
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies and measurement",
+      "content": [
+        "We use cookies and similar technologies for:",
+        [
+          "<b>Essential functions:</b> keeping you logged in and remembering preferences. These are required.",
+          "<b>Analytics:</b> Google Analytics and Vercel Analytics, to understand how many people visit the site and which pages are useful.",
+          "<b>Advertising:</b> the Meta Pixel, only on some campaign pages, to measure the results of our ads."
+        ],
+        "You can block or delete cookies in your browser settings. If you block essential cookies, you may not be able to log in."
+      ]
+    },
+    {
+      "id": "minors",
+      "title": "Minors",
+      "content": [
+        "AgenditApp is a service for businesses and isn't directed at minors. If a business books appointments for minors, that business must have the consent of their legal guardian."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "content": [
+        "We may update this policy. The last-updated date appears at the top. If a change is significant, we'll let you know by email or in the platform before it takes effect."
+      ]
+    }
+  ]
 }
