@@ -175,13 +175,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/terminos`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${base}/privacidad`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${base}/reembolsos`,
+      lastModified: "2026-12-11",
       changeFrequency: "yearly",
       priority: 0.3,
     },
@@ -306,13 +312,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}${getPathname({ locale: "en", href: "/terminos" })}`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${base}${getPathname({ locale: "en", href: "/privacidad" })}`,
-      lastModified: "2026-05-29",
+      lastModified: "2026-12-11",
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${base}${getPathname({ locale: "en", href: "/reembolsos" })}`,
+      lastModified: "2026-12-11",
       changeFrequency: "yearly",
       priority: 0.3,
     },

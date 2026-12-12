@@ -11,6 +11,7 @@ import Fundadores from "./Fundadores.json";
 import Hero from "./Hero.json";
 import Home from "./Home.json";
 import Jsonld from "./Jsonld.json";
+import Legal from "./Legal.json";
 import Metadata from "./Metadata.json";
 import Navbar from "./Navbar.json";
 import Precio from "./Precio.json";
@@ -18,6 +19,7 @@ import PreciosPage from "./PreciosPage.json";
 import Privacidad from "./Privacidad.json";
 import Problem from "./Problem.json";
 import ProofBar from "./ProofBar.json";
+import Reembolsos from "./Reembolsos.json";
 import ROICalculator from "./ROICalculator.json";
 import Sectores from "./Sectores.json";
 import SectoresPage from "./SectoresPage.json";
@@ -39,6 +41,7 @@ const messages = {
   Hero,
   Home,
   Jsonld,
+  Legal,
   Metadata,
   Navbar,
   Precio,
@@ -46,6 +49,7 @@ const messages = {
   Privacidad,
   Problem,
   ProofBar,
+  Reembolsos,
   ROICalculator,
   Sectores,
   SectoresPage,

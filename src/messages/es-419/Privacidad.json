@@ -1,18 +1,155 @@
 {
   "meta": {
-    "title": "Política de Privacidad - Sistema de Agendamiento Online",
-    "description": "Política de privacidad y tratamiento de datos personales de AgenditApp. Conoce cómo protegemos tu información en nuestra plataforma de agendamiento."
+    "title": "Política de Privacidad - AgenditApp",
+    "description": "Cómo AgenditApp recopila, usa, comparte y protege tus datos personales y los de los clientes de tu negocio, y cómo ejercer tus derechos según la Ley 1581 de 2012."
   },
-  "badge": "Legal",
   "title": "Política de Privacidad",
-  "intro": "En AgenditApp respetamos y protegemos tu privacidad. Esta política explica cómo recopilamos, usamos y protegemos tu información personal.",
+  "lastUpdated": "11 de diciembre de 2026",
+  "intro": "Esta política explica qué datos personales trata <b>AgenditApp</b>, para qué, con quién los compartimos y cómo puedes ejercer tus derechos. Se aplica al sitio agenditapp.com, a la plataforma app.agenditapp.com y a nuestras comunicaciones por WhatsApp y correo.",
   "sections": [
-    { "n": "1", "title": "Información que recopilamos", "body": "Al registrarte, podemos solicitar nombre, correo, teléfono, información de tu negocio y preferencias de uso." },
-    { "n": "2", "title": "Uso de datos", "body": "Usamos esta información exclusivamente para prestar el servicio, enviar notificaciones de reservas y comunicaciones relacionadas." },
-    { "n": "3", "title": "Protección", "body": "Implementamos medidas técnicas y organizativas para proteger tu información de accesos no autorizados o usos indebidos." },
-    { "n": "4", "title": "Derechos ARCO" },
-    { "n": "5", "title": "Cookies", "body": "Utilizamos cookies esenciales para el correcto funcionamiento del sitio y para mejorar tu experiencia de uso." }
-  ],
-  "arcoText": "Puedes acceder, rectificar o eliminar tus datos escribiéndonos a <email>soporte@agenditapp.com</email>.",
-  "lastUpdated": "Última actualización: {date}"
+    {
+      "id": "responsable",
+      "title": "Quién es el responsable",
+      "content": [
+        "<b>AgenditApp</b>, con domicilio en Colombia, es responsable del tratamiento de los datos de las personas que visitan nuestro sitio, nos escriben o crean una cuenta. Contacto para temas de datos: <email>soporte@agenditapp.com</email>.",
+        "Tratamos los datos conforme a la Ley 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015) y demás normas colombianas de protección de datos."
+      ]
+    },
+    {
+      "id": "dos-roles",
+      "title": "Tus datos y los de tus clientes",
+      "content": [
+        "Distinguimos dos situaciones:",
+        [
+          "<b>Tus datos como usuario o negocio</b> (los de tu cuenta, tu equipo y tu facturación): AgenditApp es el responsable y esta política se aplica directamente.",
+          "<b>Los datos de los clientes finales que agendan con tu negocio</b>: tú eres el responsable y AgenditApp actúa como encargado del tratamiento. Los procesamos solo para prestarte el servicio y según tus instrucciones. Le corresponde a tu negocio obtener la autorización de sus clientes y atender sus solicitudes."
+        ],
+        "El detalle de qué datos de tus clientes se guardan, quién los ve y cómo se protegen está en la página de <security>seguridad y datos</security>."
+      ]
+    },
+    {
+      "id": "datos",
+      "title": "Datos que recopilamos",
+      "content": [
+        [
+          "<b>Datos de cuenta:</b> nombre, correo, teléfono, contraseña (guardada con hash, nunca en texto plano) y los usuarios que crees para tu equipo.",
+          "<b>Datos de tu negocio:</b> nombre comercial, dirección, servicios, horarios, precios, logo y la configuración de tu agenda.",
+          "<b>Datos de pago de tu suscripción:</b> los procesa Paddle. AgenditApp no recibe ni guarda el número de tu tarjeta; solo recibimos información como el plan, el estado del pago, el país y los datos del recibo.",
+          "<b>Datos de contacto comercial:</b> lo que nos envías en formularios de demo o contacto, por WhatsApp o por correo (nombre, teléfono, correo, tipo de negocio y tu mensaje).",
+          "<b>Datos técnicos y de uso:</b> dirección IP, país aproximado, navegador, dispositivo, páginas visitadas y acciones dentro de la plataforma, para operar, proteger y mejorar el servicio."
+        ]
+      ]
+    },
+    {
+      "id": "finalidades",
+      "title": "Para qué los usamos",
+      "content": [
+        [
+          "Crear y administrar tu cuenta y prestarte el servicio contratado.",
+          "Enviar, en nombre de tu negocio, confirmaciones y recordatorios de citas a tus clientes.",
+          "Gestionar tu suscripción, pagos, facturación y reembolsos junto con Paddle.",
+          "Darte soporte y responder tus mensajes.",
+          "Enviarte avisos importantes sobre el servicio, la seguridad o cambios en estos documentos.",
+          "Enviarte información comercial sobre AgenditApp, si lo autorizaste. Puedes darte de baja cuando quieras.",
+          "Medir el uso del sitio y de nuestras campañas, y mejorar el producto.",
+          "Prevenir fraude y abuso, y cumplir obligaciones legales."
+        ],
+        "No vendemos datos personales ni los usamos para publicidad de terceros."
+      ]
+    },
+    {
+      "id": "autorizacion",
+      "title": "Autorización",
+      "content": [
+        "Al crear una cuenta, enviar un formulario o escribirnos, nos autorizas a tratar tus datos para las finalidades descritas. También tratamos datos cuando es necesario para ejecutar el contrato contigo o cumplir una obligación legal. Puedes revocar tu autorización en cualquier momento, salvo cuando exista un deber legal o contractual de conservar los datos."
+      ]
+    },
+    {
+      "id": "terceros",
+      "title": "Con quién compartimos datos",
+      "content": [
+        "Compartimos datos solo con proveedores que necesitamos para operar, y solo lo necesario:",
+        [
+          "<b>Paddle</b> (Merchant of Record): procesa los pagos de tu suscripción, los impuestos y los reembolsos. Para esos pagos, Paddle trata tus datos según su propia política de privacidad.",
+          "<b>Vercel</b> y <b>MongoDB Atlas</b>: alojamiento del sitio, de la plataforma y de la base de datos.",
+          "<b>Google (Firebase y Google Analytics)</b>: almacenamiento de los formularios de contacto y medición del tráfico del sitio.",
+          "<b>Meta</b>: envío de mensajes por WhatsApp (WhatsApp Cloud API) y, en algunas páginas de campañas, medición de anuncios con el Pixel y la API de Conversiones.",
+          "<b>Anthropic</b>: modelos de inteligencia artificial que usan el asistente de reservas y el validador de comprobantes, solo si el negocio activa esas funciones.",
+          "<b>ImageKit</b>: almacenamiento de imágenes, como logos y comprobantes de pago.",
+          "<b>Mercado Pago y PayPal</b>: cuando un negocio cobra a sus clientes. El pago con tarjeta ocurre dentro de esas plataformas y no pasa por AgenditApp."
+        ],
+        "También podemos revelar datos si una autoridad competente lo exige por ley, o en caso de una venta o fusión de la empresa, manteniendo las protecciones de esta política."
+      ]
+    },
+    {
+      "id": "transferencias",
+      "title": "Transferencias internacionales",
+      "content": [
+        "Varios de nuestros proveedores tienen servidores fuera de Colombia, principalmente en Estados Unidos. Al usar AgenditApp aceptas que tus datos se transfieran y almacenen allí. Elegimos proveedores con medidas de seguridad reconocidas y exigimos que traten los datos solo para prestarnos el servicio."
+      ]
+    },
+    {
+      "id": "conservacion",
+      "title": "Cuánto tiempo conservamos los datos",
+      "content": [
+        [
+          "Los datos de tu cuenta y de tu negocio, mientras la cuenta esté activa.",
+          "Si cierras la cuenta o nos pides eliminarla, borramos o anonimizamos los datos en un plazo razonable, salvo lo que debamos conservar por obligaciones legales, contables o tributarias, o para resolver disputas.",
+          "Los registros de pago, por el tiempo que exija la ley.",
+          "Los datos de contactos comerciales que no se convirtieron en clientes, hasta que nos pidas eliminarlos o dejen de ser útiles para la finalidad para la que se recogieron."
+        ]
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Seguridad",
+      "content": [
+        "Usamos cifrado HTTPS/TLS en todas las conexiones, contraseñas con hash, aislamiento entre las cuentas de distintos negocios y control de acceso por roles. Ningún sistema es 100% seguro: si ocurre un incidente que afecte tus datos, te avisaremos y lo informaremos a la autoridad cuando la ley lo exija. Más detalle en la página de <security>seguridad y datos</security>."
+      ]
+    },
+    {
+      "id": "derechos",
+      "title": "Tus derechos",
+      "content": [
+        "Como titular de los datos tienes derecho a:",
+        [
+          "Conocer, actualizar y rectificar tus datos.",
+          "Pedir prueba de la autorización que nos diste.",
+          "Saber qué uso le hemos dado a tus datos.",
+          "Revocar la autorización y pedir la eliminación de tus datos, cuando no exista un deber legal o contractual de conservarlos.",
+          "Acceder gratis a tus datos.",
+          "Presentar quejas ante la Superintendencia de Industria y Comercio (SIC), después de haber agotado el trámite con nosotros."
+        ],
+        "Para ejercerlos, escríbenos a <email>soporte@agenditapp.com</email> desde el correo asociado a tu cuenta o indicando cómo podemos verificar tu identidad. Respondemos las consultas en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles, como establece la Ley 1581 de 2012.",
+        "Si eres cliente de un negocio que usa AgenditApp, dirige tu solicitud primero a ese negocio, que es el responsable de tus datos. Si no obtienes respuesta, escríbenos y te ayudamos a canalizarla."
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies y medición",
+      "content": [
+        "Usamos cookies y tecnologías similares para:",
+        [
+          "<b>Funcionamiento:</b> mantener tu sesión iniciada y recordar preferencias. Son necesarias.",
+          "<b>Analítica:</b> Google Analytics y Vercel Analytics, para saber cuántas personas visitan el sitio y qué páginas les sirven.",
+          "<b>Publicidad:</b> el Pixel de Meta, solo en algunas páginas de campañas, para medir los resultados de nuestros anuncios."
+        ],
+        "Puedes bloquear o borrar las cookies desde la configuración de tu navegador. Si bloqueas las de funcionamiento, es posible que no puedas iniciar sesión."
+      ]
+    },
+    {
+      "id": "menores",
+      "title": "Menores de edad",
+      "content": [
+        "AgenditApp es un servicio para negocios y no está dirigido a menores de edad. Si un negocio agenda citas para menores, es ese negocio quien debe contar con la autorización de su representante legal."
+      ]
+    },
+    {
+      "id": "cambios",
+      "title": "Cambios a esta política",
+      "content": [
+        "Podemos actualizar esta política. La fecha de la última actualización aparece arriba. Si el cambio es importante, te avisaremos por correo o dentro de la plataforma antes de que entre en vigor."
+      ]
+    }
+  ]
 }

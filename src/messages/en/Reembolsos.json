@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Refund Policy - AgenditApp",
+    "description": "AgenditApp's refund policy: full refund within 14 days of any payment, cancel anytime with no lock-in, payments processed by Paddle."
+  },
+  "title": "Refund Policy",
+  "lastUpdated": "December 11, 2026",
+  "intro": "We want you to pay for AgenditApp only if it works for you. That's why you can start for free, cancel anytime, and, if you paid and it wasn't a fit, get your money back within 14 days of the charge.",
+  "sections": [
+    {
+      "id": "before-you-pay",
+      "title": "Before you pay: try it free",
+      "content": [
+        "When you sign up, you get 7 days of full access with no credit card required, and afterwards you can stay on the Free plan with no time limit. You aren't charged anything during that time, so there's nothing to refund."
+      ]
+    },
+    {
+      "id": "14-day-guarantee",
+      "title": "Full refund within 14 days",
+      "content": [
+        "You can request a <b>full refund</b> of any AgenditApp payment within <b>14 calendar days</b> of the charge date. This applies to:",
+        [
+          "Your first purchase of a plan, monthly or yearly.",
+          "Automatic renewals, monthly or yearly.",
+          "Upgrades to a higher plan (the amount charged for the upgrade is refunded)."
+        ],
+        "You don't need to justify your request. Telling us why helps us improve, but it's optional. Once the refund is approved, the related plan is canceled and your account moves to the Free plan: you keep your calendar and your clients."
+      ]
+    },
+    {
+      "id": "after-14-days",
+      "title": "After 14 days",
+      "content": [
+        "Once 14 days have passed since a charge, that payment is no longer refundable, either fully or on a prorated basis. You can always cancel, though: you keep access until the end of the paid period and won't be charged again.",
+        "We still review any special case in good faith. We always refund, regardless of the date:",
+        [
+          "Duplicate charges or charges for the wrong amount.",
+          "Charges made after you properly canceled your plan.",
+          "Charges you didn't authorize."
+        ]
+      ]
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to request a refund",
+      "content": [
+        "You have two options; use whichever is easier:",
+        [
+          "Email us at <email>soporte@agenditapp.com</email> from your account email, including the date and amount of the charge (or the order number on your Paddle receipt).",
+          "Request it directly from Paddle, our payment processor, at <b>paddle.net</b>, by looking up your purchase with the email you paid with."
+        ],
+        "We reply within 5 business days at most."
+      ]
+    },
+    {
+      "id": "processing",
+      "title": "How and when you get your money",
+      "content": [
+        "AgenditApp payments are processed by <b>Paddle.com</b>, which acts as the Merchant of Record for our orders. That's why refunds are issued by Paddle, to the same payment method you used.",
+        "Once approved, how long it takes to show up depends on your bank or card issuer; usually 5 to 10 business days. The refund covers the amount charged, taxes included. Exchange-rate differences or fees your bank charges for foreign-currency purchases are outside our control."
+      ]
+    },
+    {
+      "id": "cancel",
+      "title": "Canceling without a refund",
+      "content": [
+        "You can cancel your subscription at any time, with no lock-in or penalty, by writing to <email>soporte@agenditapp.com</email>. Canceling stops future renewals; you keep your plan's features until the end of the period you've already paid for, and then your account moves to the Free plan.",
+        "If you downgrade to a cheaper plan, the change takes effect at your next renewal."
+      ]
+    },
+    {
+      "id": "not-covered",
+      "title": "What this policy doesn't cover",
+      "content": [
+        [
+          "Payments you collect from your own customers through the platform (for example, deposits via Mercado Pago or bank transfers). That money goes directly to your business, and refunds to your customers depend on your own policies.",
+          "Third-party costs you take on yourself, such as your WhatsApp line, Meta fees, or Mercado Pago or PayPal fees.",
+          "Accounts closed for fraud or for abusing this policy (for example, repeated refund requests to use the service without paying)."
+        ]
+      ]
+    },
+    {
+      "id": "consumer-rights",
+      "title": "Your consumer rights",
+      "content": [
+        "This policy doesn't limit any consumer protection rights you have under the law of your country that cannot be waived. If the law gives you a broader right, that right applies."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Política de Reembolsos - AgenditApp",
+    "description": "Política de reembolsos de AgenditApp: reembolso completo dentro de los 14 días siguientes a cualquier pago, cancelación sin permanencia y pagos procesados por Paddle."
+  },
+  "title": "Política de Reembolsos",
+  "lastUpdated": "11 de diciembre de 2026",
+  "intro": "Queremos que pagues por AgenditApp solo si te sirve. Por eso puedes empezar gratis, cancelar cuando quieras y, si pagaste y no te convenció, pedir tu dinero de vuelta dentro de los 14 días siguientes al cobro.",
+  "sections": [
+    {
+      "id": "antes-de-pagar",
+      "title": "Antes de pagar: prueba gratis",
+      "content": [
+        "Al registrarte tienes 7 días con acceso completo, sin tarjeta de crédito, y después puedes seguir en el plan Gratuito sin límite de tiempo. Durante ese periodo no se te cobra nada, así que no hay nada que reembolsar."
+      ]
+    },
+    {
+      "id": "garantia-14-dias",
+      "title": "Reembolso completo dentro de 14 días",
+      "content": [
+        "Puedes pedir el <b>reembolso completo</b> de cualquier pago de AgenditApp dentro de los <b>14 días calendario</b> siguientes a la fecha del cobro. Aplica a:",
+        [
+          "La primera compra de un plan, mensual o anual.",
+          "Las renovaciones automáticas, mensuales o anuales.",
+          "Los cambios a un plan superior (se reembolsa lo cobrado por el cambio)."
+        ],
+        "No te pedimos que justifiques la solicitud. Si nos cuentas el motivo, nos ayudas a mejorar, pero es opcional. Al aprobar el reembolso, el plan correspondiente se cancela y tu cuenta pasa al plan Gratuito: no pierdes tu agenda ni tus clientes."
+      ]
+    },
+    {
+      "id": "despues-de-14-dias",
+      "title": "Después de los 14 días",
+      "content": [
+        "Pasados los 14 días desde un cobro, ese pago ya no es reembolsable, ni total ni proporcionalmente. Lo que sí puedes hacer siempre es cancelar: conservas el acceso hasta el final del periodo pagado y no se te vuelve a cobrar.",
+        "Aun así, revisamos con buena voluntad cualquier caso particular. Siempre reembolsamos, sin importar la fecha:",
+        [
+          "Cobros duplicados o por un monto equivocado.",
+          "Cobros hechos después de que cancelaste correctamente tu plan.",
+          "Cobros que no autorizaste."
+        ]
+      ]
+    },
+    {
+      "id": "como-solicitar",
+      "title": "Cómo pedir un reembolso",
+      "content": [
+        "Tienes dos caminos, el que te quede más cómodo:",
+        [
+          "Escríbenos a <email>soporte@agenditapp.com</email> desde el correo de tu cuenta, indicando la fecha y el monto del cobro (o el número de pedido que aparece en tu recibo de Paddle).",
+          "Pídelo directamente a Paddle, nuestro procesador de pagos, en <b>paddle.net</b>, buscando tu compra con el correo con el que pagaste."
+        ],
+        "Respondemos en un máximo de 5 días hábiles."
+      ]
+    },
+    {
+      "id": "procesamiento",
+      "title": "Cómo y cuándo recibes el dinero",
+      "content": [
+        "Los pagos de AgenditApp los procesa <b>Paddle.com</b>, que actúa como Merchant of Record (comerciante registrado) de nuestros pedidos. Por eso el reembolso lo emite Paddle, al mismo medio de pago que usaste.",
+        "Una vez aprobado, el tiempo en que lo ves reflejado depende de tu banco o emisor de tarjeta; normalmente entre 5 y 10 días hábiles. El reembolso se hace por el valor cobrado, impuestos incluidos. Las diferencias por tasa de cambio o comisiones de tu banco por compras en moneda extranjera no dependen de nosotros."
+      ]
+    },
+    {
+      "id": "cancelar",
+      "title": "Cancelar sin pedir reembolso",
+      "content": [
+        "Puedes cancelar tu suscripción en cualquier momento, sin permanencia ni penalidad, escribiéndonos a <email>soporte@agenditapp.com</email>. La cancelación detiene las renovaciones futuras; mantienes las funciones de tu plan hasta el final del periodo ya pagado y luego tu cuenta pasa al plan Gratuito.",
+        "Si bajas a un plan más económico, el cambio aplica desde la siguiente renovación."
+      ]
+    },
+    {
+      "id": "no-aplica",
+      "title": "Lo que esta política no cubre",
+      "content": [
+        [
+          "Los cobros que tú le haces a tus clientes a través de la plataforma (por ejemplo, abonos con Mercado Pago o transferencias). Esos pagos van directo a tu negocio, y las devoluciones a tus clientes dependen de tus propias políticas.",
+          "Costos de terceros que contrates por tu cuenta, como la línea de WhatsApp, tarifas de Meta o comisiones de Mercado Pago o PayPal.",
+          "Cuentas cerradas por fraude o por abuso de esta política (por ejemplo, solicitudes repetidas de reembolso para usar el servicio sin pagar)."
+        ]
+      ]
+    },
+    {
+      "id": "derechos",
+      "title": "Tus derechos como consumidor",
+      "content": [
+        "Esta política no limita los derechos que la ley de protección al consumidor de tu país te reconozca y que no se puedan renunciar. Si la ley te da un derecho más amplio, se aplica ese derecho."
+      ]
+    }
+  ]
+}

@@ -38,6 +38,7 @@ const NAV_LINKS = [
   { href: "/nosotros", key: "about", translated: false },
   { href: "/terminos", key: "terms", translated: true },
   { href: "/privacidad", key: "privacy", translated: true },
+  { href: "/reembolsos", key: "refunds", translated: true },
   { href: "/seguridad", key: "security", translated: false },
 ] as const;
 

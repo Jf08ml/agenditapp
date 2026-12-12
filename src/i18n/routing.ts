@@ -19,6 +19,7 @@ export const routing = defineRouting({
     "/funcionalidades": { en: "/features" },
     "/terminos": { en: "/terms" },
     "/privacidad": { en: "/privacy" },
+    "/reembolsos": { en: "/refunds" },
     "/sectores": { en: "/industries" },
     "/blog": "/blog",
   },
