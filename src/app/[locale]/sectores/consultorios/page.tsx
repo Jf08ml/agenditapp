@@ -49,7 +49,7 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      En un consultorio médico o centro de salud, una mala gestión de la agenda no solo cuesta tiempo —afecta la continuidad del tratamiento. Cuando los pacientes pierden citas de seguimiento o los protocolos se interrumpen por falta de coordinación, la calidad de la atención se resiente. Y gestionar todo por WhatsApp personal hace imposible mantener un registro real de asistencia.
+      En un consultorio, una cita de control que se pierde no es solo un hueco en la agenda: es un tratamiento que se interrumpe. Y si todo se coordina por el WhatsApp personal, al final del mes nadie sabe bien quién vino y quién no.
     </p>
     <p>
       AgenditApp te permite diferenciar tipos de consulta (primera vez, control, procedimiento), configurar duraciones distintas por servicio y enviar recordatorios automáticos desde <strong>tu propio número</strong>. El paciente confirma o reprograma sin llamar al consultorio, y tú tienes un registro completo de asistencia para hacer seguimiento de cada paciente.
@@ -71,6 +71,7 @@ export default function ConsultoriosPage() {
         h1="Consultorios y Clínicas"
         description="Moderniza tu consultorio con reservas online automáticas, control de pacientes, recordatorios por WhatsApp y agenda por profesional. Sin permanencia."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-consultorios.webp", alt: "Consultorio con dos sillones y una mesa auxiliar, con luz de tarde" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu consultorio"
         faqs={FAQS}

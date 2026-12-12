@@ -3,7 +3,7 @@
     "badge": "Plans & pricing",
     "headingPrefix": "Start free.",
     "headingHighlight": "No card required.",
-    "subheading": "Sign up and get 7 days with everything included. After that, stay on the free plan forever — or pick a paid plan whenever you're ready.",
+    "subheading": "Sign up and get 7 days with everything included. After that you stay on the free plan with no time limit, or move to a paid plan whenever you want.",
     "advisorCta": "Not sure which plan to pick? Talk to us"
   },
   "toggle": {
@@ -22,13 +22,14 @@
     "yearly": "2 months free · billed yearly",
     "monthly": "No contract · Cancel anytime"
   },
-  "trialRibbon": "7 days of FULL access when you sign up — free forever after that",
+  "trialRibbon": "7 days with everything included when you sign up, then free forever",
   "expandToggle": {
     "show": "See more features",
     "hide": "Hide features"
   },
   "comparison": {
     "heading": "Compare plans",
+    "seeAll": "See the full plan comparison →",
     "subheading": "See exactly what's included in each plan.",
     "featureColumnLabel": "Feature"
   },

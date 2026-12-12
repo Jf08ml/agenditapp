@@ -142,7 +142,7 @@ function IconWhatsApp() {
   );
 }
 
-export default function Footer() {
+export default function Footer({ showCta = true }: { showCta?: boolean }) {
   const t = useTranslations("Footer");
 
   return (
@@ -155,6 +155,7 @@ export default function Footer() {
       viewport={{ once: true, amount: 0.15 }}
     >
       {/* ── CTA band ── */}
+      {showCta && (
       <div className="py-20 px-6 sm:px-8">
         <motion.div
           variants={fadeInUp}
@@ -230,13 +231,14 @@ export default function Footer() {
           </div>
         </motion.div>
       </div>
+      )}
 
       {/* ── Main footer ── */}
       <div className="max-w-6xl mx-auto px-6 py-12">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-x-6 gap-y-10 grid-cols-2 lg:grid-cols-4">
 
           {/* ── Col 1: Brand ── */}
-          <motion.div variants={itemIn} className="lg:col-span-1 flex flex-col gap-5">
+          <motion.div variants={itemIn} className="col-span-2 lg:col-span-1 flex flex-col gap-5">
             <div>
               <IntlLink href="/" className="inline-block mb-3">
                 <Image

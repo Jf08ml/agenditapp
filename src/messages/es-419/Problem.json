@@ -1,25 +1,26 @@
 {
   "badge": "El verdadero costo del WhatsApp manual",
   "heading": "¿Te suena familiar?",
-  "subheading": "Cada uno de estos momentos te cuesta tiempo, ingresos y energía. AgenditApp los resuelve antes de que sucedan.",
+  "imageAlt": "Libreta de citas llena de tachones junto a un celular con chats sin leer, en la recepción de un salón",
+  "subheading": "Son cosas pequeñas, pero cada semana se comen horas y plata. AgenditApp se encarga de ellas antes de que pasen.",
   "columns": [
     {
       "title": "Sin AgenditApp",
       "items": [
         { "title": "\"¿A qué hora era mi cita?\"", "description": "Respondes los mismos chats todos los días." },
         { "title": "Cliente que no llega", "description": "Pierdes el cupo y a otro cliente que sí quería." },
-        { "title": "Agenda en libreta", "description": "Cruces de horario, errores y caos los sábados." },
+        { "title": "Agenda en libreta", "description": "Dos clientes a la misma hora, y casi siempre un sábado." },
         { "title": "Trabajas hasta tarde", "description": "Contestando mensajes en vez de descansar." },
-        { "title": "No sabes cuánto generas", "description": "Sin reportes, sin claridad, sin control." }
+        { "title": "No sabes cuánto generas", "description": "Llega fin de mes y no sabes qué te dejó plata." }
       ]
     },
     {
       "title": "Con AgenditApp",
       "items": [
-        { "title": "Reservan solas, 24/7", "description": "Tu enlace trabaja mientras duermes." },
+        { "title": "Reservan solas, 24/7", "description": "Te reservan a las 11 de la noche, mientras duermes." },
         { "title": "Recordatorios automáticos", "description": "8 de cada 10 negocios dicen tener menos inasistencias." },
-        { "title": "Agenda visual en la nube", "description": "Sin cruces. Desde cualquier dispositivo." },
-        { "title": "WhatsApp en piloto automático", "description": "El sistema confirma, tú atiendes." },
+        { "title": "Agenda visual en la nube", "description": "La ves igual en el celular y en el computador." },
+        { "title": "WhatsApp en piloto automático", "description": "Confirmaciones y recordatorios salen solos." },
         { "title": "Reportes claros", "description": "Sabes qué servicio, día y empleado generan más." }
       ]
     }

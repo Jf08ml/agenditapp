@@ -40,7 +40,7 @@ Wraps the next-intl middleware with a geo-block: requests from `BLOCKED_COUNTRIE
 ### Code layout
 
 - `src/app/(landing)/sections/` — homepage sections, composed in `src/app/[locale]/page.tsx` (check there for current order). `Hero` includes the navbar.
-- `src/app/(landing)/components/ui/` — shared UI (`PageHeader`, `PageFooter`, `SectorPageContent`, `DemoCtaModal`, `PromoPopup`, `WhatsAppFAB`…). Standalone pages use `PageHeader` + `PageFooter`. Sector pages pass static Spanish data (features, FAQs, schemas) to `SectorPageContent`.
+- `src/app/(landing)/components/ui/` — shared UI (`PageHeader`, `PageFooter`, `SectorPageContent`, `DemoCtaModal`, `WhatsAppFAB`…). Standalone pages use `PageHeader` + `PageFooter`. Sector pages pass static Spanish data (features, FAQs, schemas) to `SectorPageContent`.
 - `src/app/(landing)/components/lp/` — paid-campaign landings (`/oferta`, `/oferta-registro`, `/presentacion`), which are `noindex`.
 - `src/app/(landing)/components/constants.ts` — WhatsApp/signup links and locale-aware JSON-LD builders (`getJsonldOrganization(locale)` etc.), rendered via `seo/SchemaOrg.tsx`.
 - Country pages: `src/app/[locale]/{mx,cl,ar,es,cr,ec}/page.tsx` (Colombia is the root).

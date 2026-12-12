@@ -29,7 +29,7 @@
     "psicologia": { "title": "Psychology & Therapy", "description": "A confidential calendar for psychologists, therapists, and mental health professionals.", "keywords": ["therapy", "counseling", "mental health", "sessions"] },
     "nutricion": { "title": "Nutritionists", "description": "Book nutrition consultations, track meal plans, and manage patient follow-ups.", "keywords": ["nutrition", "diet plans", "meal plans", "consultations"] },
     "veterinarias": { "title": "Veterinary Clinics", "description": "Schedule pet appointments, grooming, vaccinations, and vet consultations.", "keywords": ["pets", "grooming", "vaccinations", "veterinary"] },
-    "danza-yoga": { "title": "Dance & Yoga Studios", "description": "Book classes, workshops, and events. Manage instructors and students.", "keywords": ["dance", "yoga", "pilates", "group classes"] },
+    "danza-yoga": { "title": "Dance & Yoga Studios", "description": "Class bookings, schedules per instructor and class packages.", "keywords": ["dance", "yoga", "pilates", "group classes"] },
     "musica": { "title": "Music Teachers", "description": "Schedule private lessons, rehearsals, and music workshops.", "keywords": ["guitar", "piano", "singing", "private lessons"] },
     "tutorias": { "title": "Tutors & Academies", "description": "A booking system for private lessons, academic support, and tutoring.", "keywords": ["math", "languages", "tutoring", "education"] },
     "fotografia": { "title": "Photographers & Studios", "description": "Book photo sessions, events, and studio rentals.", "keywords": ["photography", "sessions", "events", "studio"] },

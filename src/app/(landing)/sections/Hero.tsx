@@ -326,14 +326,14 @@ export default function Hero() {
                   <button
                     onClick={() =>
                       openLightbox(
-                        "/screenshots/agenda-virtual-desktop-1.png",
+                        "/screenshots/agenda-semana.webp",
                         t("lightboxAlt"),
                       )
                     }
                     className="block w-full focus:outline-none cursor-zoom-in group"
                   >
                     <Image
-                      src="/screenshots/agenda-virtual-desktop-1.png"
+                      src="/screenshots/agenda-semana.webp"
                       alt={t("screenshotAlt")}
                       width={1280}
                       height={720}

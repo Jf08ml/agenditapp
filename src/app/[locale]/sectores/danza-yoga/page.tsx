@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: "Software para Escuelas de Danza y Yoga | Clases + WhatsApp",
   description:
-    "Agendamiento para escuelas de danza, yoga y pilates: clases con cupos, gestión de instructores, recordatorios WhatsApp. Reservas 24/7. Desde $12/mes.",
+    "Agendamiento para escuelas de danza, yoga y pilates: clases grupales con cupo, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/danza-yoga" },
   openGraph: {
     title: "Software para Escuelas de Danza y Yoga | Clases + WhatsApp",
     description:
-      "Agendamiento para escuelas de danza, yoga y pilates: clases con cupos, gestión de instructores, recordatorios WhatsApp. Reservas 24/7. Desde $12/mes.",
+      "Agendamiento para escuelas de danza, yoga y pilates: clases grupales con cupo, horarios por instructor, paquetes de clases y recordatorios por WhatsApp. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/danza-yoga",
     images: [{ url: "/og?title=Danza%20y%20Yoga&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Escuelas de Danza y Yoga — AgenditApp" }],
   },
@@ -30,18 +30,18 @@ const BREADCRUMB_SCHEMA = {
 };
 
 const features = [
-  { title: "Control de cupos por clase", description: "Define cupos máximos. Tus alumnos reservan online y tú ves disponibilidad en tiempo real.", icon: "💃" },
+  { title: "Clases con cupo", description: "Defines cuántos alumnos caben en cada clase y el precio por persona. Tus alumnos reservan su lugar desde el celular.", icon: "💃" },
   { title: "Recordatorios de clases", description: "Notificaciones por WhatsApp para confirmar asistencia y reducir ausencias.", icon: "🔔" },
   { title: "Gestión de instructores", description: "Asigna clases y horarios a cada instructor. Controla disponibilidad y especialidades.", icon: "👩‍🏫" },
-  { title: "Reportes de asistencia", description: "Conoce tus clases más populares y horarios con mayor demanda.", icon: "📊" },
-  { title: "Talleres y eventos", description: "Agenda talleres, workshops y eventos especiales con inscripción online.", icon: "🎪" },
+  { title: "Reportes", description: "Ves qué clases y qué horarios se reservan más, y qué instructor tiene más alumnos.", icon: "📊" },
+  { title: "Paquetes de clases", description: "Vende paquetes prepagados (por ejemplo, 8 clases al mes) y el sistema descuenta cada clase que se toma.", icon: "🎟️" },
   { title: "Página web incluida", description: "Landing con tu horario de clases para que los alumnos reserven directamente.", icon: "🌐" },
 ];
 
 const FAQS = [
-  { q: "¿Puedo gestionar clases grupales con cupos máximos?", a: "Sí. Defines el número máximo de alumnos por clase y el sistema cierra las reservas automáticamente al llenarse, mostrando la disponibilidad en tiempo real a tus alumnos." },
-  { q: "¿Los alumnos pueden ver cuántos cupos quedan antes de reservar?", a: "Exactamente. En tu página web de reservas, cada clase muestra los cupos disponibles en tiempo real, lo que genera urgencia y motiva a reservar con anticipación." },
-  { q: "¿Puedo agendar talleres y eventos especiales además de clases regulares?", a: "Sí. Puedes crear eventos únicos como talleres, workshops o clases especiales con fecha, hora y cupo independiente de tu horario semanal habitual." },
+  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Sí. En el módulo de Clases defines cuántas personas caben en cada clase y el precio por persona, y tus alumnos reservan su lugar desde tu página. Espacio Mosaico, en Chile, organiza así sus clases grupales e individuales de yoga, pilates y danza. Lo que no hay por ahora es lista de espera." },
+  { q: "¿Puedo vender paquetes de clases?", a: "Sí. Con el plan Marca Propia vendes paquetes prepagados, por ejemplo 8 clases al mes, y el sistema descuenta cada clase que el alumno toma." },
+  { q: "¿Los alumnos pueden cancelar si no pueden ir?", a: "Sí. El recordatorio de WhatsApp les deja confirmar o cancelar con un toque, y ese horario vuelve a quedar libre en tu agenda." },
   { q: "¿Se pueden gestionar múltiples instructores con horarios distintos?", a: "Sí. Cada instructor tiene su propio perfil, horario y clases asignadas. Los alumnos pueden filtrar por instructor al momento de reservar." },
   { q: "¿Hay permanencia o contrato mínimo?", a: "No. AgenditApp es mes a mes, sin permanencia. Puedes cancelar cuando quieras sin trámites ni penalizaciones." },
 ];
@@ -49,13 +49,13 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      Las escuelas de danza y yoga tienen una dinámica particular: clases grupales con cupo limitado, horario semanal recurrente, alumnos que a veces no pueden asistir y necesitan recuperar, y nuevos estudiantes que quieren una clase de prueba antes de comprometerse. Gestionar todo esto en un cuaderno físico o por mensajes de WhatsApp dificulta ver la ocupación real y planear las clases.
+      En una escuela de danza o de yoga la agenda se mueve toda la semana: alumnos que avisan a última hora que no van, otros que quieren recuperar la clase, y gente nueva que pregunta por una clase de prueba. Si todo eso pasa por el cuaderno y el chat de WhatsApp, cuesta saber quién viene y quién no.
     </p>
     <p>
-      AgenditApp permite crear clases con cupos máximos definidos —tu clase de yoga no puede exceder 12 alumnos y el sistema lo controla automáticamente. Cada alumno reserva su lugar online, recibe un recordatorio antes de su clase y si necesita recuperar puede hacerlo desde la misma plataforma sin generar una conversación de WhatsApp contigo.
+      Con AgenditApp creas cada clase con su duración, su precio por persona y su cupo. El alumno reserva su lugar desde tu enlace, le llega la confirmación por WhatsApp y un recordatorio antes de la clase, y si no puede ir cancela desde el mismo mensaje. Las clases particulares y de prueba se agendan como una cita normal.
     </p>
     <p>
-      Para escuelas con varios instructores y estilos (ballet, urbano, contemporáneo, hatha yoga, pilates), cada servicio tiene su propia disponibilidad independiente. Desde un solo panel ves toda la operación de la escuela: qué clases están llenas, cuáles tienen disponibilidad y qué instructores están más ocupados.
+      Si tienes varios instructores y estilos (ballet, urbano, contemporáneo, hatha yoga, pilates), cada instructor tiene su propio horario. En el panel ves la semana de todos y qué instructor está más ocupado.
     </p>
   </>
 );
@@ -69,14 +69,11 @@ export default function DanzaYogaPage() {
         sectorName="Escuelas de Danza y Yoga"
         icon="💃"
         h1="Escuelas de Danza y Yoga"
-        description="Gestiona tu escuela de danza, yoga o pilates de forma profesional. Controla clases, cupos, instructores y recordatorios automáticos desde cualquier dispositivo."
+        description="Tus alumnos reservan su lugar en cada clase desde el celular, con cupo por clase, les llega el recordatorio por WhatsApp y tú ves la semana de cada instructor en un solo lugar."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-yoga.webp", alt: "Clase de yoga en un estudio con ventanales, vista desde el fondo del salón" }}
         features={features}
         featuresHeading="Todo para tu escuela de danza y yoga"
-        testimonial={{
-          quote: "Ya no tengo sobrecupo en mis clases. Los alumnos reservan online y yo puedo enfocarme en enseñar. Los recordatorios redujeron las ausencias increíblemente.",
-          author: "Instructora de Yoga — Colombia",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "primeros-clientes-salon-belleza-barberia", title: "Cómo conseguir los primeros 100 clientes para tu negocio de servicios", readingTime: "10 min" },

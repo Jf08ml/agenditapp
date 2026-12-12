@@ -6,6 +6,7 @@ import PageHeader from "../../(landing)/components/ui/PageHeader";
 import PageFooter from "../../(landing)/components/ui/PageFooter";
 import Precio from "../../(landing)/sections/Precio";
 import PreciosPrueba from "../../(landing)/components/ui/PreciosPrueba";
+import ROICalculator from "../../(landing)/sections/ROICalculator";
 import { withEnglish } from "@/lib/hreflang";
 import { getPathname } from "@/i18n/navigation";
 import { ogLocale, ogAlternateLocale, type Locale } from "@/i18n/routing";
@@ -119,6 +120,7 @@ export default async function PreciosPage({
         <Precio asH1 />
 
         <PreciosPrueba locale={locale} />
+        <ROICalculator />
 
         {/* Comparativas — enlace contextual fondo de embudo */}
         <section className="pb-4 px-4 sm:px-6">

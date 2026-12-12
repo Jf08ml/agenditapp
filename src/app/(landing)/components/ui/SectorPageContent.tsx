@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { DemoCtaButton } from "./DemoCtaModal";
 import HandUnderline from "./HandUnderline";
@@ -139,6 +140,8 @@ interface SectorPageContentProps {
   h1: string;
   description: string;
   sectorIntro?: React.ReactNode;
+  /** Foto de ambiente del sector (escena ilustrativa, no un cliente real). */
+  image?: { src: string; alt: string };
   features: Feature[];
   featuresHeading: string;
   testimonial?: Testimonial;
@@ -156,6 +159,7 @@ export default function SectorPageContent({
   h1,
   description,
   sectorIntro,
+  image,
   features,
   featuresHeading,
   testimonial,
@@ -219,6 +223,20 @@ export default function SectorPageContent({
       </section>
 
       {/* Sector intro — problema → solución */}
+      {image && (
+        <section className="pb-10 px-4 sm:px-6">
+          <div className="max-w-5xl mx-auto relative aspect-[3/2] sm:aspect-[21/9] overflow-hidden rounded-[20px] shadow-card">
+            <Image
+              src={image.src}
+              alt={image.alt}
+              fill
+              sizes="(min-width: 1024px) 1024px, 100vw"
+              className="object-cover"
+            />
+          </div>
+        </section>
+      )}
+
       {sectorIntro && (
         <section className="pb-4 px-4 sm:px-6">
           <div className="max-w-3xl mx-auto prose-custom">

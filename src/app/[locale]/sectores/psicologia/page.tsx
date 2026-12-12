@@ -49,7 +49,7 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      La terapia psicológica tiene un requisito fundamental: la consistencia. Un paciente que pierde una sesión o no reprograma rápidamente puede interrumpir un proceso terapéutico construido durante semanas. El problema para muchos psicólogos es que la gestión manual por WhatsApp genera fricción en el peor momento —cuando el paciente más necesita facilidad de contacto.
+      En terapia, la constancia lo es todo. Un paciente que falta a una sesión y no vuelve a agendar puede perder semanas de proceso. Y cuadrar las citas por WhatsApp a mano pone trabas justo cuando a esa persona le cuesta más escribir.
     </p>
     <p>
       AgenditApp da un sistema de agenda que respeta la confidencialidad del paciente: cada persona solo ve sus propias citas y datos. El recordatorio automático por WhatsApp llega 24 horas antes y permite al paciente confirmar o reprogramar desde su propio teléfono. Y como el mensaje llega desde <strong>tu número de consultorio</strong>, la relación terapéutica se mantiene con el profesionalismo que exige el vínculo terapéutico.
@@ -71,6 +71,7 @@ export default function PsicologiaPage() {
         h1="Psicología y Terapia"
         description="Sistema confidencial diseñado para profesionales de salud mental. Gestiona sesiones, recordatorios y seguimiento de pacientes con total privacidad."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-consultorios.webp", alt: "Consultorio de terapia con dos sillones, una libreta y una planta" }}
         features={features}
         featuresHeading="Todo para profesionalizar tu práctica"
         faqs={FAQS}

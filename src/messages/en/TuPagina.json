@@ -1,0 +1,39 @@
+{
+  "badge": "Your booking page",
+  "heading": "One link, and clients <highlight>book on their own.</highlight>",
+  "description": "No apps to download, no long forms. Share your link on WhatsApp, Instagram or Google and the client does the rest.",
+  "tabs": [
+    {
+      "label": "Booking",
+      "title": "They book in 3 steps",
+      "text": "That's it: the appointment lands in your calendar and the client gets a WhatsApp confirmation.",
+      "steps": [
+        { "title": "Pick a service", "desc": "They see prices and durations, and can pick one or several services.", "alt": "Step 1: the client picks a service" },
+        { "title": "Choose who and when", "desc": "They only see slots that are actually free, per staff member.", "alt": "Step 2: the client picks a staff member, day and time" },
+        { "title": "Leave their details", "desc": "Name and WhatsApp number, where the confirmation and reminder arrive.", "alt": "Step 3: the client enters their name and WhatsApp number" }
+      ]
+    },
+    {
+      "label": "Your page",
+      "title": "A page with your brand",
+      "text": "Your logo, colors, services and next open slot, on a page that looks good on a phone.",
+      "bullets": ["Book button always visible", "Shows whether you're open and when there's space", "Can live on your own domain"],
+      "alt": "A business home page on AgenditApp, seen on a phone"
+    },
+    {
+      "label": "Services",
+      "title": "Your services with price and duration",
+      "text": "No more “how much is it?” on WhatsApp. Clients see everything before booking.",
+      "bullets": ["Organized by category", "Photo, price and duration for each service", "Change a price and it updates right away"],
+      "alt": "Service catalog with prices and durations, seen on a phone"
+    },
+    {
+      "label": "Location",
+      "title": "They arrive without asking",
+      "text": "Your address with a map and a button that opens the route in Google Maps or Waze.",
+      "bullets": ["Address and map on your page", "Directions open with one tap"],
+      "alt": "Business location with a map, seen on a phone"
+    }
+  ],
+  "stepLabel": "Step {n}"
+}

@@ -4,7 +4,6 @@ import { HREFLANG_ALTERNATES } from "@/lib/hreflang";
 import PageHeader from "@/app/(landing)/components/ui/PageHeader";
 import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { DemoCtaButton } from "@/app/(landing)/components/ui/DemoCtaModal";
-import PromoPopup from "@/app/(landing)/components/ui/PromoPopup";
 import { ES } from "country-flag-icons/react/3x2";
 import { PaisClientes, PaisLocal, PaisFaq } from "@/app/(landing)/components/ui/PaisSecciones";
 import HandUnderline from "@/app/(landing)/components/ui/HandUnderline";
@@ -306,7 +305,6 @@ export default function EspanaPage() {
         </section>
       </main>
       <PageFooter />
-      <PromoPopup source="es" />
     </>
   );
 }

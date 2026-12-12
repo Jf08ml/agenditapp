@@ -58,10 +58,10 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      Las barberías enfrentan una combinación única de desafíos: servicios de corta duración (20–30 minutos), múltiples barberos con clientes propios y la tensión constante entre walk-ins y reservas. Gestionar esto a mano —especialmente los viernes en la tarde— significa estrés, confusiones y citas perdidas que nunca se recuperan.
+      En una barbería todo pasa rápido: cortes de 20 o 30 minutos, cada barbero con sus clientes fijos y gente que llega sin cita justo cuando otro sí reservó. Llevar eso a mano un viernes en la tarde es la receta para cruzar turnos y perder clientes.
     </p>
     <p>
-      AgenditApp le da a cada barbero su propio calendario y disponibilidad. Los clientes reservan a su barbero favorito desde tu landing en segundos, sin llamar. El sistema bloquea automáticamente el tiempo exacto por servicio, evita solapamientos y envía recordatorios por WhatsApp desde <strong>tu propio número</strong> —no de un remitente genérico— lo que genera tasas de confirmación mucho más altas.
+      AgenditApp le da a cada barbero su propio calendario y disponibilidad. Los clientes reservan a su barbero favorito desde tu landing en segundos, sin llamar. El sistema bloquea automáticamente el tiempo exacto por servicio, evita solapamientos y envía los recordatorios por WhatsApp desde <strong>tu propio número</strong>, así que el cliente sabe de quién es el mensaje y lo contesta.
     </p>
     <p>
       El resultado es una agenda que se llena sola: menos tiempo pegado al teléfono coordinando turnos, menos ausencias y más ingresos. En nuestra encuesta a clientes, 8 de cada 10 negocios dicen tener menos inasistencias, y casi la mitad destaca el tiempo que ahorra en gestión manual.
@@ -80,6 +80,7 @@ export default function BarberiasPage() {
         h1="Barberías"
         description="Optimiza tu barbería con reservas online automáticas, control de turnos express y recordatorios por WhatsApp. Aumenta tu facturación sin perder tiempo."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-barberias.webp", alt: "Barbero haciendo un corte degradado mientras dos clientes esperan su turno" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu barbería"
         faqs={FAQS}

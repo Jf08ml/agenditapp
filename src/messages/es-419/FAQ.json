@@ -4,12 +4,14 @@
     "prefix": "Antes de empezar,",
     "highlight": "resolvamos tus dudas."
   },
+  "showMore": "Ver las {count} preguntas",
+  "showLess": "Ver menos",
   "ctaText": "¿Tienes alguna pregunta específica sobre tu negocio?",
   "ctaButton": "Preguntar por WhatsApp",
   "items": [
     {
       "question": "¿Realmente no tiene permanencia?",
-      "answer": "Correcto. El pago es mes a mes y puedes cancelar cuando quieras sin penalizaciones ni cláusulas. Si te vas, te ayudamos a exportar tus clientes y agenda."
+      "answer": "No. Pagas mes a mes y cancelas cuando quieras, sin multas. Si te vas, te ayudamos a exportar tus clientes y tu agenda."
     },
     {
       "question": "¿Los recordatorios salen desde mi número de WhatsApp?",
@@ -17,7 +19,7 @@
     },
     {
       "question": "¿Necesito instalar algo o comprar equipos?",
-      "answer": "No. AgenditApp funciona 100% en la nube. Lo abres desde tu celular, tablet o computadora. Configuramos todo contigo en una llamada de 30 minutos."
+      "answer": "No. AgenditApp funciona en la nube: lo abres desde el celular, la tablet o el computador. Configuramos todo contigo en una llamada de 30 minutos."
     },
     {
       "question": "¿En cuánto tiempo lo tengo funcionando?",
@@ -25,7 +27,7 @@
     },
     {
       "question": "¿Y si soy malo con la tecnología?",
-      "answer": "AgenditApp se diseñó para personas no técnicas. Y nuestro equipo te configura todo gratis al inicio. Si tu mamá puede usar WhatsApp, puede usar AgenditApp."
+      "answer": "No te preocupes: la mayoría de nuestros clientes tampoco son de tecnología. Al inicio te configuramos todo gratis. Si tu mamá puede usar WhatsApp, puede usar AgenditApp."
     },
     {
       "question": "¿Puedo cambiar de plan después?",

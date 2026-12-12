@@ -29,7 +29,7 @@
     "psicologia": { "title": "Psicología y Terapia", "description": "Agenda confidencial para psicólogos, terapeutas y profesionales de salud mental.", "keywords": ["terapia", "consejería", "salud mental", "sesiones"] },
     "nutricion": { "title": "Nutricionistas", "description": "Reserva de consultas nutricionales, seguimiento de planes alimenticios y control de pacientes.", "keywords": ["nutrición", "dietas", "planes alimenticios", "consultas"] },
     "veterinarias": { "title": "Veterinarias", "description": "Agenda de citas para mascotas, grooming, vacunas y consultas veterinarias.", "keywords": ["mascotas", "grooming", "vacunas", "veterinaria"] },
-    "danza-yoga": { "title": "Escuelas de Danza y Yoga", "description": "Reserva de clases, talleres y eventos. Gestión de instructores y alumnos.", "keywords": ["danza", "yoga", "pilates", "clases grupales"] },
+    "danza-yoga": { "title": "Escuelas de Danza y Yoga", "description": "Reserva de clases, horarios por instructor y paquetes de clases.", "keywords": ["danza", "yoga", "pilates", "clases grupales"] },
     "musica": { "title": "Profesores de Música", "description": "Agenda de clases particulares, ensayos y talleres musicales.", "keywords": ["guitarra", "piano", "canto", "clases particulares"] },
     "tutorias": { "title": "Tutores y Academias", "description": "Sistema de reservas para clases particulares, refuerzos académicos y tutorías.", "keywords": ["matemáticas", "idiomas", "tutorías", "educación"] },
     "fotografia": { "title": "Fotógrafos y Estudios", "description": "Reserva de sesiones fotográficas, eventos y alquiler de estudio.", "keywords": ["fotografía", "sesiones", "eventos", "estudio"] },

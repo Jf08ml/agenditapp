@@ -52,7 +52,7 @@ const INTRO = (
       Los estudios de lash y brow enfrentan un problema de agenda específico: servicios de larga duración (1,5 a 3 horas), clientas que no se presentan y dejan un bloque enorme vacío, y retouches recurrentes cada 3–4 semanas que hay que coordinar con precisión. Gestionar todo esto por WhatsApp personal significa perder tiempo y dinero cada semana.
     </p>
     <p>
-      AgenditApp te permite configurar cada servicio con su duración exacta —extensión volumen ruso, lifting, microblading, diseño de cejas— y el sistema bloquea automáticamente ese tiempo en tu agenda, sin solapamientos. Los recordatorios llegan a tus clientas por WhatsApp desde <strong>tu propio número</strong> con las instrucciones específicas que configures: llegar sin maquillaje en los ojos, no usar cremas aceitosas en la zona.
+      En AgenditApp cada servicio tiene su duración exacta (volumen ruso, lifting, microblading, diseño de cejas) y el sistema bloquea ese tiempo en tu agenda para que nada se cruce. Los recordatorios les llegan a tus clientas por WhatsApp desde <strong>tu propio número</strong>, y el texto lo escribes tú: puedes pedirles que lleguen sin maquillaje en los ojos o sin cremas en la zona.
     </p>
     <p>
       Para los retouches, tus clientas reservan directamente desde tu página sin necesidad de que las llames. Esto convierte un servicio recurrente en un flujo de ingresos predecible, con mínimo esfuerzo de coordinación de tu parte.
@@ -71,12 +71,9 @@ export default function LashBrowPage() {
         h1="Lash & Brow Studios"
         description="Optimiza tu agenda de extensiones de pestañas, microblading y servicios de cejas. Recordatorios automáticos, reservas online y gestión completa desde tu celular."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-lash.webp", alt: "Lash artist aplicando extensiones de pestañas a una clienta" }}
         features={features}
         featuresHeading="Todo lo que necesitas para tu estudio"
-        testimonial={{
-          quote: "AgenditApp cambió mi negocio. Antes perdía clientes por desorden en la agenda, ahora todo fluye. Los recordatorios automáticos hicieron que mis ausencias bajaran a casi cero.",
-          author: "Laura — Lash Artist",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "fidelizar-clientes-salon-belleza", title: "Cómo fidelizar clientes: programas de lealtad que sí funcionan", readingTime: "9 min" },

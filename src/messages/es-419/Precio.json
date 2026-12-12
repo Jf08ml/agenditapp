@@ -3,7 +3,7 @@
     "badge": "Planes y precios",
     "headingPrefix": "Empieza gratis.",
     "headingHighlight": "Sin tarjeta.",
-    "subheading": "Regístrate y obtén 7 días con todo incluido. Después, el plan gratuito para siempre — o elige un plan de pago cuando quieras.",
+    "subheading": "Regístrate y obtén 7 días con todo incluido. Después sigues en el plan gratuito, sin límite de tiempo, o pasas a uno de pago cuando quieras.",
     "advisorCta": "¿No sabes qué plan elegir? Habla con un asesor"
   },
   "toggle": {
@@ -22,13 +22,14 @@
     "yearly": "2 meses gratis · facturación anual",
     "monthly": "Sin permanencia · Cancela cuando quieras"
   },
-  "trialRibbon": "7 días con acceso COMPLETO al registrarte — luego gratis para siempre",
+  "trialRibbon": "7 días con todo incluido al registrarte, y después gratis para siempre",
   "expandToggle": {
     "show": "Ver más características",
     "hide": "Ocultar características"
   },
   "comparison": {
     "heading": "Comparar planes",
+    "seeAll": "Ver la comparación completa de planes →",
     "subheading": "Revisa en detalle qué incluye cada plan.",
     "featureColumnLabel": "Funcionalidad"
   },

@@ -4,7 +4,7 @@
     "prefix": "Se paga solo con",
     "highlight": "1 cita recuperada al mes."
   },
-  "description": "Promedio: nuestros clientes recuperan entre 8 y 20 citas perdidas al mes gracias a recordatorios automáticos.",
+  "description": "Pon lo que cobras por cita y cuántos clientes te fallan al mes. La cuenta es simple, pero casi nadie la hace.",
   "ticketLabel": "Ticket promedio por cita",
   "noshowsLabel": "Inasistencias por mes hoy",
   "resultLabel": "Recuperas hasta",

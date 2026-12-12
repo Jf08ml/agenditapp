@@ -4,6 +4,7 @@ import { useState } from "react";
 import { DemoCtaButton } from "../components/ui/DemoCtaModal";
 import { motion, AnimatePresence, easeOut, type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { Link as IntlLink } from "@/i18n/navigation";
 import HandUnderline from "../components/ui/HandUnderline";
 
 import { Lightbulb } from "@phosphor-icons/react";
@@ -440,7 +441,7 @@ function PlanCard({
 }
 
 // ─── Main component ───────────────────────────────────────────────────────────
-export default function Precio({ asH1 = false }: { asH1?: boolean }) {
+export default function Precio({ asH1 = false, compact = false }: { asH1?: boolean; compact?: boolean }) {
   const [yearly, setYearly] = useState(false);
   const Heading = asH1 ? "h1" : "h2";
   const t = useTranslations("Precio");
@@ -522,14 +523,22 @@ export default function Precio({ asH1 = false }: { asH1?: boolean }) {
 
         {/* ── Plan cards ── */}
         <motion.div
-          className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4 items-stretch pt-4"
+          className={compact
+            ? "flex sm:grid gap-4 sm:gap-5 sm:grid-cols-2 xl:grid-cols-4 items-stretch pt-4 overflow-x-auto sm:overflow-visible snap-x snap-mandatory -mx-6 px-6 sm:mx-0 sm:px-0 pb-2 [scrollbar-width:none]"
+            : "grid gap-5 sm:grid-cols-2 xl:grid-cols-4 items-stretch pt-4"}
           variants={stagger}
           initial="initial"
           whileInView="animate"
           viewport={{ once: true, amount: 0.15 }}
         >
           {plans.map((plan) => (
-            <PlanCard key={plan.key} plan={plan} yearly={yearly} extras={extraFeatures[plan.key]} t={t} />
+            compact ? (
+              <div key={plan.key} className="flex min-w-[84%] sm:min-w-0 snap-center [&>*]:w-full">
+                <PlanCard plan={plan} yearly={yearly} extras={extraFeatures[plan.key]} t={t} />
+              </div>
+            ) : (
+              <PlanCard key={plan.key} plan={plan} yearly={yearly} extras={extraFeatures[plan.key]} t={t} />
+            )
           ))}
         </motion.div>
 
@@ -543,7 +552,16 @@ export default function Precio({ asH1 = false }: { asH1?: boolean }) {
           {t("trialNote")}
         </motion.p>
 
+        {compact && (
+          <p className="mt-4 text-center">
+            <IntlLink href="/precios" className="text-sm font-semibold text-brand hover:underline underline-offset-4">
+              {t("comparison.seeAll")}
+            </IntlLink>
+          </p>
+        )}
+
         {/* ── Comparison table ── */}
+        {!compact && (
         <motion.div
           className="mt-16"
           variants={fadeInUp}
@@ -680,6 +698,7 @@ export default function Precio({ asH1 = false }: { asH1?: boolean }) {
             {t("tip.essentialLead")} <span className="font-medium">{t("tip.essentialPlan")}</span>. {t("tip.brandLead")} <span className="font-medium">{t("tip.brandPlan")}</span>.
           </p>
         </motion.div>
+        )}
       </div>
     </section>
   );

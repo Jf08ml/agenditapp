@@ -21,22 +21,32 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["business", "productivity", "lifestyle"],
+  "categories": [
+    "business",
+    "productivity",
+    "lifestyle"
+  ],
   "lang": "es-CO",
   "dir": "ltr",
   "scope": "/",
   "screenshots": [
     {
-      "src": "/screenshots/home-mockup.png",
-      "sizes": "1170x2532",
-      "type": "image/png",
+      "src": "/screenshots/pagina-inicio.webp",
+      "sizes": "780x1688",
+      "type": "image/webp",
       "form_factor": "narrow"
     },
     {
-      "src": "/screenshots/calendario-mockup.png",
-      "sizes": "1170x2532",
-      "type": "image/png",
+      "src": "/screenshots/reserva-2.webp",
+      "sizes": "780x1688",
+      "type": "image/webp",
       "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshots/agenda-semana.webp",
+      "sizes": "2000x1125",
+      "type": "image/webp",
+      "form_factor": "wide"
     }
   ]
 }

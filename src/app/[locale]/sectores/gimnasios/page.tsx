@@ -8,12 +8,12 @@ import { routing } from "@/i18n/routing";
 export const metadata: Metadata = {
   title: "Software para Gimnasios y Fitness | Reservas + WhatsApp",
   description:
-    "Agendamiento online para gimnasios: clases grupales con control de cupos, gestión de entrenadores, recordatorios WhatsApp. Reservas 24/7. Desde $12/mes.",
+    "Agendamiento online para gimnasios: clases grupales con cupo, sesiones personales, horarios por entrenador y recordatorios por WhatsApp. Desde $12/mes.",
   alternates: { canonical: "https://agenditapp.com/sectores/gimnasios" },
   openGraph: {
     title: "Software para Gimnasios y Fitness | Reservas + WhatsApp",
     description:
-      "Agendamiento online para gimnasios: clases grupales con control de cupos, gestión de entrenadores, recordatorios WhatsApp. Reservas 24/7. Desde $12/mes.",
+      "Agendamiento online para gimnasios: clases grupales con cupo, sesiones personales, horarios por entrenador y recordatorios por WhatsApp. Desde $12/mes.",
     url: "https://agenditapp.com/sectores/gimnasios",
     images: [{ url: "/og?title=Gimnasios%20y%20Fitness&subtitle=Software%20de%20Agendamiento%20%C2%B7%20AgenditApp&tag=Sector", width: 1200, height: 630, alt: "Software de Agendamiento para Gimnasios y Fitness — AgenditApp" }],
   },
@@ -30,32 +30,32 @@ const BREADCRUMB_SCHEMA = {
 };
 
 const features = [
-  { title: "Reserva de clases grupales", description: "Control de cupos por clase. Tus alumnos reservan online y tú ves ocupación en tiempo real.", icon: "🏋️‍♀️" },
+  { title: "Sesiones con entrenador", description: "Tus alumnos reservan su sesión con el entrenador que prefieren, desde el celular.", icon: "🏋️‍♀️" },
   { title: "Gestión de entrenadores", description: "Asigna horarios y clases a cada entrenador. Controla productividad y disponibilidad.", icon: "👨‍🏫" },
   { title: "Recordatorios de clases", description: "Notificaciones automáticas por WhatsApp para reducir ausencias y confirmar asistencia.", icon: "📲" },
-  { title: "Reportes de asistencia", description: "Conoce tus clases más populares y horarios pico. Optimiza la oferta de clases.", icon: "📊" },
-  { title: "Múltiples modalidades", description: "Yoga, crossfit, spinning, pilates, entrenamiento personal. Todo en una sola plataforma.", icon: "🎯" },
+  { title: "Reportes", description: "Ves qué servicios y qué horarios se reservan más, y cuánto genera cada entrenador.", icon: "📊" },
+  { title: "Paquetes prepagados", description: "Vende paquetes de sesiones (por ejemplo, 12 entrenamientos) y el sistema descuenta cada una.", icon: "🎯" },
   { title: "Página web incluida", description: "Landing con horario de clases para que tus alumnos reserven online 24/7.", icon: "🌐" },
 ];
 
 const FAQS = [
-  { q: "¿Puedo gestionar clases grupales con cupos limitados?", a: "Sí. Puedes definir el número máximo de cupos por clase y el sistema cierra reservas automáticamente cuando se llena. Los alumnos ven en tiempo real cuántos lugares quedan disponibles." },
-  { q: "¿Los alumnos pueden reservar desde el celular sin descargar nada?", a: "Sí. Tus alumnos acceden a tu horario de clases desde el navegador de su celular, eligen la clase y reservan su cupo en menos de un minuto, sin aplicaciones adicionales." },
-  { q: "¿Se pueden gestionar entrenadores personales y clases grupales en el mismo sistema?", a: "Perfectamente. Puedes tener servicios de clase grupal (con cupos) y sesiones individuales con entrenador (sin cupos) en la misma plataforma, con agendas separadas por profesional." },
-  { q: "¿Funciona para diferentes modalidades como yoga, crossfit y spinning?", a: "Sí. Puedes crear tantos tipos de clase como quieras, cada uno con su duración, cupos, instructor asignado y precio. Todo en una sola plataforma." },
+  { q: "¿Sirve para clases grupales con cupo limitado?", a: "Sí. En el módulo de Clases defines cuántas personas caben en cada clase (funcional, spinning, yoga) y el precio por persona, y tus alumnos reservan su lugar desde tu página. Lo que no hay por ahora es lista de espera." },
+  { q: "¿Los alumnos pueden reservar desde el celular sin descargar nada?", a: "Sí. Abren tu enlace en el navegador, eligen entrenador, día y hora, y listo. No tienen que instalar nada." },
+  { q: "¿Puedo tener varios entrenadores con horarios distintos?", a: "Sí. Cada entrenador tiene su propio horario y sus servicios, y el alumno escoge con quién quiere entrenar." },
+  { q: "¿Puedo vender paquetes de entrenamientos?", a: "Sí. Con el plan Marca Propia vendes paquetes prepagados y el sistema descuenta cada sesión que el alumno usa." },
   { q: "¿Cuánto cuesta y hay permanencia?", a: "Los planes comienzan desde $12 USD al mes, sin permanencia, con recordatorios automáticos por WhatsApp para confirmar asistencia (hasta 50 citas al mes). Cancelas cuando quieras. El plan Esencial suma entrenadores ilimitados y WhatsApp sin tope." },
 ];
 
 const INTRO = (
   <>
     <p>
-      Gestionar la agenda de un gimnasio —entrenamiento personal, clases funcionales, yoga, spinning, sesiones grupales— sin un sistema digital genera colisiones constantes: entrenadores con horarios cruzados, clases llenas sin control de cupos, alumnos que reservan y no asisten. Cada espacio vacío en una sesión de entrenamiento personal es ingreso directo que no se recupera.
+      Con entrenamiento personal la agenda se enreda rápido: dos alumnos citados con el mismo entrenador a la misma hora, alumnos que reservan y no llegan, y horas enteras contestando &ldquo;¿tienes espacio mañana a las 6?&rdquo;. Y una hora de entrenamiento que queda vacía ya no se recupera.
     </p>
     <p>
-      AgenditApp permite configurar clases grupales con límite de cupos y sesiones individuales con entrenadores asignados. El alumno reserva su lugar desde tu landing, recibe confirmación y recordatorio automático por <strong>WhatsApp</strong>. Tú ves la ocupación en tiempo real, puedes habilitar listas de espera para clases llenas y gestionar los horarios de cada entrenador con total independencia desde un solo panel.
+      Con AgenditApp cada entrenador tiene su horario y el alumno reserva su sesión desde tu enlace. Le llega la confirmación y un recordatorio por <strong>WhatsApp</strong>, y si no puede ir cancela desde el mismo mensaje. Y para las clases grupales defines el cupo de cada una, así cada alumno reserva su lugar sin que tengas que llevar la lista a mano.
     </p>
     <p>
-      El resultado es una operación más predecible: sabes con 24 horas de anticipación cuántos alumnos llegan a cada clase, puedes ajustar instructores según demanda real y tus alumnos desarrollan el hábito de reservar su lugar —lo que mejora la adherencia y reduce la rotación de membresías.
+      Con el tiempo ves qué horarios se llenan y cuáles no, y a quién le conviene ofrecer un paquete de sesiones para que siga viniendo.
     </p>
   </>
 );
@@ -69,8 +69,9 @@ export default function GimnasiosPage() {
         sectorName="Gimnasios y Fitness"
         icon="🏋️‍♀️"
         h1="Gimnasios y Fitness"
-        description="Gestiona clases grupales, entrenamientos personales y cupos en tiempo real. Sistema completo para gimnasios, boxes de crossfit y estudios de yoga."
+        description="Tus alumnos reservan su sesión con el entrenador o su lugar en una clase con cupo, les llega el recordatorio por WhatsApp y tú ves la semana de todo el equipo."
         sectorIntro={INTRO}
+        image={{ src: "/fotos/sector-gimnasios.webp", alt: "Entrenador personal corrigiendo la técnica de una alumna con mancuernas" }}
         features={features}
         featuresHeading="Todo para optimizar tu gimnasio"
         faqs={FAQS}
@@ -84,7 +85,7 @@ export default function GimnasiosPage() {
           { title: "Tutores y Academias", slug: "tutorias", icon: "📚", description: "Sistema de reservas para clases particulares" },
         ]}
         ctaHeading="¿Listo para optimizar tu gimnasio?"
-        ctaBody="Únete a gimnasios que ya confían en AgenditApp. Sin permanencia, sin complicaciones."
+        ctaBody="Pruébalo 7 días con todo incluido. Sin tarjeta y sin permanencia."
       />
       <PageFooter />
     </>

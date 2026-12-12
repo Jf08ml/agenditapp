@@ -49,10 +49,10 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      Una consulta legal no es un servicio de conveniencia —el cliente que atraviesa un proceso jurídico necesita sentir que su tiempo y su caso son atendidos con seriedad. Cuando un despacho gestiona consultas por WhatsApp personal o correo, proyecta improvisación y hace difícil establecer horarios claros, cobrar anticipos o mantener un registro profesional de reuniones.
+      Quien busca un abogado suele estar pasando por un mal momento, y quiere sentir que su caso se toma en serio desde el primer mensaje. Si las consultas se cuadran por el WhatsApp personal o por correo, es fácil que se crucen horarios, que nadie cobre el anticipo y que no quede registro de las reuniones.
     </p>
     <p>
-      AgenditApp permite ofrecer agenda online con tipos diferenciados de atención: consulta inicial, revisión de documentos, asesoría por especialidad (laboral, civil, familiar). Los clientes reservan desde tu landing y reciben confirmación automática con el detalle de los documentos que deben traer —personalizas ese mensaje tú mismo. Los avisos llegan desde <strong>tu propio número de WhatsApp</strong>, manteniendo el tono profesional que exige la relación abogado-cliente.
+      AgenditApp permite ofrecer agenda online con tipos diferenciados de atención: consulta inicial, revisión de documentos, asesoría por especialidad (laboral, civil, familiar). Los clientes reservan desde tu landing y les llega la confirmación por WhatsApp, con un mensaje que tú mismo redactas (por ejemplo, para recordarles qué documentos traer). Los avisos salen desde <strong>tu propio número de WhatsApp</strong>, con el tono de tu despacho.
     </p>
     <p>
       Para despachos con varios abogados, cada profesional gestiona su propia agenda desde el mismo panel. Sin cruces de horario, sin coordinación manual y con un registro completo de atenciones por cliente.

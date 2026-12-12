@@ -4,6 +4,7 @@ import { getAllPosts, getAllCategories } from "@/lib/blog";
 import PageHeader from "@/app/(landing)/components/ui/PageHeader";
 import PageFooter from "@/app/(landing)/components/ui/PageFooter";
 import { Link as IntlLink } from "@/i18n/navigation";
+import Image from "next/image";
 import BlogList from "./BlogList";
 import { withEnglish } from "@/lib/hreflang";
 import { getPathname } from "@/i18n/navigation";
@@ -77,6 +78,16 @@ export default async function BlogPage({
             <p className="text-lg text-body max-w-2xl mx-auto leading-relaxed">
               {t("subheading")}
             </p>
+          </div>
+          <div className="relative max-w-4xl mx-auto mt-10 aspect-[3/2] sm:aspect-[5/2] overflow-hidden rounded-[20px] shadow-card">
+            <Image
+              src="/fotos/blog.webp"
+              alt={t("heroImageAlt")}
+              fill
+              priority
+              sizes="(min-width: 1024px) 896px, 100vw"
+              className="object-cover"
+            />
           </div>
         </section>
 

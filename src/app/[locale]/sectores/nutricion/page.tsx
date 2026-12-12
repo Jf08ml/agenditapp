@@ -52,7 +52,7 @@ const INTRO = (
       Uno de los mayores desafíos en una consulta nutricional es la adherencia: el paciente agenda su primera cita con motivación, pero falla en los controles de seguimiento. Sin un sistema de recordatorios, hasta el 40% de los controles mensuales no se presentan. Y cuando el profesional tiene que llamar paciente por paciente para confirmar, la carga operativa es insostenible.
     </p>
     <p>
-      AgenditApp resuelve esto con recordatorios automáticos por WhatsApp enviados desde <strong>tu propio número</strong> —no de un número genérico. El paciente confirma o reprograma en segundos sin tener que llamarte. Esto mejora directamente la adherencia al plan nutricional y los resultados del tratamiento.
+      AgenditApp le manda al paciente un recordatorio por WhatsApp desde <strong>tu propio número</strong>, y él confirma o cancela con un toque, sin llamarte. Menos controles perdidos significa pacientes que siguen el plan.
     </p>
     <p>
       Además, al digitalizar tu agenda, eliminas el &ldquo;¿cuándo tiene disponible?&rdquo; por WhatsApp y liberas horas de tu día. Tus pacientes reservan desde tu página web, ven tus horarios en tiempo real y reciben confirmación inmediata. Tú te enfocas en la consulta, no en la coordinación.
@@ -73,10 +73,6 @@ export default function NutricionPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo para optimizar tu consulta nutricional"
-        testimonial={{
-          quote: "Mis pacientes ya no pierden controles. Los recordatorios automáticos mejoraron muchísimo la adherencia al tratamiento y la evolución de resultados.",
-          author: "Nutricionista — Colombia",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "software-agendamiento-consultorios-terapeutas-colombia", title: "Software de agendamiento para consultorios y centros terapéuticos: guía completa 2026", readingTime: "9 min" },

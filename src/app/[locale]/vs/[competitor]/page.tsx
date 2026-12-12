@@ -38,7 +38,7 @@ const competitors = {
     painTitle: "La diferencia de fondo",
     pain: "En Fresha pagas por profesional (en EE. UU., USD 14,95 al mes por cada miembro del equipo en el plan Team), un 20% por cada cliente nuevo del marketplace y los mensajes de texto y WhatsApp se descuentan de un saldo. En AgenditApp pagas una cuota fija con profesionales ilimitados desde el plan Esencial, sin comisiones y con WhatsApp desde tu propio número.",
     whySwitch: [
-      "AgenditApp no cobra comisiones por reserva — pagas una suscripción fija sin importar cuántas citas recibas.",
+      "AgenditApp no cobra comisión por reserva. Pagas lo mismo cada mes, recibas 20 citas o 400.",
       "Los recordatorios y confirmaciones salen desde tu propio número de WhatsApp Business, no desde un número genérico.",
       "El onboarding tarda menos de 30 minutos con configuración asistida gratuita.",
       "Sin permanencia: cancela cuando quieras, sin penalización.",
@@ -64,7 +64,7 @@ const competitors = {
       },
       {
         q: "¿AgenditApp tiene marketplace como Fresha?",
-        a: "AgenditApp no tiene un marketplace de descubrimiento. Nos enfocamos en darte tu propia página de reservas con dominio personalizado, para que tus clientes lleguen directamente a ti — no a través de una plataforma que también muestra a tu competencia.",
+        a: "AgenditApp no tiene un marketplace de descubrimiento. Nos enfocamos en darte tu propia página de reservas con dominio personalizado, para que tus clientes lleguen directo a ti y no a través de una plataforma que también muestra a tu competencia.",
       },
     ],
     sources: {
@@ -88,10 +88,10 @@ const competitors = {
     painTitle: "Cuándo conviene cada uno",
     pain: "AgendaPro está bien posicionado para negocios con varias sedes y equipos grandes. Para una barbería independiente, un salón familiar o un consultorio pequeño, sus planes intermedios (en México, Básico desde $550 MXN y Premium desde $1.200 MXN + IVA al mes) más los paquetes de mensajes de WhatsApp, que se pagan aparte, pueden ser más de lo que necesitas.",
     whySwitch: [
-      "AgenditApp empieza desde $12/mes y tiene un plan gratuito permanente — ideal para probar sin compromiso.",
+      "AgenditApp tiene un plan gratuito permanente y los planes de pago empiezan en $12 al mes.",
       "WhatsApp desde tu número incluido en el plan desde el Básico: sin comprar paquetes de mensajes aparte.",
       "La configuración inicial está lista en menos de 30 minutos con soporte directo por WhatsApp.",
-      "Interfaz pensada para negocios unipersonales y equipos pequeños — sin menús innecesarios.",
+      "Está pensado para negocios de una persona o equipos pequeños, sin menús que no vas a usar.",
     ],
     comparison: [
       { feature: "Precio inicial", agendit: "$0 (plan gratuito) / $12 USD al mes", competitor: "Desde ~USD 19 al mes (en México, $299 MXN + IVA, 1 profesional)" },
@@ -137,10 +137,10 @@ const competitors = {
     painTitle: "La diferencia de fondo",
     pain: "Booksy cobra por profesional (en EE. UU., USD 29,99 al mes más USD 20 por cada profesional adicional) y su canal de marketplace, Boost, se lleva un 30% de la primera visita de cada cliente nuevo. Sus recordatorios automáticos salen por SMS y correo, no por WhatsApp desde tu número, que es como se comunican los clientes en Latinoamérica.",
     whySwitch: [
-      "AgenditApp te da control total de tu página de reservas con tu marca y dominio — no un perfil dentro de un marketplace.",
+      "Tu página de reservas es tuya, con tu marca y tu dominio, no un perfil más dentro de un marketplace.",
       "WhatsApp nativo desde tu número: tus clientes reciben mensajes de tu negocio, no de Booksy.",
       "Precio más accesible para el mercado latinoamericano: desde $12/mes sin comisiones.",
-      "Sin dependencia de un ecosistema externo — tus clientes siempre son tuyos.",
+      "Tus clientes son tuyos y no dependes de la plataforma de otro.",
     ],
     comparison: [
       { feature: "Modelo de negocio", agendit: "SaaS con suscripción fija", competitor: "Marketplace + suscripción" },
@@ -187,7 +187,7 @@ const competitors = {
     intro: `Weibook es una plataforma de gestión para negocios de belleza con presencia en España y expansión latinoamericana. Tiene un conjunto de funcionalidades amplio, incluyendo punto de venta y gestión de stock. Si tu negocio vende productos además de servicios, puede ser relevante. Si solo gestionas citas y empleados, puede ser más de lo que necesitas.`,
     pain: "Weibook incluye un punto de venta completo que incrementa su precio. Para un salón o barbería que principalmente necesita agenda online, recordatorios por WhatsApp, control de comisiones e inventario básico, pagar por un sistema POS completo suele ser un costo que no se justifica.",
     whySwitch: [
-      "AgenditApp tiene un enfoque específico en agendamiento y WhatsApp — sin funcionalidades que no vas a usar.",
+      "AgenditApp se concentra en la agenda y en WhatsApp, sin funciones que no vas a usar.",
       "Precio hasta 3x más accesible para el mismo caso de uso de gestión de citas.",
       "Configuración en 30 minutos con soporte por WhatsApp en español latinoamericano.",
       "Plan gratuito permanente para empezar sin riesgo.",
@@ -499,7 +499,7 @@ export default async function VsPage({
           {/* CTA */}
           <div className="bg-bg-card border border-brand/10 rounded-[20px] px-6 py-8 mb-12 text-center" style={{ boxShadow: "var(--shadow-card)" }}>
             <h2 className="text-xl font-semibold text-heading mb-2">
-              Prueba AgenditApp gratis — 7 días con todo incluido
+              Prueba AgenditApp gratis: 7 días con todo incluido
             </h2>
             <p className="text-sm text-muted mb-6">
               Sin tarjeta de crédito. Sin permanencia. Configuración asistida incluida.

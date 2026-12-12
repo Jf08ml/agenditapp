@@ -49,7 +49,7 @@ const FAQS = [
 const INTRO = (
   <>
     <p>
-      Un tutor o academia tiene un desafío de coordinación que se multiplica con cada alumno nuevo: distintas materias, niveles, tutores y horarios semanales que además cambian por festivos, evaluaciones del colegio o imprevistos. Gestionar esto por WhatsApp —entre padres, alumnos y profesores— significa mensajes perdidos, horarios confusos y clases que nadie confirma.
+      Cada alumno nuevo le suma trabajo a la agenda: otra materia, otro nivel, otro tutor, y horarios que cambian por festivos o por los exámenes del colegio. Si todo eso pasa por WhatsApp entre papás, alumnos y profesores, se pierden mensajes y hay clases que nadie confirma.
     </p>
     <p>
       AgenditApp permite que cada tutor tenga su propio horario y materias asignadas. Los padres y alumnos reservan directamente desde tu página web, reciben confirmación inmediata y un recordatorio automático por <strong>WhatsApp</strong> antes de cada clase. Sin necesidad de llamar para confirmar, sin mensajes de &ldquo;¿hay clase hoy?&rdquo;.
@@ -73,10 +73,6 @@ export default function TutoriasPage() {
         sectorIntro={INTRO}
         features={features}
         featuresHeading="Todo para gestionar tu academia"
-        testimonial={{
-          quote: "Los padres aprecian recibir recordatorios automáticos. Ya no tengo que estar llamando para confirmar las clases, y los alumnos llegan más puntuales.",
-          author: "Tutor particular — Colombia",
-        }}
         faqs={FAQS}
         relatedPosts={[
           { slug: "primeros-clientes-salon-belleza-barberia", title: "Cómo conseguir los primeros 100 clientes para tu negocio de servicios", readingTime: "10 min" },
@@ -84,7 +80,7 @@ export default function TutoriasPage() {
         ]}
         relatedSectors={[
           { title: "Profesores de Música", slug: "musica", icon: "🎸", description: "Agenda de clases particulares y talleres musicales" },
-          { title: "Escuelas de Danza y Yoga", slug: "danza-yoga", icon: "💃", description: "Gestión de clases grupales y talleres" },
+          { title: "Escuelas de Danza y Yoga", slug: "danza-yoga", icon: "💃", description: "Reservas de clases y horarios por instructor" },
           { title: "Psicología y Terapia", slug: "psicologia", icon: "🧠", description: "Agenda confidencial para psicólogos y terapeutas" },
         ]}
         ctaHeading="¿Listo para profesionalizar tu academia?"
